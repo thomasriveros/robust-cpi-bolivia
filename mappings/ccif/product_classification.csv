@@ -7312,6 +7312,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 244376,letrero cumpleañero inflable,bazar,cotillón,09.3.1,Recreación y Cultura,rule
 244523,te badia verde 10 un,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 24459,gelatina bonaire frutilla 230 gr,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+244597,yol peluches surtidos .60,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 24463,gelatina bonaire cereza 230 gr,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 24464,gelatina bonaire frambuesa 230 gr,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 24465,gelatina bonaire naranja 230 gr,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -8222,6 +8223,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 26874,whisky johnnie walker 18 años 750 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
 269123,cigarrillo camel azul 20 un,bebidas,cigarrillos,02.2.0,Bebidas Alcohólicas y Tabaco,subcategory
 269590,tenedor tramontina p/asado 2216,bazar,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+269662,hachuela p/ cocina tradic.22333/006,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 269877,vino casa grande tres gran corte 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 269878,vino casa grande napoleon tannat 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 269879,vino casa grande napoleon cabernet sauvignon 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
@@ -11915,6 +11917,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 373860,vasos desechable dispack 150 ml 100 un,bazar,cotillón,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 37387,cafe lavazza crema clasico molido 250 gr,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 37388,cafe lavazza qualita oro grano 250 gr,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
+373894,ter posa olla de madera 20,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 373917,da bandeja de madera 49,bazar,menaje mimbre/madera/bambhu,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 37392,refresco sprim pera 25 gr,bebidas,refrescos en polvo,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 37395,whisky iwai blended 750 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
@@ -14262,6 +14265,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 517114,mayonesa artesano dp 980ml,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 517115,ketchup artesano dp 985g,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 517116,durazno al jugo artesano 820g,abarrotes,frutas en conserva,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
+517117,cerveza schneider remix limon lta 473ml,bebidas,cervezas,02.1.3,Bebidas Alcohólicas y Tabaco,subcategory
 517120,mayonesa artesano pet 360ml,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 517121,ketchup artesano dp 200g,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 517123,mayonesa artesano dp 2860ml,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -17288,7 +17292,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554305,fideo cortado kriolla bsa 400g,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554308,cereal irupana nutri frutti cja 200 gr,abarrotes,nutrición infantil,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554310,cigarrillo winston yellow mix 20 unid,bebidas,cigarrillos,02.2.0,Bebidas Alcohólicas y Tabaco,subcategory
-554311,cigarrillo bohem double wine xl 20 unid,bebidas,cigarrillos,02.2.0,Bebidas Alcohólicas y Tabaco,subcategory
+554311,cigarr bohem double wine xl 20und,bebidas,cigarrillos,02.2.0,Bebidas Alcohólicas y Tabaco,subcategory
 554312,galleta oreo lata navidena 324 gr,abarrotes,temporada,—,Excluido (temporada),subcategory
 554316,fideo instant kmax pollo pic bsa 123g,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554317,fideo instant kmax picante bsa 123g,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -17296,6 +17300,9 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554319,gomita grissly tortuga acida 72 gr,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 554326,pack coca cola orig y zero 3lt,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554333,cerveza paceña lata roja 473 cc,bebidas,cervezas,02.1.3,Bebidas Alcohólicas y Tabaco,subcategory
+554345,duraznos bon provecho mitades lta 820 gr,abarrotes,frutas en conserva,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
+554353,prebiotic soda lunish mango 330 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
+554354,prebiotic soda lunish strawberry 330 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554466,detergente liquido ola futuro limpieza completa 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 554468,suavizante ropa ola suavecito original 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 554469,suavizante ropa ola futuro sueños de bebe 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -17322,6 +17329,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 5588,sandwich delifresh atun triple,granos y hortalizas,sandwiches delifresh,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 5589,sandwich delifresh milanesa,granos y hortalizas,sandwiches delifresh,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 558960,hebillas colores neutros,bazar,bijouteria/cuidado personal,12.1.3,Bienes y Servicios Diversos,subcategory
+558978,28530 722 olla alta 22 cm paris roja,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+558980,28530 718 olla alta 18 cm paris texture,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 558985,20163 824 sarten 24cm y 1200 c flamencos,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 558988,23670 175 hachuela 5 soft plus rojo,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 5591,sandwich delifresh pollo,granos y hortalizas,sandwiches delifresh,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -17361,6 +17370,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 560497,sarten 13 cm turim colores 20199937,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 5605,menta 1 kg,frutas y verduras,verduras,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
 560510,mortadela primavera de pollo sofia kg,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
+560521,sarten recta c/tapa 22 cm rojo 20267722,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 56057,azafran carmencita en hebras,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 560596,salchicha de pollo tipo viena sofia,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 560677,chorizo parrillero sofia kg,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -24499,6 +24509,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 674986,jamon pizzero sofia kilogramo,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 674987,paleta monaco vainilla cob chocolate,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 674988,paleta monaco moca cob chocolate 115ml,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+675010,rosca navidena king fruta y chispas,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675011,chorizo cervecero sofia a granel kgr,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 675012,maple de huevo rolon 30 nidades granel,lácteos y derivados,huevos,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 675013,"paneton arandano, chocochips y cobertura 550grs caja",panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -24516,6 +24527,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 675033,yogurt light sbelt sabor frutilla 1000gr,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 675034,yogurt light sbelt sabor durazno 1000gr,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 675036,leche con cafe capuchino 330ml tetra monaco,lácteos y derivados,leches,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
+675037,hamburguesa de pollo stege 2 unid pza,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 675038,yogurt griego 0 azucar delizia 800grs,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 675042,pollo agridulce sofia 500grs,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 675051,mini salchicha tipo viena sofia 10 unidades,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -26813,10 +26825,16 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 795164,snck masct dentitoy vacuno camote 6und,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 795192,platillo plastoform 25und belen,bazar,cotillón,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 795209,jan burbujas chillon 39,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
+795349,ci licuadora  silver crister,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
+795359,licuadora mallory 220v,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
+795376,hervidor de agua marado x2,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
+795401,ci rallador tramontina x2,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 795413,dulce de leche en linea plus con stevia 380 gr,lácteos y derivados,dulces de leche y manjares,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 795427,dulce de leche en linea sin lactosa sin azucar 380 gr,lácteos y derivados,dulces de leche y manjares,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+795439,ter panero plastico de bs 28,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 795451,sazonador goya salad vegetable 1.41 oz,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 795478,desechable diamond air fryer 20x20cm,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+795509,ter molde queque metalico 28,bazar,menaje metálico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 795580,gaseosa fanta strawberry 355 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 795621,nuggets dino sofia 500 gr,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 795635,manjar blanco la florida premium 450 gr,lácteos y derivados,dulces de leche y manjares,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -26950,6 +26968,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 802254,ch t6 7 tenedor p bbq con mango de madera 24x3cm,bazar importación,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 802255,ch t6 8 triturador de papa 26cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 802256,ch t6 9 cuchara con ranuras con mango de madera 35x6cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+802265,ch t6 11 cuchara para espagueti con mango de madera 35x6 5cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 802365,ch t6 23 cuchillo de filo ondulado 25 5x 3cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 802385,ch t6 25 pelador multiuso con mango de madera 19x5cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 802401,vela yander chata gruesa 7 cm,bazar,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -26958,6 +26977,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 802404,vela yander colores 12 un,bazar,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 802433,ch t6 26 abridor de botellas con mango de madera 17 5x4cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 802438,ch t6 27 prensa para ajos 20 5cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+802451,ch t6 28 pelador con mango de madera 25x2cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 802452,ch 6 29 cuchillo para queso con mango de madera,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 802455,"pote grde alto 2,10 lts.san remo (442)",bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 802481,ch 6 31 pinzas de acero para cocina 23x5cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -27072,6 +27092,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 807461,ch 6 35 pinza metalica para cocina 22 5cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 807462,ch 6 36 pinza metalica para cocina 24 4cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 807463,ch 6 39 pinza metalica multifuncion para cocina 26x7cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+807464,ch 6 40 pinza metalica multifuncion para cocina 26x7cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 807471,ch 20 4 termo color entero x 1l,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 807484,ch 5 61 juguete para gatos set x3 pzas 7cm,bazar importación,mascotas general,09.3.4,Recreación y Cultura,subcategory
 807486,ch 30 1 cuchara para pasta con mango de madera 31cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -27104,18 +27125,27 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 808054,ch 1018 taza larga fondo blanco color surtido 300ml,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 808077,crema para cafe promos 11 oz,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 808101,br juego de ollas 5 pzas c l suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+808125,br juego de ollas 7 pzas van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 808126,vino kohlberg syrah 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 808131,guindas al jugo yacobs 880 gr,abarrotes,frutas en conserva,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
 808146,mermelada yacobs guinda 500 gr,abarrotes,"mermel, mieles",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 808165,barquillo costa obsesion chocolate menta 85 gr,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 808166,barquillo costa obsesion almendra chocolate 85 gr,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 808168,br hervidor de leche 12cm cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+808185,br sarten 20 cm  cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+808214,br sarten 22 cm  cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+808222,br sarten 24 cm  cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+808258,br sarten wok 24 cm cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+808273,br sarten wok 28 cm cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 808288,br sarten wok c tapa 24 cm cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 808292,br sarten wok c tapa 28 cm cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 808294,br olla c tapa 16 cm cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 808302,br olla c tapa 18 cm cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 808313,br olla c tapa 20cm cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 808323,br olla c tapa 24cm cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+808341,br grill 24x24cm  cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+808342,br panquequera 22 cm cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+808343,br sarten omeletera 18cm cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 808368,br sarten 16cm  fun cereza,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 808387,br sarten 16cm  fun verde,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 808484,papel fotoc carta artwork  500 hojas,bazar,librería,09.5.4,Recreación y Cultura,subcategory
@@ -27130,13 +27160,17 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 808695,br sarten 22cm  fun verde,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 80870,yogurt pil frutado frutilla 750 ml,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 808702,br sarten 22cm  fun mostaza,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+808793,br sarten wok 24cm  fun purpura,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 808801,tajadoro metal o tonic mrecuentret,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 809041,br olla a presion 3l c l vapt gris,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809093,br olla a presion 3l c l vapt van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809101,br olla a presion 4 5l c l vapt gris,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809133,br olla a presion 4 5l c l vapt van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809146,br olla a presion 7 5l c l vapt van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+809153,br cuchara de te 12 piezas acero inoxidable 1 2 mm linea,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+809161,br cuchara de cafe 12 pzas acero inox 0 8mm bellagio,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809162,br cuchara de postre 12 pzas acero inox 0 6mm linea siena,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+809163,br tenedor de postre 12 pzas acero inox 1 0mm linea siena,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809168,br cuchara de mesa negro 3pzas linea itaparica,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809170,br cuchara de mesa rojo linea itaparica 3pzas blister,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809171,br tenedor de mesa negro linea itaparica 3pzas blister,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -27150,13 +27184,16 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 809184,juego de cubierto itaparica negro acero inox 16 un,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809185,juego de cubierto itaparica rojo acero inox 16 un,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809187,br juego cubiertos p barbacoa jumbo 12pzs neg,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+809191,br pinza para pastas acero inoxidable linea arienzo 20 5cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809192,br juego 6 pzas de espatulas para mantequilla,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809193,br cuchara 3 pzas para helado acero inoxidable,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809196,br abridor de latas plus verona aceri inoxidable,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809203,toddy light 380 gr,abarrotes,dietéticos y saludables,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+809211,br rallador inoxidable c colec 13 5cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809213,br sacacorchos de acero inoxidable top pratic negro,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809312,salsa carozzi pomarola italiana 200 gr,abarrotes,salsas y extracto de tomate,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 809327,galleta costa donuts naranja 105 gr,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
+809425,ch t6 24 batidor globo 29x6cm mango de madera,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809427,ch 12 1 mesa plegable color beige 48x38x65cm,bazar importación,mueblería general,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 809428,ch 12 2 mesa plegable color cafe 48x38x65cm,bazar importación,mueblería general,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 809429,ch 23 3 mesa plegable color gris 48x38x65cm,bazar importación,mueblería general,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -27266,6 +27303,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 809801,adorno navideño muñeco de nieve y papá noel con sombrero,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 809803,adorno navideño 18x6x17 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 809804,adorno navideño muñeco de nieve y papá noel 11x11x16 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+809808,ch 22 39 peluche leon 25cm,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 809814,sarten antiadherente azul 28 cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809815,sarten antiadherente gris 28 cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809816,sarten antiadherente gris oscuro 28 cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -27376,10 +27414,14 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 810313,bolas navideñas y piñas color rojo rosado set por 15 un,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 810319,bolas navideñas transparentes con muñeco de nieve set por 6 un,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 810335,adorno navideño reno 18 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+810336,ch 29 2 tabla de cortar set x4 pzas 23x34x0 7cm,bazar importación,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 810338,ch 29 4 tabla de cortar set x4 pzas 38x30cm,bazar importación,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 810339,ch 29 5 tabla de cortar set x6 pzas 28x19cm,bazar importación,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 810340,ch 29 6 tabla de cortar set x3 pzas 19x29 25x34 29x38cm,bazar importación,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 810342,lavandina super 1 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+810348,ch 22 22 peluche reno 27 5 x 23cm,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
+810349,ch 22 23 peluche pinguino 23x30cm,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
+810350,ch 22 24 peluche guacamaya color surtido 25x27cm,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 810358,medias acanalada para niños corto 4 a 8,importaciones textil,ropa niño/adolescente,03.1.2,Prendas de Vestir y Calzado,subcategory
 810359,medias acanalada para niños corto 8 a 12,importaciones textil,ropa niño/adolescente,03.1.2,Prendas de Vestir y Calzado,subcategory
 810360,medias linea smile,importaciones textil,ropa dama/junior,03.1.2,Prendas de Vestir y Calzado,subcategory
@@ -27465,6 +27507,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 815142,vasos tequileros halloween 6 un,bazar importación,otros,05.4.0,"Muebles, Bienes y Servicios Domésticos",review_queue
 815548,ch 42 3 cojin gris con lineas blancas y grises 42x42cm,bazar importación,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 815549,ch 42 5 cojin verde con lineas pequenas blancas 42x42cm,bazar importación,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+816169,ch 22 15 peluche capibara 20cm,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 816328,posa vasos con base de bambu set 6 un,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 816332,ch 36 1 set de aseo personal x5 pzas en envase de bambu,bazar importación,baño general,12.1.3,Bienes y Servicios Diversos,rule
 816333,ch 36 2 set de aseo personal x5 pzas en envase de bambu,bazar importación,baño general,12.1.3,Bienes y Servicios Diversos,rule
@@ -27497,7 +27540,9 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 816509,br olla pression c l c ind 4 2 l   arena,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 816510,br tetera c silvido 2 7 l roma arena,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 816538,br cuchillo para cocina 8 en acero inoxidable y mango de mad,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+816539,br cuchillo para cocina 7 en acero inoxidable y mango de mad,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 816556,br cuchillo para cocina 6 en acero inoxidable y mango de mad,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+816557,br pinza para ensalada 20 5cm arienza acero inoxidable,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 816559,br rallador ace inox 6 faz 20cm top prtic,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 816565,ch 51 1 jarron  decorativo texturizado cuello estrecho azul,bazar importación,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 816570,ch 51 5 jarron decorativo minimalista cuello estrecho azul,bazar importación,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -27624,8 +27669,11 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 817307,ch 7006 juguete bloques para armar helicoptero militar 190pa,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 817308,ch 210k cuchillo de mesa liso set x6pzas,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 817309,ch 211s cuchara sopera lisa set x6pzas,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+817310,ch 212f tenedor liso set x6pzas,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 817318,ch 710k cuchillo de mesa mango delgado set x6pzas,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 817321,ch 13ts cucharilla para te mango delgado set x6pzas,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+817324,ch 451s cuchara sopera mango punta cuadrada set x6pzas,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+817325,ch 452f tenedor mango punta cuadrada set x6pzas,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 817351,ch 136 bowl con diseno de mandalas azul y amarillo 15x5cm,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 817352,ch 137 bowl con diseno de mandalas azul y amarillo,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 817353,ch 138 plato hondo con diseno de mandalas azul y amarillo,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -27979,9 +28027,12 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 825903,vino campos de solana reserva malbec cabernet sauvignon 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 825983,jugo 100% lima realime 8 oz,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 826105,20150/618 sarten 18cm paris negro,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+826112,23199/792 juego cubiertos 24 pzas,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+826121,ci cuchillo new kolor azul 23160/014,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 826122,23162/910 juego tenedores mesa 12pzas ne,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 826126,23162/930 tenedores mesa 12pzas new kolo,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 826127,23163/930 cuchara de mesa blister crema,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+826130,23163/940 cuchara mesa 12pzas new kolor,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 826133,20144/624 sarten-con tapa- 24 cm paris,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 826134,20144/724 sarten - recta con tapa -24cm,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 826135,tetera guinda 1.9 l,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -28034,6 +28085,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 827692,crema carissa trigo miel 900 ml,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 827701,crema carissa aloe vera 900 ml,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 827736,crema carissa palta 900 ml,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
+827742,ch 17 utensilio de cocina mediano surtido de madera,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 827916,limpiador desinfectante jardin cremoso floral 900 ml,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 828600,desinfectante archer frutas verduras supremo 200 ml,cuidado del hogar,limpieza de living y ropero,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 828620,detergente liquido woolite ropa oscura 1 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -28400,7 +28452,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 840100,atun real grated en agua 185 gr,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 840115,atun real grated en aceite 185 gr,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 840126,ch n20 21 bolas navidenas en tubo set x 8 7cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-840127,ch n20 10 bolas navidenas set x 6 6cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+840127,bolas navideñas set por 6 un,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 840146,ch j22 9 muneco de nieve piernas largas 43x16cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 840147,ch j22 10 papa noel piernas largas 43x16cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 840148,ch j22 21 munecos navidenos 30x10cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -28870,6 +28922,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 846649,ch g12 9 planta artificial para decoracion en maceta 23x16cm,bazar importación,regalos/adornos,09.3.3,Recreación y Cultura,rule
 846650,planta artificial para decoracion 24 cm,bazar importación,regalos/adornos,09.3.3,Recreación y Cultura,rule
 846651,ch g14 3 planta artificial para decoracion 28cm,bazar importación,regalos/adornos,09.3.3,Recreación y Cultura,rule
+846656,ch y36 3 alfombra de entrada 45x75 beware of the kid,bazar importación,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 846672,ch 22c 65 rascador para gato huella 30x30x35cm,bazar importación,mascotas general,09.3.4,Recreación y Cultura,subcategory
 846685,y70 6 planta artificial para decoracion cartucho 23x8cm,bazar importación,regalos/adornos,09.3.3,Recreación y Cultura,rule
 846686,ch y70 8 planta artificial para decoracion en maceta de cera,bazar importación,regalos/adornos,09.3.3,Recreación y Cultura,rule
@@ -29151,6 +29204,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 849635,ch hm 44 plato plano grande 27x27cm borde marron,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 849846,limpiador desinfectante ola aromatic flores 5 l,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 849850,mermelada campagnola durazno 454 gr,abarrotes,"mermel, mieles",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+849863,ch 1 14 alfombra flores azules 40x60cm,bazar importación,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+849869,ch 1 21 alfombra diseno de ondas surtido 40x60cm,bazar importación,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 849884,ch 12 8 termo 1500ml c tapa y vaso plateadp color surtido,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 849897,limpiador desinfectante ola aromatic pino 5 l,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 849904,ch 12 20 vaso termico 1200ml amszm colores surtidos,bazar importación,menaje metálico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -29587,6 +29642,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 855296,harina florencia de trigo 000 1 kg,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 855310,whisky old parr 500 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
 855361,plancha de ropa jamaky,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
+855363,pan 4517 alfombra p bano set x 2pzas surtido 45x71 45x45cm,bazar importación,baño general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 855365,salsa yacobs locoto 220 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 855370,mermelada yacobs naranja 465 gr,abarrotes,"mermel, mieles",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 855529,set manicura bebe 4 pz,bazar importación,artículos para bebé,12.1.3,Bienes y Servicios Diversos,rule
@@ -30272,6 +30328,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 859134,ketchup brixy 215 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 859149,mostaza brixy 215 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 859154,te windsor de fruta mix 40 sobres,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
+859190,pinza universal brinox,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 859207,sarten wook 28cm brinox s/tapa,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 859210,ambientador glade  gel auto 70gr lata,bazar,automotriz,07.2.1,Transporte,subcategory
 859211,ambientador gel glade lavanda 70 gr,cuidado del hogar,limpieza de living y ropero,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -30622,6 +30679,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 865388,jan estilete blister  12,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 865510,margarina reyna 100 gr,lácteos y derivados,mantequillas y margarinas,01.1.5,Alimentos y Bebidas No Alcohólicas,subcategory
 865543,rizapestanas triple better,bazar,bijouteria/cuidado personal,12.1.3,Bienes y Servicios Diversos,subcategory
+865549,da fuslero de madera 35,bazar,menaje mimbre/madera/bambhu,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+865551,da fuslero de madera 20,bazar,menaje mimbre/madera/bambhu,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 865641,set bowl 250ml x6und acrlico plasvale,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 865645,neceser plastico nadine,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 865659,olla premiun n20 c/t vidrio 3lt,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -30642,6 +30701,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 865857,adaptador de audifono h-a4  huavi,bazar,telefonía y accesorios,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 865861,cable cargador u-77 huavi,bazar,telefonía y accesorios,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 865993,hervidor luma bella blanco,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
+866009,ch 22 6 estante para microondas negro 54x36x35cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 866231,bebida ice 51 limon 275 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
 866246,bebida ice 51 maracuya 275 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
 866253,hip set de franela x 3 und 78,textiles y zapatos,ropa bebe 0 - 24,05.2.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -30662,6 +30722,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 866484,ron bacardi carta blanca 1750 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
 866518,film pvc alpfilm 250x28cm,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 866553,chocolate after eight menta 300 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+866589,exprimidor 40w  practika,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 866595,pilas alkalina d2 x2 huavi,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 866596,pilas alkalinas 23a huavi b-e06,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 866632,televisor hisense 32a4nv hd,bazar,electrodoméstico/línea blanca-hogar,09.1.1,Recreación y Cultura,rule
@@ -30680,6 +30741,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 867013,marcador artesco power tips 12 colores,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 867056,cereal fruit ring granix 190 gr,abarrotes,nutrición infantil,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 867058,lapices de colores ecolapices faber castell 24 colores,bazar,librería,09.5.4,Recreación y Cultura,subcategory
+867085,ch 22 13 rejilla escurridor multifuncional 29 5 45cm a 21cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 867121,boligrafo monami rayadito negro,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 867122,boligrafo monami rayadito azul,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 867123,boligrafo monani rayadito rojo,bazar,librería,09.5.4,Recreación y Cultura,subcategory
@@ -30729,6 +30791,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 867477,borrador tec iridescent x2 keyroad,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 867478,borrador goldfish x2 keyroad,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 867490,corrector seco 5mm gel,bazar,librería,09.5.4,Recreación y Cultura,subcategory
+867507,jin vianda metalica  termica  99,bazar,menaje metálico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 867528,set cuchillo +cahira tramontina,bazar,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 867542,vasos termicos de 90ml x25und copobrass,bazar,cotillón,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 867543,bolsa de regalo san valentin,bazar,regalos/adornos,09.5.4,Recreación y Cultura,rule
@@ -30745,10 +30808,13 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 867647,alcancia copa del mundo chico,bazar,temporadas restantes,—,Excluido (temporada),subcategory
 867650,secadora cabello luma bella  lb-64016,bazar,electrodoméstico cuidado personal,12.1.2,Bienes y Servicios Diversos,subcategory
 867665,cepillo charm natural 404076 beter,bazar,bijouteria/cuidado personal,12.1.3,Bienes y Servicios Diversos,subcategory
+867666,dav espumadera arrocera madera 13,bazar,menaje mimbre/madera/bambhu,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 867796,co toma todo  plastica mundial duramas,bazar,temporadas restantes,—,Excluido (temporada),subcategory
 867797,co alcancias pelota mundialera duramas,bazar,temporadas restantes,—,Excluido (temporada),subcategory
 867800,rábano,frutas y verduras,verduras,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
 867837,br hervidor  14 cm cl suprema van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+867838,br bateria de cocina 5pcs c l naturalle chm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+867839,br sarten  16x3 2 cm 0 45 l c l rainbow crj,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 867863,figuritas mundial panini fifa 2026,bazar,temporadas restantes,—,Excluido (temporada),subcategory
 867864,album mundial panini fifa 2026,bazar,temporadas restantes,—,Excluido (temporada),subcategory
 867880,jan taza de ceramica 19,bazar,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -30759,6 +30825,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 867987,papas congeladas tradicional simplot  700 gr,congelados,masas y comidas congeladas,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 867992,papa gourmet un,frutas y verduras,verduras,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
 867993,pack tomate pera,frutas y verduras,verduras,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
+868126,br wok  24 cm 2 65 l c l rainbow azul,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 868190,veston shampoo lv mano 500ml,bazar,automotriz,07.2.1,Transporte,subcategory
 868191,veston limpia para brisa 1lt,bazar,automotriz,07.2.1,Transporte,subcategory
 868192,veston limpia para brisas 4lt,bazar,automotriz,07.2.1,Transporte,subcategory
@@ -30795,8 +30862,11 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 868301,pack lysoform 285 x 2,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 868324,x shot skins jurassic flux,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 868345,rainbocorns puppycorn,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
+868351,br wok  24 cm 2 65 l c l  rainbow vd,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 868366,br tetera push 2 7 l con pito roma,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 868367,br tetera c  silbido 2 7 l roma van,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+868384,br servilletero   jornata,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+868386,br rallad ace inox 4faz 20 5 cm top pratic,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 868407,ch 9801 juego de mesa ajedrez,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 868413,ch 8604 juguete pista para carros con giros de 360 grados,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 868435,ch yw8 3 pechera c correa para mascota 120x4cm,bazar importación,mascotas general,09.3.4,Recreación y Cultura,subcategory
@@ -30923,6 +30993,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 870692,papel aluminio fiat lux 45cmx4m,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 870770,mochila pechera y jaldor para mascota,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 870838,sarten 16+omeletera brinox,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+870887,ter espatula p/r torta metalica 22,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 870919,vasos shaker 1lt x2 unidades,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 870920,toma todo hermetico  1 l,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 870923,maceta de regalo madre,bazar,regalos/adornos,05.1.1,"Muebles, Bienes y Servicios Domésticos",rule
@@ -31050,6 +31121,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 872495,espuma carnavalera alegria niño 500 ml,bazar,temporada carnaval,—,Excluido (temporada),subcategory
 872497,espuma carnavalera alegria niña 500 ml,bazar,temporada carnaval,—,Excluido (temporada),subcategory
 872517,ch l1 6 taza papa noel 480ml colores surtidos,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+872522,da poro madera c/bombilla 58,bazar,menaje mimbre/madera/bambhu,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 872525,ch 1 16 taza navidena alargada 420ml color surtido,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 872529,toallas humedas huggies limpieza efectiva 48 un,cuidado del bebé,cuidado del bebé,12.1.3,Bienes y Servicios Diversos,subcategory
 872534,papel regalo navideño con diseños surtidos 70x100 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -31105,6 +31177,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 873850,set lapices faber castell jumbo 3 un,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 873852,lapices de colores faber castell 12 colores + 2 lapices,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 873854,pack pilas rayovac alcalina aa 4 un + aaa 4 un,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
+873904,ch v48 4 alfombras para zona humeda 34x67cm transparentes su,bazar importación,baño general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 873914,ch v37 6 termo c tapa taza colores metalicos x 1l,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 873915,ch v37 8 termo x 1l,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 873938,mondadiente parana 250 un,bazar,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -31137,6 +31210,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 874866,lavavajilla ola limon verde 5 l,cuidado del hogar,limpieza de cocina,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 874868,kit pote cristal plasvale x3,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 874869,rallador plasvale n234,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+874887,ch t6 73 rallador multiuso 19 5x12cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 875000,hueso mascotas 8in1 x 3und original roll,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 875171,jan brazos de picina .12,bazar,temporada verano,—,Excluido (temporada),subcategory
 875377,trinches halloween,bazar,otros,09.3.1,Recreación y Cultura,review_queue
@@ -31400,6 +31474,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 884631,estufa premier 4 halogenos,bazar,camping general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 884645,jan  hervidor de agua 98,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 884684,paleta goma eva decorativa,bazar,regalos/adornos,09.3.3,Recreación y Cultura,subcategory
+884813,fuente rectangular tramontina 20051/028,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 884828,fuente tramontina rectangular,bazar,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 884888,pinza para carne,bazar,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 884930,liquido radiador vistony 946 ml,bazar,automotriz,07.2.1,Transporte,subcategory
@@ -31443,6 +31518,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 887106,be paleta para maquillaje simple,bazar,bijouteria/cuidado personal,12.1.3,Bienes y Servicios Diversos,subcategory
 887211,mochila juvenil,bazar,bolsos/carteras/maletas,12.3.2,Bienes y Servicios Diversos,subcategory
 887252,espumas de llantas armorall 510gr,bazar,automotriz,07.2.1,Transporte,subcategory
+887323,ter canasta fritadora metalica 50,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 887357,juguete camion,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 887400,pat jugute gato +palo  23,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 887422,ca juguete musical de bebe.110,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
@@ -31604,6 +31680,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 893639,tr bowl 16*4 cm  2 pcs set,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 893829,espatula confitero 21162177,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 893837,jgo trinche 2pz tramontina natural wood,bazar,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+893838,jgo asado 3 pzas churrasco,bazar,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 893839,kit asado 3 pzas churrasco,bazar,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 893840,cuchillo mango de madera tramontina,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 893842,hachita mango de madera tramontina,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -31939,6 +32016,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 920147,ensaladera de vidrio diamante,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 920148,panera diamante,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 9202,vino estirpe oporto 700 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
+920642,ter rallador metalicos 28,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 920789,basurero rey calada paris,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 920791,pegamento isocola 250 gr,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 920822,copa larga,bazar,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -32558,6 +32636,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 998147,yurex,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 998618,basurero rey calada venecia,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 998667,termo atakama  soprano 2 1/2 lt .55,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+998901,ci.cuchillo carnicero *10 24620/080,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 999259,hoja de carpeta lider blanca 500 hojas,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 999270,cuaderno top espiral 1/2 oficio 100 hojas,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 999271,cuaderno espiral carta pleno top 100 hojas,bazar,librería,09.5.4,Recreación y Cultura,subcategory
