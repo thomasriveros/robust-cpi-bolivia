@@ -4390,6 +4390,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 203710,nacho nax salado 200 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 203718,cafe buena vista espresso grano 1 kg,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 203912,limpiador de piso todo brillo manzana canela 1800 ml,cuidado del hogar,limpieza de living y ropero,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+204014,salsa de barbacoa c/azucar morena kraft 510 gr.,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 204015,salsa kraft barbacoa original 510 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 204017,ketchup heinz 1.07 kg,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 204026,oregano mccormick 21 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -8326,7 +8327,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 27212,vino campos de solana granier ortiz 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 272515,choclo green giant whole kernel 15 oz,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 272698,charque de res chichi 100 gr,carnes,carnes procesadas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
-272922,frijoles old el paso tradicional 16 oz,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+272922,frijoles old el paso tradicional 16 oz,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 273201,cepillo dental foramen encia delicada extrasuave 1 un,cuidado personal,cuidado bucal,12.1.3,Bienes y Servicios Diversos,subcategory
 274011,pure de papa maggi 125 gr,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 274020,pure de papa maggi 187 gr,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -16677,6 +16678,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 553360,snack pickesos dr picks 200 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 553361,pack ramen maximo 4x85g,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 553362,espumante chakana nuna brut nature 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
+553363,vino espumante brut puro uno antigal 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 553364,pack 2 galleta wafer colombina,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 553365,pack galleta brinky chocol vainilla 300g,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 553366,grageas de cafe y chocolate 75% con stevia ruah 50 gr,abarrotes,dietéticos y saludables,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -16997,6 +16999,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 553820,vino tinto st giorgio chianti reserva 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 553822,vino st giorgio chianti aniversario tinto 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 553824,vino esp lambrusco rosa amabile 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
+553825,vino esp antico bruscone 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
+553826,vino espumante lambrusco dolce cademedice 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 553827,vino esp terre verdiane lambrusco 750ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 553831,vino esp lambrusco remigiotto 750ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 553832,vino esp lambrusco amabile 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
@@ -17300,6 +17304,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554319,gomita grissly tortuga acida 72 gr,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 554326,pack coca cola orig y zero 3lt,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554333,cerveza paceña lata roja 473 cc,bebidas,cervezas,02.1.3,Bebidas Alcohólicas y Tabaco,subcategory
+554344,sardina san lucas al tomate 425g,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554345,duraznos bon provecho mitades lta 820 gr,abarrotes,frutas en conserva,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
 554353,prebiotic soda lunish mango 330 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554354,prebiotic soda lunish strawberry 330 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -17346,6 +17351,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 559742,colores keyroad largo 24 colores,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 559743,colores keyroad largo 12 colores,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 559753,set x7pcs lapiz regla tajador borrador keyroad,bazar,librería,09.5.4,Recreación y Cultura,subcategory
+559833,conservadora 20lt termolar azul suv,bazar,camping general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 559868,vape waka watermelon chill 1800 puffs,bebidas,cigarrillos,02.2.0,Bebidas Alcohólicas y Tabaco,subcategory
 559869,vape waka pineapple 1800 puff,bebidas,cigarrillos,02.2.0,Bebidas Alcohólicas y Tabaco,subcategory
 559870,vape waka fresh mint 1800 puffs,bebidas,cigarrillos,02.2.0,Bebidas Alcohólicas y Tabaco,subcategory
@@ -18832,6 +18838,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 63404,jugo jumbo durazno damasco 600 ml,bebidas,"jugos, néctar",01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 634054,mostaza heinz yellow mustard 396 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 634159,salsa prego tomate italiana tradicional 680 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
+634161,mermelada smuckers pina 12 oz,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 634561,ketchup heinz americano 397 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 634850,cereal cinnamon toast crunch 340 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 634853,galleta pop tarts cherry 384 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -19756,6 +19763,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 655933,mezcla mccormick mediterranea 70 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 655935,salsa mccormick picante chile tabasco 140 ml,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 655939,balde hallowen frankie 100 gr,abarrotes,temporada,—,Excluido (temporada),subcategory
+655945,salsa kraft swt&spicy bbq 18oz,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 655948,nacho doña susy de maiz 300 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 655952,achocolatado chocolyne clasico sin azucar 120 gr,abarrotes,nutrición infantil,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 655962,champagne anna codorniu brut rose 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
@@ -20327,7 +20335,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 658539,chocolate rockleton 216 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 658543,avena instant princesa bsa 300 gr,abarrotes,nutrición infantil,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 658550,tomate secos valenciana aceite 180 gr,abarrotes,verduras en conserva,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
-658551,pesto de albahaca valenciana 200 gr,abarrotes,verduras en conserva,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
+658551,pesto de albahaca valenciana 200 gr,abarrotes,salsas y extracto de tomate,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 658552,pepinillo valenciana picado 220 gr,abarrotes,verduras en conserva,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
 658553,salsa chimichurri valenciana 200 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 658556,vino kaiken malbec 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
@@ -20799,9 +20807,11 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 660572,ponds cr clarant b3 fps30 100g,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 660573,axe bs indigo haze 12x96g/150ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 660639,guantes de goma industrail,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+660643,desinfectante cremoso archer cedrón 5 lt,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660644,sedal sh zero caspa 2en1 190ml,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 660645,pl panal bs premium hipoal pakt xxxg 68,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
 660646,panal bs spctotalhipoal paket xxxg 54,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
+660647,guantes de goma institucional totes xl,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660648,limpia pisos banda pulpin 900 ml,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660651,limpia pisos floral pulpin 5000 ml,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660652,servilleta finesse 6x500 unid,cuidado personal,cuidado familiar,05.6.1,"Muebles, Bienes y Servicios Domésticos",rule
@@ -21262,6 +21272,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 667621,cerveza prost barley rose 500 ml,bebidas,cervezas,02.1.3,Bebidas Alcohólicas y Tabaco,subcategory
 667631,bolsa camisa oxobiodegradable innovaplast 35x60,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 667632,bolsa basurera oxibio innovaplast 27x48,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+667637,panal carinositos talla xg 36un,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
 667639,detergente polvo surf coco 5 kg,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 667640,archer germasep amonio cuaternario  reca,cuidado del hogar,limpieza de living y ropero,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 667648,jabon intimo babaria rosa mosqueta 300 ml,cuidado personal,cuidado del adulto,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -24530,6 +24541,10 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 675037,hamburguesa de pollo stege 2 unid pza,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 675038,yogurt griego 0 azucar delizia 800grs,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 675042,pollo agridulce sofia 500grs,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
+675044,pack 3x2 tentacion paleta frambuesa 100 ml,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+675045,pack 3x2 sandwich helado vainilla 100 ml,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+675046,pack 3x2 postre helado yogurt griego cheesecake 850ml,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+675047,pack 3x2 tradicion postre canela leche 850 ml x 1 u,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 675051,mini salchicha tipo viena sofia 10 unidades,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 675052,leche de coco yara letra 1lt,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 675053,leche d coco yara tetra 200ml,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -30725,6 +30740,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 866589,exprimidor 40w  practika,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 866595,pilas alkalina d2 x2 huavi,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 866596,pilas alkalinas 23a huavi b-e06,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
+866627,conservadora 8lt termolar suv rojo,bazar,camping general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+866628,conservadora 20lt termolar rojo suv,bazar,camping general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 866632,televisor hisense 32a4nv hd,bazar,electrodoméstico/línea blanca-hogar,09.1.1,Recreación y Cultura,rule
 866633,televisor hisense 43 a4nv fullhd,bazar,electrodoméstico/línea blanca-hogar,09.1.1,Recreación y Cultura,rule
 866657,sopa instantanea ajinomen carne picante 79 gr,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -31011,6 +31028,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 871090,bombillas belene surtidas 200 un,bazar,cotillón,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 871217,jan rompecabezas surtidos 39,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 871231,jan globo adorno hallowen  28,bazar,temporada halloween,—,Excluido (temporada),subcategory
+871249,conservadora 32lt termolar azul suv,bazar,camping general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+871251,conservadora 32lt termolar roja suv,bazar,camping general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 871439,letrero cumpleañero,bazar,cotillón,09.3.1,Recreación y Cultura,rule
 871443,ch l5 24 frasco muneco jengibre 24cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 871445,banderines de papel,bazar,cotillón,09.3.1,Recreación y Cultura,rule
