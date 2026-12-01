@@ -17257,6 +17257,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554238,atun san lucas grated en agua y sal 165 gr,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554239,mix frutos secos waras 250 gr,abarrotes,frutas en conserva,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
 554240,mix waras fruta deshid con chocolate 90,abarrotes,frutas en conserva,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
+554242,papas minka nativas 100 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554243,papas  minka ativas mix 100 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554244,pack condor choc halloween cja150 gr,abarrotes,temporada,—,Excluido (temporada),subcategory
 554245,traquea de res chemsitos 100 gr,abarrotes,mascotas,09.3.4,Recreación y Cultura,subcategory
@@ -20290,7 +20291,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 658432,nectar frush manzana 600 ml,bebidas,"jugos, néctar",01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 658433,nectar frush durazno 600 ml,bebidas,"jugos, néctar",01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 658434,hielo en cubos hipermaxi 1.5 kg,bebidas,hielos,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
-658437,paneton condor beso de negro caja 850gramos,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
+658437,paneton condor beso de negro caja 850gra,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 658438,caja d huevo cristal condor 210gr,abarrotes,temporada,—,Excluido (temporada),subcategory
 658440,jugo maybo manzana con quinua 500 ml,bebidas,"jugos, néctar",01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 658441,jugo maybo piña con quinua 500 ml,bebidas,"jugos, néctar",01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -20816,6 +20817,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 660651,limpia pisos floral pulpin 5000 ml,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660652,servilleta finesse 6x500 unid,cuidado personal,cuidado familiar,05.6.1,"Muebles, Bienes y Servicios Domésticos",rule
 660653,toalla humeda multiuso finesse 12x96 uni,cuidado del bebé,cuidado del bebé,12.1.3,Bienes y Servicios Diversos,subcategory
+660654,"panal carinositos talla xxg, 34 unidades",cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
 660711,galleta noel octagonal surtida 260 gr,abarrotes,temporada,—,Excluido (temporada),subcategory
 660852,te frutte laxte 20 sobres,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 661150,insecticida tableta raid mata mosquito doble accion 24 un,cuidado del hogar,productos americanos,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -21272,6 +21274,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 667621,cerveza prost barley rose 500 ml,bebidas,cervezas,02.1.3,Bebidas Alcohólicas y Tabaco,subcategory
 667631,bolsa camisa oxobiodegradable innovaplast 35x60,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 667632,bolsa basurera oxibio innovaplast 27x48,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+667635,panal carinositos talla p 22 un,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
 667637,panal carinositos talla xg 36un,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
 667639,detergente polvo surf coco 5 kg,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 667640,archer germasep amonio cuaternario  reca,cuidado del hogar,limpieza de living y ropero,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -24526,6 +24529,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 675013,"paneton arandano, chocochips y cobertura 550grs caja",panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675014,paneton arandano chocochips cob la francesa 550gr lata,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675016,pack salchichas zampo¤a torito (2 piezas),fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
+675017,paneton panissimo chocolate con chips bolsa celeste 700gr,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675021,helado nordland casata premium chocolate/chispas 1000ml,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 675022,leche nordland original sin azucar 900ml bolsa,lácteos y derivados,leches,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 675023,paneton zelada chocolate cobertura bolsa 700grs,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory

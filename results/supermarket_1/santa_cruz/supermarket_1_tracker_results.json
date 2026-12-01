@@ -8538,5 +8538,15 @@
         "Bienes y Servicios Diversos":136.8637873991,
         "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2145542302,
         "Prendas de Vestir y Calzado":132.0876462029
+    },
+    {
+        "date":"2026-11-30",
+        "data_source":"2026_11.csv",
+        "cpi":132.5450876509,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.4469840989,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.2455417018,
+        "Bienes y Servicios Diversos":136.8637873991,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2145542302,
+        "Prendas de Vestir y Calzado":132.0876462029
     }
 ]

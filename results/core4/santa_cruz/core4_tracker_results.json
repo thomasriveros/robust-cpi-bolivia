@@ -7684,5 +7684,14 @@
         "Bebidas Alcoh\u00f3licas y Tabaco":128.8494608563,
         "Bienes y Servicios Diversos":136.8260315198,
         "Muebles, Bienes y Servicios Dom\u00e9sticos":124.7893003051
+    },
+    {
+        "date":"2026-11-30",
+        "data_source":"2026_11.csv",
+        "cpi":132.7346346082,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.5046471279,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.8494608563,
+        "Bienes y Servicios Diversos":136.8260315198,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.7893003051
     }
 ]
