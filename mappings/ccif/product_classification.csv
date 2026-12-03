@@ -17316,6 +17316,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554468,suavizante ropa ola suavecito original 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 554469,suavizante ropa ola futuro sueños de bebe 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 554470,suavizante ropa ola suavecito tentaciones 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+554626,vino care blanco sobre lias 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 5547,uvas pasas hipermaxi kg,granos y hortalizas,fraccionados hipermaxi,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 5549,manzana criolla 1 kg,frutas y verduras,frutas,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
 555666,jabon barra asepxia bicarbonato 100 gr,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -18811,6 +18812,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 629922,mostaza heinz natural 794 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 629923,salsa heinz barbecue 970 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 629934,nutella con mani 750gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
+629948,salsa ketchup heinz 1.25kg,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 630010,alimento pedigree cachorro 1.5 kg,abarrotes,mascotas,09.3.4,Recreación y Cultura,subcategory
 630011,gaseosa crush piña 355 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 630012,cereal kelloggs cocoa krispies 439 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -21281,6 +21283,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 667632,bolsa basurera oxibio innovaplast 27x48,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 667635,panal carinositos talla p 22 un,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
 667637,panal carinositos talla xg 36un,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
+667638,panal carinositos talla  g 36un,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
 667639,detergente polvo surf coco 5 kg,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 667640,archer germasep amonio cuaternario  reca,cuidado del hogar,limpieza de living y ropero,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 667648,jabon intimo babaria rosa mosqueta 300 ml,cuidado personal,cuidado del adulto,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -24486,15 +24489,15 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 674934,pierna con cuero de cerdo sofia kgr (refri),fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 674935,cuadril de cerdo sofia kgr (refrigerado),fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 674937,mortadela picante jumbo sofia barra kgr,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
-674938,yogurt griego fqm frutilla probio c/stevia 500g,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
-674939,yogurt griego fqm mora prob c/stevia 500g,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
-674940,yogurt griego fqm maracuya probio c/stevia 500g,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
-674941,yogurt griego fqm neutro probio c/stevia 500g,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
-674942,yogurt griego fqm frutilla probio c/stevia 250g,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
-674943,yogurt griego fqm mora probio c/stevia 250g,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
-674944,yogurt griego fqm maracuya probio c/stevia 250g,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
-674945,yogurt griego fqm neutro probio c/stevia 250g,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
-674946,yogurt bebible fqm frutilla probio c/stevia 1l,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
+674938,yogurt griego fqm frutilla probio c/stev,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
+674939,yogurt griego fqm mora prob c/stevia 500,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
+674940,yogurt griego fqm maracuya probio c/stev,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
+674941,yogurt griego fqm neutro probio c/stevia,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
+674942,yogurt griego fqm frutilla probio c/stev,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
+674943,yogurt griego fqm mora probio c/stevia 2,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
+674944,yogurt griego fqm maracuya probio c/stev,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
+674945,yogurt griego fqm neutro probio c/stevia,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
+674946,yogurt bebible fqm frutilla probio c/ste,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 674947,yogurt bebible fqm mora probio c/stevia 1l,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 674950,yogurt kefir delizia frutilla 0 azucar 1000gr,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 674951,morcilla torito de 4 unid por pieza,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -24550,6 +24553,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 675037,hamburguesa de pollo stege 2 unid pza,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 675038,yogurt griego 0 azucar delizia 800grs,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 675042,pollo agridulce sofia 500grs,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
+675043,galleta dulce de jengibre y almendras 300grs,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675044,pack 3x2 tentacion paleta frambuesa 100 ml,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 675045,pack 3x2 sandwich helado vainilla 100 ml,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 675046,pack 3x2 postre helado yogurt griego cheesecake 850ml,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
