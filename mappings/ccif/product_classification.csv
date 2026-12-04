@@ -7969,6 +7969,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 25974,galleta camaro familia duo 300 gr,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 25976,licor v roble blue curacao 750ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
 25977,mermelada dulcor arandanos light 390 gr,abarrotes,"mermel, mieles",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+259771,jugo cifrut durazno 2lt,bebidas,"jugos, néctar",01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 25978,galleta aventura relleno frutilla 120 gr,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 25979,galleta aventura relleno chocolate 120 gr,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 25980,chicha casa del camba 3 l,bebidas,"jugos, néctar",01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -13948,6 +13949,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 50000,pacay paceño 1 kg,frutas y verduras,frutas,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
 50005,licor 3 plumas triple sec 700 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
 50006,licor 3 plumas crema de café 700 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
+5001,cp achachairu 1 kg,frutas y verduras,temporada,—,Excluido (temporada),subcategory
 50011,mani santa helena grelhaditos salados 200 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 50015,trufa lindt lindor surtido 144 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 500261,mermelada helios damasco 340 gr,abarrotes,productos importados,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -17743,7 +17745,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 60013,cafe instantaneo iguazu clasico frasco 160 gr,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 600132,cereal frosted flakes 490 g en forma de copos de nieve,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 600133,aji amarillo dulce cocinero 250 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
-600134,cereal multigranos con vainilla y almendras 354g,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
+600134,cereal multigranos con vainilla y almendras 354 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 600138,aji amarillo dulce cocinero 50 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 600143,aji colorado picante cocinero 50 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 600147,cepillo dental addis dual texture,cuidado personal,cuidado bucal,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -21282,6 +21284,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 667631,bolsa camisa oxobiodegradable innovaplast 35x60,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 667632,bolsa basurera oxibio innovaplast 27x48,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 667635,panal carinositos talla p 22 un,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
+667636,panal carinositos talla m 44un,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
 667637,panal carinositos talla xg 36un,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
 667638,panal carinositos talla  g 36un,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
 667639,detergente polvo surf coco 5 kg,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -24538,6 +24541,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 675014,paneton arandano chocochips cob la francesa 550gr lata,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675016,pack salchichas zampo¤a torito (2 piezas),fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 675017,paneton panissimo chocolate con chips bolsa celeste 700gr,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
+675018,paneton panissimo frtas y pasas bolsa roja 700grs,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675021,helado nordland casata premium chocolate/chispas 1000ml,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 675022,leche nordland original sin azucar 900ml bolsa,lácteos y derivados,leches,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 675023,paneton zelada chocolate cobertura bolsa 700grs,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -28621,6 +28625,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 841663,limpiador desinfectante ola aromatic lavanda 1.8 l,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 841683,insecticida glacoxan hormiga polvo 250 gr,cuidado del hogar,insecticidas,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 841704,ch j90 48 posa olla cuadrado de bambu 16 5x16 5cm redondo,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+841705,ca cancha de futbol 110,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 841732,insecticida cucaxan cucaracha gel 6 gr,cuidado del hogar,insecticidas,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 841773,jn.piso navideno-26,bazar,temporada navidad,—,Excluido (temporada),subcategory
 841842,limpiador desinfectante ola aromatic lavanda 5 l,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
