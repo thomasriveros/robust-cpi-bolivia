@@ -1,11 +1,11 @@
 Region,Metric,N,Correlation,Mean_Absolute_Difference
-National,Index,27,0.961747,4.760611
-National Overall,Index,27,0.918468,4.711967
-LaPaz,Index,27,0.919377,6.118237
-Cochabamba,Index,27,0.965883,3.387755
-SantaCruz,Index,27,0.979783,3.133164
-National,Inflation,26,0.663723,1.415788
-National Overall,Inflation,26,0.700103,1.242567
-LaPaz,Inflation,26,0.419224,2.130093
-Cochabamba,Inflation,26,0.630161,1.641869
-SantaCruz,Inflation,26,0.765922,1.130996
+National,Index,28,0.956856,5.114881
+National Overall,Index,28,0.910921,4.726610
+LaPaz,Index,28,0.916209,6.516771
+Cochabamba,Index,28,0.959271,3.742610
+SantaCruz,Index,28,0.977138,3.338623
+National,Inflation,27,0.661235,1.412443
+National Overall,Inflation,27,0.699379,1.224039
+LaPaz,Inflation,27,0.417111,2.108842
+Cochabamba,Inflation,27,0.628251,1.626567
+SantaCruz,Inflation,27,0.764108,1.124019
