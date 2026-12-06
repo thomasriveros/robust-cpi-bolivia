@@ -13604,6 +13604,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 477656,salsa la costeña verde 450 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 477664,salsa la costeña ranchera 450 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 477672,salsa la costeña taquera botella 475 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+477680,salsa la costeña casera mexicana 475 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 478113,jamon linea caliente dillman kg,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 478296,toallas higienicas nosotras buenas noches 10 un,cuidado personal,cuidado familiar,12.1.3,Bienes y Servicios Diversos,subcategory
 478687,leche de soya frutilla 900 ml,lácteos y derivados,leches,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -14292,6 +14293,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 517145,alimento primocao carne veget dp 100g,abarrotes,mascotas,09.3.4,Recreación y Cultura,subcategory
 517146,"masticab mentos rolls hierbabuena 29,5g",abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 517147,masticab fruit tella sandia 40g,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+517149,edulcorante morita c stevia pet 100g,abarrotes,dietéticos y saludables,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 517150,salsa barbacoa artesano dp 200g,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 517152,manteq mani skurzth clasica pet 260g,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 517153,manteq mani skurzth chocolate 260g,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -15544,7 +15546,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 551753,aceituna la despensa verde con pimiento 330 gr,abarrotes,verduras en conserva,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
 551754,aceituna la despensa negra sin corazon 330 gr,abarrotes,verduras en conserva,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
 551756,gaseosa schweppes gingel ale 1.5 l,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
-551757,vino la concep sauv sauv blanc salvaje 7,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
+551757,vino la concepcion sauvignon blanc salvaje 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 551758,yerba mate selecta limon cedron 500 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 551761,te negro helado tai frutos rojos 500 ml,bebidas,bebidas varias,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 551762,te negro helado tai limon 500 ml,bebidas,bebidas varias,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -17284,6 +17286,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554249,sopa de res chemsitos bsa 100 gr,abarrotes,mascotas,09.3.4,Recreación y Cultura,subcategory
 554250,ispis chemsitos bsa 100 gr,abarrotes,mascotas,09.3.4,Recreación y Cultura,subcategory
 554251,edulcorante honny stevia sobres 100 unid,abarrotes,dietéticos y saludables,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+554252,azucar blanca stick 200 unid,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
+554253,azucar morena sachet 200 unid,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554254,avena irupana instantanea cja 300 gr,abarrotes,nutrición infantil,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554258,avena instant kris dp 450g,abarrotes,nutrición infantil,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554259,harina d trigo kriolla 000 1kg,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -17326,8 +17330,12 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554343,cafe molido altura negra dp 500 gr,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554344,sardina san lucas al tomate 425g,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554345,duraznos bon provecho mitades lta 820 gr,abarrotes,frutas en conserva,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
+554346,chili beans bushs best lta 454 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554353,prebiotic soda lunish mango 330 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554354,prebiotic soda lunish strawberry 330 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
+554355,prebiotic soda lunish pasion fruit 330 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
+554360,soda water d maria hibiscus sin azucar 4,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
+554361,sodawater d maria jengibre sin azucar lt,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554466,detergente liquido ola futuro limpieza completa 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 554468,suavizante ropa ola suavecito original 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 554469,suavizante ropa ola futuro sueños de bebe 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -20831,6 +20839,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 660572,ponds cr clarant b3 fps30 100g,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 660573,axe bs indigo haze 12x96g/150ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 660639,guantes de goma industrail,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+660641,desinfectante cremoso archer lavanda sil,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660643,desinfectante cremoso archer cedrón 5 lt,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660644,sedal sh zero caspa 2en1 190ml,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 660645,pl panal bs premium hipoal pakt xxxg 68,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -23095,7 +23104,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 672345,yogurt griego iogo sin azucar 1000 gr,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 672346,yogurt griego iogo natural 1000 gr,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 672348,paneton nova deli pan 650grs,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
-672349,paneton deli chispas de chocolate deli pan 450grs,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
+672349,paneton deli chispas de chocolate deli pan 500grs,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 672350,queque ovoplus vainilla chocolate naranja 12 un,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 672351,queque ovoplus surtido 6 un,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 672352,pre pizza ovoplus 1 un,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -24581,6 +24590,9 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 675051,mini salchicha tipo viena sofia 10 unidades,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 675052,leche de coco yara letra 1lt,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 675053,leche d coco yara tetra 200ml,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+675059,alfajor nevachoc 1 uunidad,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
+675060,alfajor tantaton 1 unidad,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
+675061,micro navideno de alfajores,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 67520,leche de soya norland saborizada 1 l,lácteos y derivados,leches,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 675245,miel de abeja eva promiel 250 gr,abarrotes,"mermel, mieles",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 6753,isotonico activade frutilla 600 ml,bebidas,isotónicos,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
