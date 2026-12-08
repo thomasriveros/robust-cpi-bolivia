@@ -17334,6 +17334,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554353,prebiotic soda lunish mango 330 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554354,prebiotic soda lunish strawberry 330 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554355,prebiotic soda lunish pasion fruit 330 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
+554356,prebiotic soda lunish watermelon 330 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554360,soda water d maria hibiscus sin azucar 4,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554361,sodawater d maria jengibre sin azucar lt,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554466,detergente liquido ola futuro limpieza completa 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -20067,6 +20068,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 657245,pimienta pure ground black mccormick 42 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 657247,sazonador mccormick whole black pepper 0.62 oz,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 657248,condimento mccormick basil leaves 17 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+657270,tab.chocolate amargo c/coca 57% 50gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 657271,barras d cereal irupana choco amara aven,abarrotes,nutrición infantil,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 657273,cheesito fiesta 245 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 657275,barra cereal ajonjoli pasas 12 un,abarrotes,nutrición infantil,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -20838,6 +20840,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 660571,brillina cera crema tierra color sashet,cuidado del hogar,limpieza de living y ropero,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660572,ponds cr clarant b3 fps30 100g,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 660573,axe bs indigo haze 12x96g/150ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
+660638,servilleta estra suave seda doble hoja,cuidado personal,cuidado familiar,05.6.1,"Muebles, Bienes y Servicios Domésticos",rule
 660639,guantes de goma industrail,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660641,desinfectante cremoso archer lavanda sil,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660643,desinfectante cremoso archer cedrón 5 lt,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -24590,6 +24593,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 675051,mini salchicha tipo viena sofia 10 unidades,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 675052,leche de coco yara letra 1lt,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 675053,leche d coco yara tetra 200ml,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+675056,pack tentacion navidad 4u delizia,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 675059,alfajor nevachoc 1 uunidad,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675060,alfajor tantaton 1 unidad,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675061,micro navideno de alfajores,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
