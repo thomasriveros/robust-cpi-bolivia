@@ -7487,7 +7487,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 25054,café buena vista barista blend grano 250 gr,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 25055,café buena vista irupana grano 250 gr,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 250550,lavandina mr.flash 1 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
-25056,gin tonic carmencita mystic 3u 9gr,bebidas,licores,01.1.9,Alimentos y Bebidas No Alcohólicas,rule
+25056,infusion gin tonic carmencita mystic 3 un 9 gr,bebidas,licores,01.1.9,Alimentos y Bebidas No Alcohólicas,rule
 25057,"gin tonic carmencita mix piram 3u 8,5g",bebidas,licores,01.1.9,Alimentos y Bebidas No Alcohólicas,rule
 25058,gin tonic carmencita spicy 3u 9gr,bebidas,licores,01.1.9,Alimentos y Bebidas No Alcohólicas,rule
 25059,gelatina tomay yogurt 230 gr,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -8093,6 +8093,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 26106,chocolate breick frambuesa barra 95 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 26107,chocolate breick relleno cherry 95 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 26108,chocolate breick damasco barra 95 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+26109,kit paella carmencita de verduras 4 porciones 492 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 26110,kit paella carmencita marisco 4p 490 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 26112,aceituna goya rellena queso azul 149 gr,abarrotes,verduras en conserva,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
 26113,aceituna goya rellena salmon ahumado 149 gr,abarrotes,verduras en conserva,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -10831,6 +10832,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 333755,crema hidratante johnsons recién nacido x 200 ml,cuidado del bebé,cuidado del bebé,12.1.3,Bienes y Servicios Diversos,subcategory
 333770,limpiador de baño sapolio quita sarro power plus 750 ml,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 333775,paño bianco piso blanco 1 un,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+333777,repelente tyson familiar crema 60 gr,cuidado personal,cuidado de la piel,05.6.1,"Muebles, Bienes y Servicios Domésticos",rule
 333788,damasco disecado nativa 100 gr,abarrotes,frutas en conserva,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
 333790,cepillo dental oral-b crayon color 5 un,cuidado personal,cuidado bucal,12.1.3,Bienes y Servicios Diversos,subcategory
 333796,papel toalla cocina mili 3 un 200 toallas,cuidado del hogar,limpieza de cocina,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -14285,6 +14287,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 517126,ketchup artesano pet 184g,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 517128,cafe artesano instant fco 200g,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 517137,pack arcor navideno d dulces und,abarrotes,temporada,—,Excluido (temporada),subcategory
+517138,vino kohlberg tannat pnumbra 750ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 517139,alimento primogato pescado dp 85g,abarrotes,mascotas,09.3.4,Recreación y Cultura,subcategory
 517140,alimento primocao cachorro dp 100g,abarrotes,mascotas,09.3.4,Recreación y Cultura,subcategory
 517141,alimento primogato carne dp 85g,abarrotes,mascotas,09.3.4,Recreación y Cultura,subcategory
@@ -14312,6 +14315,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 517182,ron tepuy monumento c estuche 700g,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
 517183,ron tepuy monumento bot 700ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
 517184,ron tepuy destino bot 700 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
+517191,esparrago verde campo verde fco 330g,abarrotes,verduras en conserva,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
 517192,papa guadalajara picante bsa 100g,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 5172,cp frijol alubia hipermaxi 1 kg,granos y hortalizas,fraccionados hipermaxi,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 517200,sodawater d maria pomelo s azuc lta 473m,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -17332,6 +17336,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554338,pack aperol 750ml altosama brut 750ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
 554339,galleta la suprema maria bonita 1 kg,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554340,nachos saladix queso bsa 50 gr,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+554342,nacho saladix ree picante bsa 50 gr,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 554343,cafe molido altura negra dp 500 gr,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554344,sardina san lucas al tomate 425g,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554345,duraznos bon provecho mitades lta 820 gr,abarrotes,frutas en conserva,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -24575,6 +24580,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 674986,jamon pizzero sofia kilogramo,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 674987,paleta monaco vainilla cob chocolate,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 674988,paleta monaco moca cob chocolate 115ml,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+675008,paneton king frutas bolsa laminada azul 700grs,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675010,rosca navidena king fruta y chispas,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675011,chorizo cervecero sofia a granel kgr,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 675012,maple de huevo rolon 30 nidades granel,lácteos y derivados,huevos,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -27602,6 +27608,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 816368,muñeca barbie basica,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
 816369,bebe charlatana,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
 816371,set diseno maletin brazaletes,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+816374,power racers autitos surtidos,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 816376,jgo phase 10,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 816377,vehiculo hot wheels rc,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 816379,vehiculo hot wheels control remoto,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
@@ -30375,6 +30382,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 858659,veston crema para cuero mate 250ml,bazar,automotriz,07.2.1,Transporte,subcategory
 858660,pilas alcalinas power blister aaa4,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 858661,pilas alcalinas power blister aa 4,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
+858665,fmsa nenuco baby talks hacemos pipi,juguetería,juguetería marcas,09.3.1,Recreación y Cultura,subcategory
 858668,fmsa nenuco baby talks nuevos vestidos,juguetería,juguetería marcas,09.3.1,Recreación y Cultura,subcategory
 858669,muneca nenuco con sonajero rosado 700014920,juguetería,juguetería marcas,09.3.1,Recreación y Cultura,subcategory
 858674,coche de construcción,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
@@ -31387,6 +31395,18 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 877711,pat cepillo de mascotas  26,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 877730,collar para mascota de cuerina 2,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 877830,set 6 copas windsor agua,bazar,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+877840,ch 25 50 juguete bloques de construccion aeroespaciales 4 mo,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
+877841,ch 25 51 juguete bloques de construccion militar 4 modelos,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
+877843,ch 25 63 juguete coche toddoterreno c control remoto a pilas,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
+877844,ch 25 64 juguete coche todoterreno control remoto a pilas,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
+877892,ch 121 juguete auto a control remoto con luces,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
+877893,ch 122 juguete auto a control remoto con luces 43x19x15 5cm,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
+877894,ch 134 muneca de 30 48cm con 12 sonidos bebe agua y hace pip,juguetería importación,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+877895,ch 136 muneca de 30 48cm 12 sonidos bebe agua y hace pipi,juguetería importación,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+877899,ch 25 160 juguete camion volqueta a pilas ag13 incluidas,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
+877911,ch 161 juguete camion excavadora a pilas ag13 incluidas,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
+877933,ch 194 juguete coche de carreras c luces y sistema de pulver,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
+877936,ch 195 juguete coche de carreras c luces y sistema de pulver,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 877939,ponchillos impermeable,bazar,camping general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 878011,espatulas mantequilleras 6 pzas color,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 878018,pulverizador,bazar,bijouteria/cuidado personal,05.4.0,"Muebles, Bienes y Servicios Domésticos",rule
