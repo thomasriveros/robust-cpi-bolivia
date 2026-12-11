@@ -4432,6 +4432,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 204243,crema skala divino potao 1kg,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 204244,fijador alberto vo5 392 ml,cuidado del hogar,productos americanos,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 204251,salsa soya sakura 250 ml,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+204262,jaboncillo harmony frutilla 70gr,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
+204263,jaboncillo harmony uva 70gr,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 204279,chocolate para ti naranja 140 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 204310,salsa jerez verde 240 gr,abarrotes,salsas y extracto de tomate,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 204311,jalapeño herdez rodaja escabeche 220 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -6506,7 +6508,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 231569,detergente liq todobrillo olus bebe 3.7l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 231570,detergente liqu todobrillo floral plus 3,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 231571,deterg liq todobrillo plus qmancha 3.7 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
-231572,lavavajilla todo brillo bebe plus 600 ml,cuidado del hogar,limpieza de cocina,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+231572,lavavajilla todo brillo plus bebe 600 ml,cuidado del hogar,limpieza de cocina,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 231581,pack icefresh kids día del niño niña 1 un,cuidado personal,cuidado bucal,12.1.3,Bienes y Servicios Diversos,subcategory
 231582,serum facial neutrogena hydro boost 30 ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 231583,limpia piso repelente bristar dp  900ml,cuidado del hogar,limpieza de living y ropero,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -6666,8 +6668,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 231795,limpia piso lider marine fresh 1800ml,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 231796,limpia psio todo brillo plus floral crem,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 231798,limpia piso todobrillo plus org crema900,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
-231799,limpiapiso todobrillo plus lavanda1800m,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
-231801,limpiapiso todobrillo plus  mascota 1800,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+231799,limpiador de piso todo brillo plus lavanda 1.8 l,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+231801,limpiador de piso todo brillo plus mascotas 1.8 l,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 231802,limpia piso todobrillo plus marino 5l,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 231803,limpiapiso todobrill plus foral crem 5lt,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 231804,limpiapiso todobrillo plus marino 900 ml,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -6737,7 +6739,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 231928,jabon liqu. ballerina  yog berries dp 6,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 231929,jabon liquido ballerina hipoalergénico doypack 650 ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 231930,jabon liquido ballerina avena y almendra doypack 650 ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
-231931,limpiapiso todobrillo repelente plus 1.8,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+231931,limpiador de piso todo brillo plus repelente 1.8 l,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 231933,tripack toalla humeda mami 3x96 unid,cuidado del bebé,cuidado del bebé,12.1.3,Bienes y Servicios Diversos,subcategory
 231934,dulce de leche dlache sin azucar 350gr,lácteos y derivados,dulces de leche y manjares,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 231935,waffle merenda banana 8 unds,congelados,masas y comidas congeladas,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -6780,14 +6782,14 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 232059,crema pp elvive colageno 300ml,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 232060,shampoo elvive colageno 680ml,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 232061,acondic elvive colageno 370ml,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
-232062,detergente todobrillo original 9.5 kg,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+232062,detergente polvo todo brillo original 9.5 kg,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 232064,salsa de tomate barilla tradicional 400 gr,abarrotes,salsas y extracto de tomate,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 232065,mayonesa herdez guacamole 305 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 232066,mayonesa herdez habanero 305 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 232067,mayonesa herdez jalapeño 305 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 232069,mayonesa herdez chipotle 305 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 232078,detergente polvo todo brillo original 500 gr,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
-232079,limpiapiso todobrillo plus floral 1800ml,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+232079,limpiador de piso todo brillo plus floral 1.8 l,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 232084,chocolate para ti caja mimbre surtido 250 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 232234,shampoo classic manzana 950 ml,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 232235,acondicionador classic miel german de trigo,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -6919,6 +6921,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 24032,pack club social original 216 gr,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 24033,calamares goya tinta picante 4 oz,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 24034,pulpo goya aceite oliva 4 oz,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+24036,vino finca el potrillo syrah 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 24040,cereal kelloggs choco krispis 175 gr,abarrotes,nutrición infantil,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 24041,pack primocao original adultos raza medianos y grandes 1 kg,abarrotes,mascotas,09.3.4,Recreación y Cultura,subcategory
 24042,semilla girasol menobol jalapeño 225 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -9655,9 +9658,9 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 31035,jugo aloe vera alovi strawberry 500 ml,bebidas,bebidas varias,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 31037,bebida flow uva jungle 473 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
 310371,ketchup predilecta 400 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
-310372,salsa predilecta barbacue pet 370g,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+310372,salsa predilecta barbecue 370 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 310373,gaseosa cielo pomelo antioxidante 2 l,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
-310374,mayonesa predilecta clasica dp 200g,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+310374,mayonesa predilecta clasica doypack 200 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 310375,jarabe para panqueques magictime pancake butter 24 oz,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 310376,bread crumbs italian magictime 15 oz,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 310377,salsa magictime chicken wing garlic 12 oz,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -10467,7 +10470,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 321943,labial nivea blackberry 4.8 gr,cuidado del hogar,productos americanos,12.1.3,Bienes y Servicios Diversos,rule
 321945,gel fijador aquanet 14.8 oz,cuidado del hogar,productos americanos,12.1.3,Bienes y Servicios Diversos,rule
 321949,limpiapiso todobrillo plus floral 900ml,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
-321950,limpiapiso todobrillo plus marino 1.8ml,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+321950,limpiador de piso todo brillo plus marino 1.8 l,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 321951,limpiapiso todobrillo plus repelent900ml,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 321953,detergente blue up azul 3.5 kg,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 321956,detergente blue up floral 1.8kg,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -17345,6 +17348,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554354,prebiotic soda lunish strawberry 330 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554355,prebiotic soda lunish pasion fruit 330 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554356,prebiotic soda lunish watermelon 330 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
+554358,snack pops dulce de leche 110 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554359,snack pops queso cheddar blanco 110 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554360,soda water d maria hibiscus sin azucar 4,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554361,sodawater d maria jengibre sin azucar lt,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -24016,7 +24020,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 674197,pan molde integral la case 480 gr,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 674198,pan molde de semillas la case 480grs,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 674199,galleta la case surtidas en bandeja 400 gr,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
-674201,postre tradicion sucumbe delizia 200ml,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+674201,postre tradicion sucumbe delizia 200 ml,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 674202,queso fresco cochabamba 500 gr,lácteos y derivados,quesos,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 674203,queso fresco cochabamba kg,lácteos y derivados,quesos,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 674204,yogurt aflanado pil tarija varios sabores 140ml,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -24610,6 +24614,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 675045,pack 3x2 sandwich helado vainilla 100 ml,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 675046,pack 3x2 postre helado yogurt griego cheesecake 850ml,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 675047,pack 3x2 tradicion postre canela leche 850 ml x 1 u,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+675048,rosca navidena la suprema bolsa 600grs,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675051,mini salchicha tipo viena sofia 10 unidades,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 675052,leche de coco yara letra 1lt,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 675053,leche d coco yara tetra 200ml,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -24617,6 +24622,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 675059,alfajor nevachoc 1 uunidad,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675060,alfajor tantaton 1 unidad,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675061,micro navideno de alfajores,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
+675066,paneton chocomendra condor 800gr,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 67520,leche de soya norland saborizada 1 l,lácteos y derivados,leches,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 675245,miel de abeja eva promiel 250 gr,abarrotes,"mermel, mieles",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 6753,isotonico activade frutilla 600 ml,bebidas,isotónicos,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -30451,6 +30457,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 860296,juguete bloques para armar 76 pz,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 860297,juguete bloques para armar 76 pz,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 860337,huevos la codorniz de codorniz 50 un,lácteos y derivados,huevos,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
+860372,ch 28 4 accesorios para bano set x 6pzas color gris,bazar importación,baño general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 860384,bowl de ceramica 18x8 cm,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 860795,caja barbie enganche,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 860797,baldecito mix de 500ml rey hallowen,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
