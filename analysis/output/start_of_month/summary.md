@@ -1,6 +1,6 @@
 # Paper analysis: start-of-month dating
 
-- Tracker data through: 2026-12-10
+- Tracker data through: 2026-04-26
 - Latest official observation placed on: 2026-11-01
 - Official series rebased to July 2024 = 100; synthetic inflation is a 30-day change.
 
@@ -8,36 +8,36 @@
 
 | Region | Metric | N | Correlation | MAD |
 |---|---|---|---|---|
-| National | Index | 28 | 0.943 | 4.416 |
-| National Overall | Index | 28 | 0.895 | 4.855 |
-| LaPaz | Index | 28 | 0.915 | 5.923 |
-| Cochabamba | Index | 28 | 0.936 | 3.777 |
-| SantaCruz | Index | 28 | 0.965 | 3.188 |
-| National | Inflation | 27 | 0.628 | 1.569 |
-| National Overall | Inflation | 27 | 0.629 | 1.368 |
-| LaPaz | Inflation | 27 | 0.425 | 2.067 |
-| Cochabamba | Inflation | 27 | 0.487 | 1.834 |
-| SantaCruz | Inflation | 27 | 0.729 | 1.369 |
+| National | Index | 21 | 0.986 | 2.182 |
+| National Overall | Index | 21 | 0.975 | 5.156 |
+| LaPaz | Index | 21 | 0.986 | 2.826 |
+| Cochabamba | Index | 21 | 0.979 | 2.224 |
+| SantaCruz | Index | 21 | 0.978 | 2.268 |
+| National | Inflation | 20 | 0.800 | 1.256 |
+| National Overall | Inflation | 20 | 0.797 | 1.260 |
+| LaPaz | Inflation | 20 | 0.716 | 1.370 |
+| Cochabamba | Inflation | 20 | 0.713 | 1.441 |
+| SantaCruz | Inflation | 20 | 0.728 | 1.541 |
 
 ## Lag regressions (official MoM inflation on lagged synthetic inflation)
 
 | Dependent | Lag | Method | N | Slope | SE | p | Intercept |
 |---|---|---|---|---|---|---|---|
-| Core-5 | 0 | OLS | 27 | 0.591 | 0.146 | 0.0005 | 0.810 |
-| Core-5 | 0 | OLS (HC1 SEs) | 27 | 0.591 | 0.156 | 0.0002 | 0.810 |
-| Core-5 | 0 | Huber RLM | 27 | 0.621 | 0.127 | 0.0000 | 0.853 |
-| Core-5 | 15 | OLS | 26 | 0.463 | 0.192 | 0.0237 | 0.892 |
-| Core-5 | 15 | OLS (HC1 SEs) | 26 | 0.463 | 0.295 | 0.1165 | 0.892 |
-| Core-5 | 15 | Huber RLM | 26 | 0.322 | 0.185 | 0.0811 | 0.986 |
-| Core-5 | 20 | OLS | 26 | 0.405 | 0.192 | 0.0457 | 0.950 |
-| Core-5 | 20 | OLS (HC1 SEs) | 26 | 0.405 | 0.276 | 0.1429 | 0.950 |
-| Core-5 | 20 | Huber RLM | 26 | 0.253 | 0.170 | 0.1376 | 1.036 |
-| Overall | 0 | OLS | 27 | 0.361 | 0.089 | 0.0004 | 0.823 |
-| Overall | 0 | OLS (HC1 SEs) | 27 | 0.361 | 0.102 | 0.0004 | 0.823 |
-| Overall | 0 | Huber RLM | 27 | 0.399 | 0.070 | 0.0000 | 0.859 |
-| Overall | 15 | OLS | 26 | 0.278 | 0.117 | 0.0256 | 0.887 |
-| Overall | 15 | OLS (HC1 SEs) | 26 | 0.278 | 0.178 | 0.1184 | 0.887 |
-| Overall | 15 | Huber RLM | 26 | 0.162 | 0.093 | 0.0834 | 0.970 |
-| Overall | 20 | OLS | 26 | 0.245 | 0.117 | 0.0468 | 0.920 |
-| Overall | 20 | OLS (HC1 SEs) | 26 | 0.245 | 0.167 | 0.1429 | 0.920 |
-| Overall | 20 | Huber RLM | 26 | 0.139 | 0.093 | 0.1317 | 0.991 |
+| Core-5 | 0 | OLS | 20 | 0.639 | 0.113 | 0.0000 | 0.629 |
+| Core-5 | 0 | OLS (HC1 SEs) | 20 | 0.639 | 0.127 | 0.0000 | 0.629 |
+| Core-5 | 0 | Huber RLM | 20 | 0.682 | 0.109 | 0.0000 | 0.635 |
+| Core-5 | 15 | OLS | 20 | 0.476 | 0.182 | 0.0174 | 0.938 |
+| Core-5 | 15 | OLS (HC1 SEs) | 20 | 0.476 | 0.308 | 0.1223 | 0.938 |
+| Core-5 | 15 | Huber RLM | 20 | 0.460 | 0.161 | 0.0043 | 0.778 |
+| Core-5 | 20 | OLS | 20 | 0.419 | 0.183 | 0.0343 | 1.012 |
+| Core-5 | 20 | OLS (HC1 SEs) | 20 | 0.419 | 0.292 | 0.1507 | 1.012 |
+| Core-5 | 20 | Huber RLM | 20 | 0.338 | 0.180 | 0.0602 | 0.846 |
+| Overall | 0 | OLS | 20 | 0.386 | 0.069 | 0.0000 | 0.733 |
+| Overall | 0 | OLS (HC1 SEs) | 20 | 0.386 | 0.086 | 0.0000 | 0.733 |
+| Overall | 0 | Huber RLM | 20 | 0.431 | 0.062 | 0.0000 | 0.747 |
+| Overall | 15 | OLS | 20 | 0.286 | 0.109 | 0.0173 | 0.923 |
+| Overall | 15 | OLS (HC1 SEs) | 20 | 0.286 | 0.185 | 0.1227 | 0.923 |
+| Overall | 15 | Huber RLM | 20 | 0.213 | 0.105 | 0.0423 | 0.886 |
+| Overall | 20 | OLS | 20 | 0.253 | 0.110 | 0.0335 | 0.967 |
+| Overall | 20 | OLS (HC1 SEs) | 20 | 0.253 | 0.176 | 0.1500 | 0.967 |
+| Overall | 20 | Huber RLM | 20 | 0.163 | 0.093 | 0.0790 | 0.909 |
