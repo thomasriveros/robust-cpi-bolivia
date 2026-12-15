@@ -16074,7 +16074,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 552565,ramen maximo pollo sup picante 85 gr,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 552566,cooler pacena  pack 12 pacena 269,bebidas,cervezas,02.1.3,Bebidas Alcohólicas y Tabaco,subcategory
 552567,vino rosado marquez tannat bonarda,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
-552568,choc taza el ceibo kabum masmellow 45 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+552568,chocolate taza el ceibo kabum masmellow 45 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 552569,choc taza el ceibo kabum quinua 41gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 552570,pack 3 energizante reaktor 350ml,bebidas,energizantes,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 5526,ensalada valleverde italiana 1 un,frutas y verduras,gourmet,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -16537,6 +16537,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 553165,isotonico sante sport fresa wilsterman,bebidas,isotónicos,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 553166,cereal malt-o-meal tootie fruities 30oz,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 553167,galleta carsa super doradita clasica,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
+553169,galleta carsa super doradita saladita,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 553170,galleta carsa mega chip o chip vainilla,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 553171,vino tinto semidulce finca atamisque 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 553172,vino tinto camernere casa solum 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
@@ -16993,7 +16994,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 553768,gaseosa high soda mocochinchi 2 l,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 553769,packs estuche fini escolar und,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 553770,pipocas chocolate leche choco pop 35 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
-553771,pipocas choco pop choc blanco 35 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+553771,pipocas chocolate blanco choco pop 35 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 553772,aloe vera otro mundo mango bot 500 ml,bebidas,bebidas varias,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 553773,cerveza occidental pilsen 473 ml,bebidas,cervezas,02.1.3,Bebidas Alcohólicas y Tabaco,subcategory
 553774,pack cerveza paulaner 3 un + posa vasos,bebidas,cervezas,02.1.3,Bebidas Alcohólicas y Tabaco,subcategory
@@ -22478,6 +22479,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 670097,filete de trucha congelado la red kg,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 670100,salchicha de res sofia 10 un,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 670105,leche frutilla lasteosbol 140 ml,lácteos y derivados,leches,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
+67011,vino bastardo cuetillo tto 750ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 670111,pollerita fridosa al vacio kg,carnes,carnes al vacio externas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 670116,giba fridosa kg,carnes,carnes al vacio externas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 67013,galleta marilan rosquina integral 300 gr,abarrotes,dietéticos y saludables,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -24571,7 +24573,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 674944,yogurt griego fqm maracuya probio c/stev,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 674945,yogurt griego fqm neutro probio c/stevia,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 674946,yogurt bebible fqm frutilla probio c/ste,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
-674947,yogurt bebible fqm mora probio c/stevia 1l,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
+674947,yogurt bebible fqm mora probio c/stevia,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 674950,yogurt kefir delizia frutilla 0 azucar 1000gr,lácteos y derivados,yogures,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 674951,morcilla torito de 4 unid por pieza,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 674952,pack congelado de albondigas de carne stege pza 3x2,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
