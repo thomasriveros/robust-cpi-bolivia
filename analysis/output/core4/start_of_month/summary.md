@@ -1,6 +1,6 @@
 # Paper analysis: Core-4, start-of-month dating
 
-- Tracker data through: 2026-12-15
+- Tracker data through: 2026-12-16
 - Latest official observation placed on: 2026-11-01
 - Official series rebased to July 2024 = 100; synthetic inflation is a 30-day change.
 
