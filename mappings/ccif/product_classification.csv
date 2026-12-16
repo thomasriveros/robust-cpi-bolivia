@@ -9878,7 +9878,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 312179,pack 2 vinos campos de solana innovante tannat,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 31218,vino tesoro cabernet sauvignon 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 312180,pack 2 vinos campos de solana innovante cabernet,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
-312181,haba tostada nutrifoods 130g,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+312181,haba tostada nutrifoods 130 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 312182,miel de abeja terbol colmena frasco 450 gr,abarrotes,"mermel, mieles",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 312183,miel de abeja terbol colmena frasco 230 gr,abarrotes,"mermel, mieles",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 312184,vape waka go strawberry kiwi 10k,bebidas,cigarrillos,02.2.0,Bebidas Alcohólicas y Tabaco,subcategory
@@ -14333,6 +14333,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 517203,sodawater d maria limon sin azuc 473ml,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 517214,energizante sirius lta 269ml,bebidas,energizantes,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 517215,energiznate sirius lta 473ml,bebidas,energizantes,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
+517230,"jugo aloe vera salute pina 1,5lt",bebidas,bebidas varias,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 5173,durazno criollo 1 kg,frutas y verduras,temporada,—,Excluido (temporada),subcategory
 51730,fideo de cecco tagliatelle all uovo 104 250 gr,abarrotes,productos importados,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 517313,vinagre favinco de vino 500 ml,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -15744,6 +15745,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 552103,ginger ale schweppes 350 ml,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 552104,chocolate el ceibo papa noel 80 gr,abarrotes,temporada,—,Excluido (temporada),subcategory
 552105,chocolate el ceibo arbolito navid 50 gr,abarrotes,temporada,—,Excluido (temporada),subcategory
+552106,choc el ceibo estrella  navid 120 gr,abarrotes,temporada,—,Excluido (temporada),subcategory
 552111,vagon breick navideno 150 gr,abarrotes,temporada,—,Excluido (temporada),subcategory
 552112,locomotora breick navidena108 gr,abarrotes,temporada,—,Excluido (temporada),subcategory
 552113,choc breick angelito blanco 75 gr,abarrotes,temporada,—,Excluido (temporada),subcategory
@@ -16203,7 +16205,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 552800,vino piedra negra cabernet sauvignon 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 552801,vino piedra negra pinot gris blanco 750,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 552802,vino piedra negra pinot gris rosado 750,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
-552803,pack paulaner 2oct fest 1radler,bebidas,cervezas,02.1.3,Bebidas Alcohólicas y Tabaco,subcategory
+552803,pack 2paulaner oktoberf 1lemon posa vas,bebidas,cervezas,02.1.3,Bebidas Alcohólicas y Tabaco,subcategory
 552804,pack paulaner 6 sabores 6 posavasos,bebidas,cervezas,02.1.3,Bebidas Alcohólicas y Tabaco,subcategory
 552805,pack paulaner 2 oktoberf vaso 1l 3posav,bebidas,cervezas,02.1.3,Bebidas Alcohólicas y Tabaco,subcategory
 552806,pack 3x2 huevo rolon x 10 unid,lácteos y derivados,huevos,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -17343,6 +17345,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554310,cigarrillo winston yellow mix 20 unid,bebidas,cigarrillos,02.2.0,Bebidas Alcohólicas y Tabaco,subcategory
 554311,cigarr bohem double wine xl 20und,bebidas,cigarrillos,02.2.0,Bebidas Alcohólicas y Tabaco,subcategory
 554312,galleta oreo lata navidena 324 gr,abarrotes,temporada,—,Excluido (temporada),subcategory
+554315,vino barbacana summun cabernet sauv 750m,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 554316,fideo instant kmax pollo pic bsa 123g,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554317,fideo instant kmax picante bsa 123g,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554318,fideo instant kmax queso pic bsa 132g,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -17367,6 +17370,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554360,soda water d maria hibiscus sin azucar 4,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554361,sodawater d maria jengibre sin azucar lt,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554362,mostaza real doypack 200 g,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+554363,chipilos pikpak queso cheddar 220 gr,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554371,salsa barbacoa kris doypack 200 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554372,ketchup tipo americano kris doypack 200,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554466,detergente liquido ola futuro limpieza completa 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -18605,6 +18609,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 624573,gaseosa cascada fresa 2 l,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 624574,gaseosa cascada mandarina 2 l,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 624576,gaseosa cascada papaya neus 2 l,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
+624577,pett 2 litros guarana,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 624589,gaseosa coka quina 2 l,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 624602,agua viscachani mineral sin gas 500 ml,bebidas,aguas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 624610,agua sport limon 600 ml,bebidas,aguas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -26831,6 +26836,18 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 789872,acai con granola polpanorte banana 1020 gr,congelados,pulpas y frutas congeladas,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
 789913,lomo de surubi pez y mar kg,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 789922,salmon filete south wind congelado kg,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
+790022,set de cuentas party,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+790023,set de cuentas design,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+790024,set de cuentas studio,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+790029,mi maletin de postres,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+790035,equipo medico portatil rosa,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+790039,100 juegos clasicos,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
+790041,diamantiny quadro panoramas aves,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
+790042,diamantiny quadro panoramas aves,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
+790047,diamantiny quadro panoramas autos,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
+790048,diamantiny quadro panoramas autos,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
+790053,brb set ropa casual 20pzs,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+790054,brb set diseno ropa brillos 130pzs,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
 790121,pan molde blanco grande victoria 560 gr,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 790211,pan molde victoria blanco chico 280 gr,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 790222,pan molde integral grande victoria 580 gr,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -27765,6 +27782,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 817083,bloques armar camión de bomberos,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 817084,ch 3089 juguete bloques para armar moto 251pzas,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 817085,bloques armar avión militar set por 248 piezas,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
+817087,ch 3272 juguete bloques para armar castillo 178 pzas,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 817088,bloques armar castillo set por 346 piezas,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 817089,ch 3401 juguete bloques para armar coche de carreras 218pzas,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 817092,ch 3430 juguete bloques para armar coche de carreras negro,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
@@ -27780,6 +27798,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 817291,ch 4421 juguete bloques para armar nave espacial 404 pzas,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 817292,ch 4511 juguete bloques para armar centro comercial 810pzas,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 817293,ch 4549 juguete bloques para armar vehiculo tipo jeep con ac,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
+817294,ch 4550 juguete bloques para armar casa con balcones de dos,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 817301,ch 4588 juguete bloques para armar escenario de actuacion 32,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 817302,bloques armar robot set por 407 piezas,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 817303,bloques armar robot vehículo set por 383 piezas,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
@@ -29532,6 +29551,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 853010,metralleta nefr elite tetrad qs4,juguetería,juguetería marcas,09.3.1,Recreación y Cultura,subcategory
 853012,caramelo menthoplus miel 30.6 gr,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 853017,muñeca barbie basica,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+853018,hot wheels autitos pullback,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 853022,vehiculo de carrera rc hot wheels,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 853032,caramelo menthoplus strong 30.6 gr,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 853038,matchbox auto pullback,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
@@ -29539,6 +29559,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 853043,set diseño de brazaletes barbie,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
 853052,caramelo arcor rodajas crazy 465 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 853054,pistola x shot dino attack hunter,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
+853056,metal machines-pista tiburon,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 853096,hervidor briara 1.7 l,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 853106,batidora de mano premier  ed 7737-2,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 853125,copobras plato de 15 cm,bazar,cotillón,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -30420,6 +30441,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 858669,muneca nenuco con sonajero rosado 700014920,juguetería,juguetería marcas,09.3.1,Recreación y Cultura,subcategory
 858674,coche de construcción,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 858676,bebe maggi,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+858679,bebe hora de dormir,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
 858699,barbie set hora del te,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
 858713,juego de mesa ajedrez,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 858715,vinagre castelo de alcohol 750 ml,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -30663,6 +30685,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 863031,esponja de maquillaje beter 22031,bazar,bijouteria/cuidado personal,12.1.3,Bienes y Servicios Diversos,subcategory
 863093,palitos mondadientes bambu fiat lux,bazar,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 863142,tidy cats convencional 6x 1.8kg ar,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
+863149,jan juguete huevo  35,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 863244,li vaso desechable 500ml zerinho,bazar,cotillón,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 863245,li platillo redondo 25und zerinho,bazar,cotillón,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 863258,bolsa de lavado  p condor 1633,bazar,baño general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -30924,6 +30947,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 867546,cepillo detangling beter,bazar,bijouteria/cuidado personal,12.1.3,Bienes y Servicios Diversos,subcategory
 867547,cepillo travel mini  beter,bazar,bijouteria/cuidado personal,12.1.3,Bienes y Servicios Diversos,subcategory
 867548,cepillo plegable c/espejo beter,bazar,bijouteria/cuidado personal,12.1.3,Bienes y Servicios Diversos,subcategory
+867554,jan auto metalicos  55,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 867557,bandeja arenera con tapa,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 867558,juguete raton para mascota,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 867570,corta pelo jamaky jpc90056,bazar,electrodoméstico cuidado personal,12.1.2,Bienes y Servicios Diversos,subcategory
@@ -30987,6 +31011,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 868299,pack shampoo pantene cuidado 2en1 400 ml + acondicionador fuerza,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 868300,gel fijador capilar fixer super extra fuerte pack 12 x 50 gr,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 868301,pack lysoform 285 x 2,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+868305,maletin car case,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 868324,x shot skins jurassic flux,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 868345,rainbocorns puppycorn,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 868351,br wok  24 cm 2 65 l c l  rainbow vd,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -31300,6 +31325,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 873767,sarten brinox para freir 2.65 l,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 873804,foco luminar 3u 27 luz blanca,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 873828,duo rectangu 1.4 lts plasutil,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+873836,ch 25 103 juguete camion mezcladora 44x19x27cm,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
+873837,ch 25 107 juguete camion grua 50x20x27cm,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 873841,ch v4 15 jarra de vidrio 1 35l,bazar importación,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 873842,ch v4 36 vaso de vidrio diseno ondas 470ml,bazar importación,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 873848,set lapices 9000 faber castell,bazar,librería,09.5.4,Recreación y Cultura,subcategory
@@ -31408,6 +31435,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 876734,ch x2 13 bolas navidenas set x16pzas verde rojo blanco dise,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 876735,ch x2 14 bolas navidenas set x16pzas dorado y blanco disenos,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 876736,ch x2 15 bolas navidenas set x24 pzas colores y disenos surt,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+876903,"jean munecas baby cry,14",juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
 876918,lentes año nuevo sombrero,bazar,temporadas restantes,—,Excluido (temporada),subcategory
 876919,jan vinchas metalico 12,bazar,bijouteria/cuidado personal,12.1.3,Bienes y Servicios Diversos,subcategory
 876920,lentes para año nuevo,bazar,temporadas restantes,—,Excluido (temporada),subcategory
@@ -31429,19 +31457,27 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 877711,pat cepillo de mascotas  26,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 877730,collar para mascota de cuerina 2,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 877830,set 6 copas windsor agua,bazar,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+877839,ch 25 43 juguete bloques x322 pzas p/armar coche deportivo,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 877840,ch 25 50 juguete bloques de construccion aeroespaciales 4 mo,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 877841,ch 25 51 juguete bloques de construccion militar 4 modelos,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 877843,ch 25 63 juguete coche toddoterreno c control remoto a pilas,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 877844,ch 25 64 juguete coche todoterreno control remoto a pilas,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
+877848,ch 25 129 juego de cocina x25 pzas estuche disnosaurio rosa,juguetería importación,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+877859,ch 25 170 kit x300pzas para manualidades pulseras collares,juguetería importación,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+877887,ch 25 88 juego kit medico x8pzas 43x33 5x15cm,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
+877889,ch 25 116 juguete yate p munecas inc muneca 31 5x18x22cm,juguetería importación,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+877891,ch 25 117 juguete auto deportivo p munecas c luces y musica,juguetería importación,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
 877892,ch 121 juguete auto a control remoto con luces,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 877893,ch 122 juguete auto a control remoto con luces 43x19x15 5cm,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 877894,ch 134 muneca de 30 48cm con 12 sonidos bebe agua y hace pip,juguetería importación,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
 877895,ch 136 muneca de 30 48cm 12 sonidos bebe agua y hace pipi,juguetería importación,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+877896,ch 25 137 muneco 30 48cm 12 sonidos bebe agua y hace pipi c,juguetería importación,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
 877899,ch 25 160 juguete camion volqueta a pilas ag13 incluidas,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 877911,ch 161 juguete camion excavadora a pilas ag13 incluidas,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 877933,ch 194 juguete coche de carreras c luces y sistema de pulver,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 877936,ch 195 juguete coche de carreras c luces y sistema de pulver,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 877939,ponchillos impermeable,bazar,camping general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+877957,ch p4 28 juego bloques x330 pzas helicoptero,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 878011,espatulas mantequilleras 6 pzas color,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 878018,pulverizador,bazar,bijouteria/cuidado personal,05.4.0,"Muebles, Bienes y Servicios Domésticos",rule
 878068,vasos termico 240 ml 25 u,bazar,cotillón,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -31794,7 +31830,13 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 891856,alcaparra carbonell 60 gr,abarrotes,verduras en conserva,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
 891950,chocolate cofler block 110 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 891966,snack dentibox navideno x12 unid.,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
+891986,muneca mi 1ra bebe,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+891988,muneca bebe adorable,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+891989,girabrilla bolso lentejuelas reverse,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
 891990,refresco milk shake kris vainilla 120 gr,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+891992,girabrilla rinonera unicornio,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+891994,girabrilla cartera lentejuelas reverse,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
+891995,bebe suavecita clasica,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
 892000,juguete maleta con accesorios,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 892017,refresco milk shake kris coco 120 gr,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 892022,refresco milk shake kris chocolate 120 gr,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -32146,6 +32188,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 919316,siliconao mascota avena procao 500 ml,bazar,automotriz,07.2.1,Transporte,subcategory
 919317,siliconao mascota avena procao 500 ml,bazar,automotriz,07.2.1,Transporte,subcategory
 919384,batidora black decker con bowl,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
+919716,cb.juguete didactico - 30,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 9199,vino concepcion estirpe blanco 700 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 920081,pyrex redondo con tapa,bazar,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 920086,pyrex rectangular grande con tapa,bazar,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
