@@ -9220,7 +9220,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 305110,picante de aji colorado b&r foods 400 gr,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 305146,milanesa sofia de pollo 4 un,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 30515,achocolatado chocomiki 1 kg,abarrotes,nutrición infantil,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
-305151,paprika brixy 370 gr,abarrotes,verduras en conserva,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
+305151,paprika brixy 370 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 305152,mermelada del valle guayaba 350 gr,abarrotes,"mermel, mieles",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 305159,lavavajilla sapolio naranja 500 ml,cuidado del hogar,limpieza de cocina,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 305179,cafe iguazu gourmet 50 gr,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -14394,6 +14394,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 517236,licor dos soles triple sec 750ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
 517238,jugo aloe vera frutilla pet 500ml,bebidas,bebidas varias,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 517244,isotonico sante frambuesa zero 1lt,bebidas,isotónicos,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
+517247,cerveza michelob ultra lta 269ml,bebidas,cervezas,02.1.3,Bebidas Alcohólicas y Tabaco,subcategory
 5173,durazno criollo 1 kg,frutas y verduras,temporada,—,Excluido (temporada),subcategory
 51730,fideo de cecco tagliatelle all uovo 104 250 gr,abarrotes,productos importados,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 517313,vinagre favinco de vino 500 ml,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -16599,6 +16600,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 553165,isotonico sante sport fresa wilsterman,bebidas,isotónicos,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 553166,cereal malt-o-meal tootie fruities 30oz,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 553167,galleta carsa super doradita clasica,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
+553168,galleta carsa super doradita mantequilla 110 gr,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 553169,galleta carsa super doradita saladita,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 553170,galleta carsa mega chip o chip vainilla,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 553171,vino tinto semidulce finca atamisque 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
@@ -17445,6 +17447,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554372,ketchup tipo americano kris doypack 200,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554375,bombon breick m chrismas surt lta 200g,abarrotes,temporada,—,Excluido (temporada),subcategory
 554380,sriracha hot chili sauce 255 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
+554381,nutella biscuits 276 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554466,detergente liquido ola futuro limpieza completa 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 554468,suavizante ropa ola suavecito original 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 554469,suavizante ropa ola futuro sueños de bebe 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -18653,6 +18656,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 620163,ch taza ceramica,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 620225,ch taza ceramica,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 620344,cinta navideña verde 52x9 m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+620345,cinta navideña azul 52x9 m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 620610,refresco sprim melon 25 gr,bebidas,refrescos en polvo,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 621425,cereal oreo 311 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 62151,marshmallows promos bco fat free 454 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -20989,6 +20993,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 660665,clear men sh antic ice cool mtl 200ml,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 660666,dove deo aer ap roma granad 150ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 660668,dove deo aer ap pomelo 72h 150ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
+660689,pastilla p/inodoro frecura marina tripac,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+660690,pastilla p/inodoro labanda tripack 40 g,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660691,papel toalla nobby natureza x2r,cuidado del hogar,limpieza de cocina,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660693,papel toalla nobby natureza x6r,cuidado del hogar,limpieza de cocina,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660711,galleta noel octagonal surtida 260 gr,abarrotes,temporada,—,Excluido (temporada),subcategory
@@ -21976,6 +21982,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 668737,tinte excellence tono 9u rubio claro cenizo,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 668738,shampoo selfy cebolla 1000 gr,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 668739,servilleta hogar navideña,cuidado personal,cuidado familiar,05.6.1,"Muebles, Bienes y Servicios Domésticos",rule
+668740,servilleta hogar exclusive navideña,cuidado personal,cuidado familiar,05.6.1,"Muebles, Bienes y Servicios Domésticos",rule
 668741,desodorante santiago spray 80 ml,cuidado del hogar,limpieza de zapatos,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 668742,crema santiago cuero mate 100 ml,cuidado del hogar,limpieza de zapatos,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 668743,esponja santiago limpieza de zapato 7 ml,cuidado del hogar,limpieza de zapatos,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -26565,15 +26572,15 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 785026,pacu partido congelado el super tambaqui kg,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 785033,shampoo selfy anticaspa 1000 ml,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 785126,queso colinas del sol de un tar 200 gr,lácteos y derivados,quesos,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
-785137,"botella p/ agua san remo 2,50 l 767/40e",bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-785142,"br botella rectang plastico sanremo 3,5l",bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+785137,botella para agua san remo 2.5 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+785142,botella rectangular de plastico san remo 3.5 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 785156,queque marmolado kositas 1100 gr,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 785157,resaltador faber castell amarillo,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 785162,resaltador faber castell verde,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 785177,resaltador faber castell celeste,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 785182,resaltador faber castell rosado,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 785186,queque marmolado kositas 600 gr,pastelería y masas típicas,pastelería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
-785211,"br botella rectang plastico sanremo 1,75l",bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+785211,botella rectangular de plastico san remo 1.75 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 785214,pato entero congelado don jose kg,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 785218,salami chico stege al peso,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 785220,cuñape san javier abizcochado picante 200 gr,pastelería y masas típicas,masas típicas externas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -26805,7 +26812,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 788572,chocolate cofler block mani 38 gr,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 788592,chicle topline sin azucar fruta 11 gr,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 788676,chicle topline sin azucar strong 11 gr,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
-788790,"br botella red plastico sanremo 1,6l",bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+788790,botella redonda de plastico san remo 1.6 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 788809,pote hermetico tapa rosca san remo 1 lt,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 788874,tomatodo san remo 500 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 789020,resaltador faber castell naranja,bazar,librería,09.5.4,Recreación y Cultura,subcategory
@@ -27230,7 +27237,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 802938,ch 1 83 recipiente alto 11x7cm,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 802961,ch 51 3 reloj despertador bicolor surtido 10x5x15cm,bazar importación,living y dormitorio,12.3.1,Bienes y Servicios Diversos,rule
 802992,ch 51 9 reloj despertador redondo con patitas 10 5x5cm,bazar importación,living y dormitorio,12.3.1,Bienes y Servicios Diversos,rule
-803051,porta tostada san remo 683,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+803051,porta tostada sanremo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 803053,porta huevo san remo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 803054,porta sandwichera san remo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 803063,ch 51 22 reloj despertador rectangular a pilas aaa 15x6x3cm,bazar importación,living y dormitorio,12.3.1,Bienes y Servicios Diversos,rule
@@ -27595,39 +27602,39 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 809929,ch 29 13 vajilla mapache para ninos set x5pzas,bazar importación,artículos para bebé,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809930,vajilla de bambu princesa para niñas set 5 un,bazar importación,artículos para bebé,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809931,timbre halloween con luces y sonido 19x11 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
-809949,br azucarero plastico sanremo 350ml,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+809949,azucarero de plastico san remo 350 ml,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809956,acondic tralal kids hidra 480 ml,cuidado del bebé,kids,12.1.3,Bienes y Servicios Diversos,subcategory
 809976,crema de peinar tralala kids 300 ml,cuidado del bebé,kids,12.1.3,Bienes y Servicios Diversos,subcategory
-809978,br porta detergente plastico sanremo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-809980,br juego taza medidora plastico sanremo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+809978,porta detergente de plástico san remo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+809980,juego taza medidora de plastico san remo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809984,br organizador pia plastico sanremo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-809985,br servilletero plastico sanremo,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-809988,br juego hermetico plastico sanremo 3 un,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+809985,servilletero de plastico sanremo,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+809988,juego hermetico de plastico san remo 3 un,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809990,br hermetico plastico sanremo 400ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-809992,br hermetico red plastico sanremo 620ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-809993,br hermetico red plastico sanremo 1 3l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-809994,br hermetico cuad plastico sanremo 800ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-809995,br hermetico cuad plastico sanremo 1 9l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+809992,hermetico redondo de plastico sanremo 620 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+809993,hermetico redondo de plastico sanremo 1.3 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+809994,hermetico cuadrado de plastico sanremo 800 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+809995,hermetico cuadrado de plastico sanremo 1.9 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 810053,crema ponds clarante piel seca 100 gr,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 810060,locion ponds dual biohidratacion 200 ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 810075,crema ponds rejuvenes 50 gr.,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
-810173,br hermetico plastico sanremo 7l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-810174,br set taper  plastico sanremo 4 un 280mlml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-810175,br set taper  plastico sanremo 4 un 360ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810173,hermetico de plastico sanremo 7 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810174,set de tapers de plastico san remo 280 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810175,set de tapers de plastico san remo 360 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 810178,br pastillero dia y noche plastico sanremo,bazar importación,bijouteria/cuidado personal,06.1.2,Salud,rule
-810182,br hermetico rectang plastico sanremo 430ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-810183,br hermetico rectang plastico sanremo 700ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810182,hermetico rectangular de plastico san remo 430 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810183,hermetico rectangular de plastico san remo 700 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 810185,br hermetico recta plastico sanremo 1.26l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-810242,br hermeticos plastico sanremo 72 un,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-810243,br juego jarra 2l 4 vasos plastico sanremo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-810244,br juego hermetico plast sanremo 3 un 1 1l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-810245,br juego hermetico plast sanremo 3 un 1 3l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-810246,br juego hermet plastico sanremo 3un 480ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-810249,br porta tapas plastico sanremo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-810250,br jarra plastico sanremo 2000ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-810251,br juego hermet plast sanremo 280ml 10un,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-810255,br hermetico ps sanremo 1 5l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-810258,br botella gole gut plastico sanremo 500ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810242,hermeticos de plastico san remo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810243,juego de jarra con 4 vasos de plástico san remo 2 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810244,juego hermetico de plastico sanremo 1.1 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810245,juego hermetico de plastico sanremo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810246,juego hermetico de plastico san remo 3 un 480 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810249,porta tapas de plástico san remo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810250,jarra de plastico san remo 2000 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810251,juego hermetico de plastico san remo 280 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810255,hermetico plastico san remo 1.5 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+810258,botella gole gut de plastico san remo 500 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 810262,ch 219 8 salero y pimentero muneco de nieve,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 810265,lechera papá noel 450 ml,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 810266,ch 216 1 bandeja navidena muneco de nieve 24x17cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -27944,8 +27951,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 817423,br ox vajilla 20 piezas gray 136453,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 817426,br ox set de vajilla x20 pzas llano monet 141434,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 817438,br ox vajilla 20 piezas tie dye 136294,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-817448,br hermetico ps sanremo 500ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-817460,br hermetico rectang plastico sanremo 3 2l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+817448,hermetico plastico san remo 500 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+817460,hermetico rectangular de plastico sanremo 3.2 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 817463,br porta cepillo dientes plastico sanremo,bazar importación,baño general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 817465,guantes agarradores de olla diseño a rayas 2 piezas,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 817466,guantes agarradores de olla diseño de cocina 2 piezas,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -28612,6 +28619,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 838763,ch s 55 auriculares inalambricos,bazar importación,computadoras/camaras/filma y  accesorio,09.1.3,Recreación y Cultura,subcategory
 838767,alfombra para exterior 35x58 cm surtido,bazar importación,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 838772,ch 25 10 alfombra welcome de colores 38x58cm,bazar importación,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+838776,kit decorativo año nuevo,bazar,cotillón,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 838781,jan flores de navidad de bs 12,bazar,temporada navidad,—,Excluido (temporada),subcategory
 838785,jan flores de arbol navidad bs 14,bazar,temporada navidad,—,Excluido (temporada),subcategory
 838802,ch 33 91 set de bano x4pzas blanco,bazar importación,baño general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -31500,7 +31508,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 876174,mascara faciales,bazar,bioseguridad,06.1.2,Salud,rule
 876184,leche light delizia larga vida 800 ml,lácteos y derivados,leches,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 876234,lapices de colores faber castell 24 colores + 2 lapices,bazar,librería,09.5.4,Recreación y Cultura,subcategory
-876236,fri candado n60.bs 35,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
+876236,candado n60,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 876240,forrro precortado a4 vinifan,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 876243,folder vinifan oficio doble tapa surtido,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 876265,crayones vinifan 12 colores,bazar,librería,09.5.4,Recreación y Cultura,subcategory
@@ -31546,7 +31554,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 876920,lentes para año nuevo,bazar,temporadas restantes,—,Excluido (temporada),subcategory
 877000,jan velas artificial 12,bazar,temporada navidad,—,Excluido (temporada),subcategory
 8773,yerba mate selecta moringa cola de caballo 500 gr,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
-877300,jarra san remo 3.8lt,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+877300,jarra sanremo 3.8 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 877316,espuma carnavalera fiesta 1000 ml,bazar,temporada carnaval,—,Excluido (temporada),subcategory
 877362,espuma carnavalera fiesta 360 ml,bazar,temporada carnaval,—,Excluido (temporada),subcategory
 8774,yerba mate selecta guarana energy 500 gr,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -31616,15 +31624,15 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 878591,fideo colavita gemelli 500 gr,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 878629,foco lunimar led 8wluz calida g45,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 878630,foco lunimar led 8w luz blanca g45,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
-878645,"br 72 10 hermetico fiambr plastico sanremo 1,4l",bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-878659,br 124 10 hermetico cuad plastico sanremo 530ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-878662,br botella termica plastico amar 1l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+878645,fiambrera hermetica de plastico sanremo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+878659,hermetico cuadrado de plastico sanremo 530 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+878662,botella termica de plastico amarilla 1 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 878668,foco led dega luz blanca 30watts,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 878672,plesco juego hermetico decorado,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-878674,br 1018 1 botella termica plastico amar 1l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+878674,botella termica de plastico amarilla 1 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 878693,juego didactico niños carton,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 878696,juego mesa didactica niños,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
-878732,br 480 2 hermetico plastico  sanremo 3200ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+878732,hermetico de plastico sanremo 3200 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 878740,bolsa de regalo 2,bazar,regalos/adornos,09.5.4,Recreación y Cultura,rule
 878748,vaporizador,bazar,bioseguridad,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 878772,smartlife exprimidor inox 0.8l,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -31649,7 +31657,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 879232,miel de abeja del bosque tropical 500 gr,abarrotes,"mermel, mieles",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 879247,miel de abeja del bosque tropical 300 gr,abarrotes,"mermel, mieles",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 879250,porta pan molde san remo  338,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-879253,porta torta mediano 335/3 san remo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+879253,porta torta mediano san remo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 879269,juguete arco y flecha,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 879274,ca jug.set bijiteria didactica.62,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
 879280,pote plastico c/tapa 140ml x25 copobras,bazar,cotillón,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -31734,7 +31742,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 883296,limpiador de inyectores stp 236ml,bazar,automotriz,07.2.1,Transporte,subcategory
 883318,cuaderno foroni racing espiral carta 200 hojas,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 883327,adorno mister pasto,bazar,jardinería general,09.3.3,Recreación y Cultura,subcategory
-883386,jarra medidora san remo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+883386,jarra medidora sanremo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 883415,tapetes procao para mascotas 30 un,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 883416,tapetaso mascota mascotas precuentrem,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 883455,boligrafo monami rayadito 6 un,bazar,librería,09.5.4,Recreación y Cultura,subcategory
@@ -31757,9 +31765,9 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 883756,vasos 4 piezas san remo 0.27l 787/2c,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 883761,tapers san remo 360/2,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 883776,taper mediano san remo 365/2,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-883796,taper pequeno san remo 450/2,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-883805,taper mediano san remo 455/2,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-883865,br taper hermet cuad plastico sanremo 450ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+883796,taper pequeño sanremo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+883805,taper mediano sanremo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+883865,taper hermetico cuadrado de plastico san remo 450 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 883903,hervidor premier de agua,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 883905,batidora premier ed 3307,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 883908,juguete de mesa bingo,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
@@ -31789,7 +31797,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 884938,shampoo 1 visto shampoo 1recuentre3,bazar,automotriz,07.2.1,Transporte,subcategory
 884945,envase de salsa basa 400 ml,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 884959,juguete pista de auto,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
-884968,porta galleta san remo 696,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+884968,porta galleta sanremo,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 885331,tr 1427 botella aceitera 750 cc,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 885332,tr 5332 botella aceitera 500 cc,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 88536,milanesa de carne hipermaxi kg,carnes,carnes procesadas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -32140,7 +32148,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 9049,fideo la suprema canuto 400 gr,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 90492,fregol negro el cocinero 400 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 9050,fideo la suprema codo mediano 400 gr,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
-905021,jarras san remo 1.5 ltr 793/2,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+905021,jarras sanremo 1.5 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 905057,jan bandana carnavalera,bazar,temporada carnaval,—,Excluido (temporada),subcategory
 90506,frejol carioca el cocinero 400 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 9051,fideo la suprema gusanito 400 gr,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -32439,7 +32447,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 927439,cuaderno top espiral carta 100 hojas,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 927442,hoja de carpeta lider color 500 hojas,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 927587,licuadora arno opimix + vaso,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
-927609,br frasco hermetico red plastico sanremo 480ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+927609,frasco hermetico redondo de plastico san remo br 480 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 928001,juego de cubiertos tramontina new,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 928029,jan manteles tela navidad  68,bazar,temporada navidad,—,Excluido (temporada),subcategory
 928346,fri estuches escolar 39,bazar,librería,09.5.4,Recreación y Cultura,subcategory
@@ -32660,7 +32668,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 954998,taper good y good cuadrado 3.7 l,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 956514,biberon nuby 7 oz 2m con agarrador,bazar,articulos de bebé,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 956809,film plastico pvc alpfilm 28 cm 100 m,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-957048,br set taper 5pcs  plastico sanremo 580ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+957048,set de tapers de plastico san remo 5 piezas 580 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 957049,br set taper 5pcs plastico sanremo 530ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 957074,alcancia hipermaxi chanchito,bazar,regalos/adornos,09.3.3,Recreación y Cultura,subcategory
 957284,agenda 2026,bazar,librería,09.5.4,Recreación y Cultura,subcategory
@@ -32737,17 +32745,17 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 9718,tripack gaseosa coca cola 2.5 l,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 97215,atun van camps aceite oliva 3 un 80 gr,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 97267,atun van camps al agua 3 un 80 gr,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
-972679,br set taper plastico sanremo 2un 800ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-972680,tapers x 3pzs facil 130/6ce,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+972679,set de tapers de plastico sanremo 800 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+972680,tapers facil set por 3 piezas,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 972689,contenedor p cafe facil 435 3e,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 974249,br tapper hermetico red plastico sanremo 230ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-974250,br taper hermetico red plastico sanremo 440ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-974251,br taper hermetico red plastico sanremo 680ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-974253,contenedor redondo 1.3l facil,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-974254,contenedor cuadrado 120/6e facil,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+974250,taper hermetico redondo de plastico san remo 440 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+974251,taper hermetico redondo de plastico sanremo 680 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+974253,contenedor redondo facil 1.3 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+974254,contenedor cuadrado facil,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 974255,br taper hermetico cuad plastico sanremo 360ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-974256,br taper hermetico cuad plastico sanremo 530ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-974257,contenedor cuadrado 125/6e facil,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+974256,taper hermetico cuadrado de plastico sanremo 530 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+974257,contenedor cuadrado facil,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 974280,flotador aro fantasia adulto,bazar,temporada verano,—,Excluido (temporada),subcategory
 976413,lapiz bic hbn2,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 976416,boligrafo bic verde cristal,bazar,librería,09.5.4,Recreación y Cultura,subcategory
@@ -32854,8 +32862,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 990548,pyrex cuadrado con tapa,bazar,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 990664,lapices de colores faber castell acuarelable 12 colores,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 990665,lapices de colores faber castell acuarelable 24 colores,bazar,librería,09.5.4,Recreación y Cultura,subcategory
-990682,botella deportiva san remo 750ml 757/30,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-990685,botella depor/500ml san remo 756/30e,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+990682,botella deportiva san remo 750 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
+990685,botella deportiva san remo 500 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 990880,crayones delgado artesco x 12und.,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 990881,crayons gruesos artesco x 12und.,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 990889,lapices de colores artesco corto 12 colores,bazar,librería,09.5.4,Recreación y Cultura,subcategory
