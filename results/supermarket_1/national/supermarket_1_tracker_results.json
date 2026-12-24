@@ -7022,5 +7022,13 @@
         "cochabamba_cpi":132.5422645845,
         "la_paz_cpi":131.2575923581,
         "santa_cruz_cpi":132.7979166414
+    },
+    {
+        "date":"2026-12-24",
+        "data_source":"2026_12.csv",
+        "cpi":132.1491244985,
+        "cochabamba_cpi":132.5445295369,
+        "la_paz_cpi":131.2643724132,
+        "santa_cruz_cpi":132.7979654398
     }
 ]
