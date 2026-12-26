@@ -1,6 +1,6 @@
 # Paper analysis: Core-4, start-of-month dating
 
-- Tracker data through: 2026-12-25
+- Tracker data through: 2026-12-26
 - Latest official observation placed on: 2026-11-01
 - Official series rebased to July 2024 = 100; synthetic inflation is a 30-day change.
 
@@ -12,7 +12,7 @@
 | National Overall | Index | 28 | 0.917 | 4.299 |
 | LaPaz | Index | 28 | 0.921 | 6.891 |
 | Cochabamba | Index | 28 | 0.951 | 4.289 |
-| SantaCruz | Index | 28 | 0.970 | 3.634 |
+| SantaCruz | Index | 28 | 0.970 | 3.635 |
 | National | Inflation | 27 | 0.604 | 1.652 |
 | National Overall | Inflation | 27 | 0.647 | 1.274 |
 | LaPaz | Inflation | 27 | 0.419 | 2.304 |

@@ -2309,7 +2309,7 @@
         "cpi":114.9014791808,
         "Alimentos y Bebidas No Alcoh\u00f3licas":113.8553698945,
         "Bebidas Alcoh\u00f3licas y Tabaco":110.9428702488,
-        "Bienes y Servicios Diversos":119.8917489621,
+        "Bienes y Servicios Diversos":119.891748962,
         "Muebles, Bienes y Servicios Dom\u00e9sticos":113.933511467
     },
     {
@@ -3551,7 +3551,7 @@
         "cpi":137.9968520824,
         "Alimentos y Bebidas No Alcoh\u00f3licas":134.6397170907,
         "Bebidas Alcoh\u00f3licas y Tabaco":128.8399241315,
-        "Bienes y Servicios Diversos":149.4579332773,
+        "Bienes y Servicios Diversos":149.4579332772,
         "Muebles, Bienes y Servicios Dom\u00e9sticos":140.0315570908
     },
     {
@@ -4269,7 +4269,7 @@
         "date":"2025-11-15",
         "data_source":"2025_11.csv",
         "cpi":136.7802797755,
-        "Alimentos y Bebidas No Alcoh\u00f3licas":134.5757133008,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":134.5757133007,
         "Bebidas Alcoh\u00f3licas y Tabaco":132.3029575761,
         "Bienes y Servicios Diversos":145.11162591,
         "Muebles, Bienes y Servicios Dom\u00e9sticos":136.8944161285
@@ -5051,7 +5051,7 @@
     {
         "date":"2026-02-10",
         "data_source":"2026_02.csv",
-        "cpi":135.0367833777,
+        "cpi":135.0367833776,
         "Alimentos y Bebidas No Alcoh\u00f3licas":134.0148499763,
         "Bebidas Alcoh\u00f3licas y Tabaco":132.2590655234,
         "Bienes y Servicios Diversos":139.5921524352,
@@ -5458,7 +5458,7 @@
         "data_source":"2026_03.csv",
         "cpi":133.0500436972,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.1745353605,
-        "Bebidas Alcoh\u00f3licas y Tabaco":131.0072968084,
+        "Bebidas Alcoh\u00f3licas y Tabaco":131.0072968083,
         "Bienes y Servicios Diversos":138.1476033505,
         "Muebles, Bienes y Servicios Dom\u00e9sticos":130.9122636759
     },
@@ -5467,7 +5467,7 @@
         "data_source":"2026_03.csv",
         "cpi":133.0500436972,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.1745353605,
-        "Bebidas Alcoh\u00f3licas y Tabaco":131.0072968084,
+        "Bebidas Alcoh\u00f3licas y Tabaco":131.0072968083,
         "Bienes y Servicios Diversos":138.1476033505,
         "Muebles, Bienes y Servicios Dom\u00e9sticos":130.9122636759
     },
@@ -6095,7 +6095,7 @@
     {
         "date":"2026-06-06",
         "data_source":"2026_06.csv",
-        "cpi":131.3412349329,
+        "cpi":131.3412349328,
         "Alimentos y Bebidas No Alcoh\u00f3licas":130.5786634228,
         "Bebidas Alcoh\u00f3licas y Tabaco":128.7335627022,
         "Bienes y Servicios Diversos":136.4901078369,
@@ -6449,7 +6449,7 @@
         "cpi":130.0123270946,
         "Alimentos y Bebidas No Alcoh\u00f3licas":129.0963234961,
         "Bebidas Alcoh\u00f3licas y Tabaco":127.7655918858,
-        "Bienes y Servicios Diversos":135.2644313783,
+        "Bienes y Servicios Diversos":135.2644313782,
         "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8923923933
     },
     {
@@ -7472,7 +7472,7 @@
     {
         "date":"2026-11-06",
         "data_source":"2026_11.csv",
-        "cpi":132.6887017656,
+        "cpi":132.6887017655,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.1686715287,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.6376577867,
         "Bienes y Servicios Diversos":138.0043999949,
@@ -7512,7 +7512,7 @@
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0030865501,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.3618510296,
         "Bienes y Servicios Diversos":137.1427478421,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.4926227677
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.4926227676
     },
     {
         "date":"2026-11-11",
@@ -7521,7 +7521,7 @@
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0030865501,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.3618510296,
         "Bienes y Servicios Diversos":137.1427478421,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.4926227677
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.4926227676
     },
     {
         "date":"2026-11-12",
@@ -7544,379 +7544,388 @@
     {
         "date":"2026-11-14",
         "data_source":"2026_11.csv",
-        "cpi":132.3333942683,
+        "cpi":132.3333908915,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0787328042,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.5870863325,
         "Bienes y Servicios Diversos":136.8566317416,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.957974413
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.9579513251
     },
     {
         "date":"2026-11-15",
         "data_source":"2026_11.csv",
-        "cpi":132.3252202127,
+        "cpi":132.3252182077,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0714172876,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.5870863325,
         "Bienes y Servicios Diversos":136.8545015546,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.937291074
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.9372773649
     },
     {
         "date":"2026-11-16",
         "data_source":"2026_11.csv",
-        "cpi":132.3208541734,
+        "cpi":132.3208521683,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0647010508,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.5870863325,
         "Bienes y Servicios Diversos":136.85453402,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.937291074
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.9372773649
     },
     {
         "date":"2026-11-17",
         "data_source":"2026_11.csv",
-        "cpi":132.6194487181,
+        "cpi":132.6193812145,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.1921576295,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.5976576199,
         "Bienes y Servicios Diversos":137.9276181788,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0775068752
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0770453415
     },
     {
         "date":"2026-11-18",
         "data_source":"2026_11.csv",
-        "cpi":132.7648669731,
+        "cpi":132.7647949589,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.414676219,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.6772643431,
         "Bienes y Servicios Diversos":137.9136518837,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0872232304
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.086730857
     },
     {
         "date":"2026-11-19",
         "data_source":"2026_11.csv",
-        "cpi":132.7576616051,
+        "cpi":132.757620275,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.418677071,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.7189978724,
         "Bienes y Servicios Diversos":137.9081115579,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0209919396
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0207093587
     },
     {
         "date":"2026-11-20",
         "data_source":"2026_11.csv",
-        "cpi":132.7620341955,
+        "cpi":132.7619928654,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.4253943136,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.7189978724,
         "Bienes y Servicios Diversos":137.9081115579,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0209919396
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0207093587
     },
     {
         "date":"2026-11-21",
         "data_source":"2026_11.csv",
-        "cpi":132.6432026319,
+        "cpi":132.6431589429,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.248541684,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.7189978724,
         "Bienes y Servicios Diversos":137.8835720969,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0261032867
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0258045773
     },
     {
         "date":"2026-11-22",
         "data_source":"2026_11.csv",
-        "cpi":132.6482866931,
+        "cpi":132.6482365974,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.2532175978,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.7189978724,
         "Bienes y Servicios Diversos":137.8835720969,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0400529895
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0397104766
     },
     {
         "date":"2026-11-23",
         "data_source":"2026_11.csv",
-        "cpi":132.6482866931,
+        "cpi":132.6482365974,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.2532175978,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.7189978724,
         "Bienes y Servicios Diversos":137.8835720969,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0400529895
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0397104766
     },
     {
         "date":"2026-11-24",
         "data_source":"2026_11.csv",
-        "cpi":132.6314596231,
+        "cpi":132.6314095274,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.2302454104,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.6788140251,
         "Bienes y Servicios Diversos":137.8779413525,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0400529895
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0397104766
     },
     {
         "date":"2026-11-25",
         "data_source":"2026_11.csv",
-        "cpi":132.6331786278,
+        "cpi":132.6331285321,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.2328449871,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.6788140251,
         "Bienes y Servicios Diversos":137.8780889653,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0400529895
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0397104766
     },
     {
         "date":"2026-11-26",
         "data_source":"2026_11.csv",
-        "cpi":132.5967846181,
+        "cpi":132.5967486356,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.2637499292,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.6788140251,
         "Bienes y Servicios Diversos":137.5888667103,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0128229414
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.0125769231
     },
     {
         "date":"2026-11-27",
         "data_source":"2026_11.csv",
-        "cpi":132.5373074923,
+        "cpi":132.5375400208,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.2636310827,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.6788140251,
         "Bienes y Servicios Diversos":137.5683119586,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.6322210077
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.6338108453
     },
     {
         "date":"2026-11-28",
         "data_source":"2026_11.csv",
-        "cpi":132.5448214605,
+        "cpi":132.545049312,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.2719891212,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.7310038034,
         "Bienes y Servicios Diversos":137.5683119586,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.6388427399
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.6404005993
     },
     {
         "date":"2026-11-29",
         "data_source":"2026_11.csv",
-        "cpi":132.599274283,
+        "cpi":132.5995021344,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.353549609,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.7310038034,
         "Bienes y Servicios Diversos":137.5758056052,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.6388427399
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.6404005993
     },
     {
         "date":"2026-11-30",
         "data_source":"2026_11.csv",
-        "cpi":132.7848323503,
+        "cpi":132.7849944249,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.3501762841,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.7310038034,
         "Bienes y Servicios Diversos":138.5334496093,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.7333688583
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.7344769902
     },
     {
         "date":"2026-12-01",
         "data_source":"2026_12.csv",
-        "cpi":133.105373272,
+        "cpi":133.1054430847,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.791819206,
         "Bebidas Alcoh\u00f3licas y Tabaco":132.0455563639,
         "Bienes y Servicios Diversos":138.572331075,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8655509846
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8660283064
     },
     {
         "date":"2026-12-02",
         "data_source":"2026_12.csv",
-        "cpi":133.1663812356,
+        "cpi":133.1664418505,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.8706667323,
         "Bebidas Alcoh\u00f3licas y Tabaco":132.1529678376,
         "Bienes y Servicios Diversos":138.6025520391,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8786754272
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8790898613
     },
     {
         "date":"2026-12-03",
         "data_source":"2026_12.csv",
-        "cpi":132.6452103155,
+        "cpi":132.6449530442,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0030027633,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.3867684699,
         "Bienes y Servicios Diversos":138.5694016862,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.3290787923
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.3273197843
     },
     {
         "date":"2026-12-04",
         "data_source":"2026_12.csv",
-        "cpi":132.5588116135,
+        "cpi":132.5585543421,
         "Alimentos y Bebidas No Alcoh\u00f3licas":131.8709322589,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.3665796089,
         "Bienes y Servicios Diversos":138.5694016862,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.3290787923
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.3273197843
     },
     {
         "date":"2026-12-05",
         "data_source":"2026_12.csv",
-        "cpi":132.5744601229,
+        "cpi":132.5741874768,
         "Alimentos y Bebidas No Alcoh\u00f3licas":131.8800940299,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.3597174788,
         "Bienes y Servicios Diversos":138.6059147213,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.350946601
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":128.3490824728
     },
     {
         "date":"2026-12-06",
         "data_source":"2026_12.csv",
-        "cpi":132.3465183973,
+        "cpi":132.3464872301,
         "Alimentos y Bebidas No Alcoh\u00f3licas":131.8800940299,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.3597174788,
         "Bienes y Servicios Diversos":137.6537280028,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.9748729483
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.9746598523
     },
     {
         "date":"2026-12-07",
         "data_source":"2026_12.csv",
-        "cpi":132.3312815816,
+        "cpi":132.3313408986,
         "Alimentos y Bebidas No Alcoh\u00f3licas":131.8861231684,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.3597174788,
         "Bienes y Servicios Diversos":137.6613867887,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.834352101
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8347576615
     },
     {
         "date":"2026-12-08",
         "data_source":"2026_12.csv",
-        "cpi":132.3105011664,
+        "cpi":132.3106004829,
         "Alimentos y Bebidas No Alcoh\u00f3licas":131.8982720409,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.303437091,
         "Bienes y Servicios Diversos":137.5656687854,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.7652085675
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.7658876113
     },
     {
         "date":"2026-12-09",
         "data_source":"2026_12.csv",
-        "cpi":132.3114913182,
+        "cpi":132.3115906347,
         "Alimentos y Bebidas No Alcoh\u00f3licas":131.9038779893,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.303437091,
         "Bienes y Servicios Diversos":137.551028209,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.7652085675
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.7658876113
     },
     {
         "date":"2026-12-10",
         "data_source":"2026_12.csv",
-        "cpi":132.3141858098,
+        "cpi":132.3142581571,
         "Alimentos y Bebidas No Alcoh\u00f3licas":131.9048193847,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.3228340566,
         "Bienes y Servicios Diversos":137.5224518236,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8121194615
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8126141121
     },
     {
         "date":"2026-12-11",
         "data_source":"2026_12.csv",
-        "cpi":132.2973447495,
+        "cpi":132.278098384,
         "Alimentos y Bebidas No Alcoh\u00f3licas":131.8878036616,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.3228340566,
         "Bienes y Servicios Diversos":137.5052251576,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.7940970798
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.6625063869
     },
     {
         "date":"2026-12-12",
         "data_source":"2026_12.csv",
-        "cpi":132.3121034237,
+        "cpi":132.2732085271,
         "Alimentos y Bebidas No Alcoh\u00f3licas":131.9159253436,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.328607163,
         "Bienes y Servicios Diversos":137.4867367114,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.7919676072
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.5260365458
     },
     {
         "date":"2026-12-13",
         "data_source":"2026_12.csv",
-        "cpi":132.3299832145,
+        "cpi":132.2910883179,
         "Alimentos y Bebidas No Alcoh\u00f3licas":131.943392561,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.328607163,
         "Bienes y Servicios Diversos":137.4867367114,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.7919676072
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.5260365458
     },
     {
         "date":"2026-12-14",
         "data_source":"2026_12.csv",
-        "cpi":132.3388777956,
+        "cpi":132.2999232691,
         "Alimentos y Bebidas No Alcoh\u00f3licas":131.9392312476,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.328607163,
         "Bienes y Servicios Diversos":137.4867367114,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8713019616
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.6049632013
     },
     {
         "date":"2026-12-15",
         "data_source":"2026_12.csv",
-        "cpi":132.4317903857,
+        "cpi":132.3928282264,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0773956705,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.3925658048,
         "Bienes y Servicios Diversos":137.4867367114,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8823814818
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.6159905344
     },
     {
         "date":"2026-12-16",
         "data_source":"2026_12.csv",
-        "cpi":132.426448478,
+        "cpi":132.3874863188,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0687740206,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.4053371058,
         "Bienes y Servicios Diversos":137.4867367114,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8823814818
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.6159905344
     },
     {
         "date":"2026-12-17",
         "data_source":"2026_12.csv",
-        "cpi":132.4098843176,
+        "cpi":132.3709221584,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0438824016,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.4053371058,
         "Bienes y Servicios Diversos":137.4847493027,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8823814818
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.6159905344
     },
     {
         "date":"2026-12-18",
         "data_source":"2026_12.csv",
-        "cpi":132.3995197661,
+        "cpi":132.3605576069,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0249397384,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.4053371058,
         "Bienes y Servicios Diversos":137.4955750059,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8823814818
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.6159905344
     },
     {
         "date":"2026-12-19",
         "data_source":"2026_12.csv",
-        "cpi":132.4237886099,
+        "cpi":132.3848269209,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0634786691,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.4053371058,
         "Bienes y Servicios Diversos":137.491620893,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8816982454
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.6153105132
     },
     {
         "date":"2026-12-20",
         "data_source":"2026_12.csv",
-        "cpi":132.4169570813,
+        "cpi":132.3780121978,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0594940232,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.4053371058,
         "Bienes y Servicios Diversos":137.4879525651,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8572794541
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.5910066238
     },
     {
         "date":"2026-12-21",
         "data_source":"2026_12.csv",
-        "cpi":132.4197692129,
+        "cpi":132.3808243294,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0638140643,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.4053371058,
         "Bienes y Servicios Diversos":137.4879525651,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8572794541
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.5910066238
     },
     {
         "date":"2026-12-22",
         "data_source":"2026_12.csv",
-        "cpi":132.4222245668,
+        "cpi":132.3832859466,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0694321971,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.3630737181,
         "Bienes y Servicios Diversos":137.4935893102,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8481802341
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.5819502274
     },
     {
         "date":"2026-12-23",
         "data_source":"2026_12.csv",
-        "cpi":132.4251490724,
+        "cpi":132.3862324636,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0740135149,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.3630737181,
         "Bienes y Servicios Diversos":137.5189876385,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.8162466581
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.5501671473
     },
     {
         "date":"2026-12-24",
         "data_source":"2026_12.csv",
-        "cpi":132.4336353011,
+        "cpi":132.3947368799,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.0686063568,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.3702726812,
         "Bienes y Servicios Diversos":137.6055202025,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.7898378227
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.5238826636
     },
     {
         "date":"2026-12-25",
         "data_source":"2026_12.csv",
-        "cpi":132.4514565753,
+        "cpi":132.4125581541,
         "Alimentos y Bebidas No Alcoh\u00f3licas":132.097917951,
         "Bebidas Alcoh\u00f3licas y Tabaco":131.3702726812,
         "Bienes y Servicios Diversos":137.5985875708,
-        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.7898378227
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.5238826636
+    },
+    {
+        "date":"2026-12-26",
+        "data_source":"2026_12.csv",
+        "cpi":132.4144195341,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.0984854442,
+        "Bebidas Alcoh\u00f3licas y Tabaco":131.0314674105,
+        "Bienes y Servicios Diversos":137.5985875708,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":127.5831211237
     }
 ]

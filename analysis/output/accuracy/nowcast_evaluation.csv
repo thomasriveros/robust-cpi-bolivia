@@ -1,17 +1,17 @@
 Measure,Target,Model,N,First_Month,Last_Month,Bias,MAE,RMSE,RMSE_Ratio_vs_Random_Walk,DM_p_vs_Random_Walk
-"Monthly average, MoM",Matched basket,Raw synthetic,15,2025-09,2026-11,-0.677459,1.413891,2.158309,0.738164,0.357677
-"Monthly average, MoM",Matched basket,Calibrated synthetic,15,2025-09,2026-11,0.040904,1.322604,2.088871,0.714415,0.242993
+"Monthly average, MoM",Matched basket,Raw synthetic,15,2025-09,2026-11,-0.686921,1.403952,2.156805,0.737649,0.356931
+"Monthly average, MoM",Matched basket,Calibrated synthetic,15,2025-09,2026-11,0.038600,1.316350,2.084491,0.712917,0.240621
 "Monthly average, MoM",Matched basket,Random walk,15,2025-09,2026-11,-0.025781,1.908478,2.923889,1.000000,
 "Monthly average, MoM",Matched basket,Expanding mean,15,2025-09,2026-11,1.345837,1.990503,2.526216,0.863992,0.530214
-"Monthly average, MoM",Overall,Raw synthetic,15,2025-09,2026-11,-0.898957,1.248318,1.623204,0.874790,0.673383
-"Monthly average, MoM",Overall,Calibrated synthetic,15,2025-09,2026-11,-0.009030,0.822345,1.263393,0.680878,0.159614
+"Monthly average, MoM",Overall,Raw synthetic,15,2025-09,2026-11,-0.908418,1.257242,1.631761,0.879402,0.684519
+"Monthly average, MoM",Overall,Calibrated synthetic,15,2025-09,2026-11,-0.009184,0.827100,1.264623,0.681541,0.159848
 "Monthly average, MoM",Overall,Random walk,15,2025-09,2026-11,-0.005939,1.239826,1.855535,1.000000,
 "Monthly average, MoM",Overall,Expanding mean,15,2025-09,2026-11,0.772203,1.139825,1.505386,0.811295,0.337664
-30-day change to the 15th,Matched basket,Raw synthetic,15,2025-09,2026-11,-0.675576,1.400015,2.149308,0.735085,0.353801
-30-day change to the 15th,Matched basket,Calibrated synthetic,15,2025-09,2026-11,0.069577,1.314131,2.084172,0.712808,0.240136
+30-day change to the 15th,Matched basket,Raw synthetic,15,2025-09,2026-11,-0.685021,1.389053,2.147447,0.734449,0.352909
+30-day change to the 15th,Matched basket,Calibrated synthetic,15,2025-09,2026-11,0.067396,1.307936,2.079161,0.711094,0.237499
 30-day change to the 15th,Matched basket,Random walk,15,2025-09,2026-11,-0.025781,1.908478,2.923889,1.000000,
 30-day change to the 15th,Matched basket,Expanding mean,15,2025-09,2026-11,1.345837,1.990503,2.526216,0.863992,0.530214
-30-day change to the 15th,Overall,Raw synthetic,15,2025-09,2026-11,-0.897074,1.241399,1.621778,0.874021,0.673749
-30-day change to the 15th,Overall,Calibrated synthetic,15,2025-09,2026-11,0.005806,0.814315,1.259789,0.678936,0.155700
+30-day change to the 15th,Overall,Raw synthetic,15,2025-09,2026-11,-0.906518,1.250805,1.630740,0.878851,0.685399
+30-day change to the 15th,Overall,Calibrated synthetic,15,2025-09,2026-11,0.005671,0.819734,1.260787,0.679473,0.155779
 30-day change to the 15th,Overall,Random walk,15,2025-09,2026-11,-0.005939,1.239826,1.855535,1.000000,
 30-day change to the 15th,Overall,Expanding mean,15,2025-09,2026-11,0.772203,1.139825,1.505386,0.811295,0.337664

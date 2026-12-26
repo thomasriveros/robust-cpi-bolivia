@@ -4466,6 +4466,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 204266,limpiador multiuso tuff stuff espuma 623,cuidado del hogar,limpieza de living y ropero,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 204268,pack ladysoft 2 delg + 1 normal,cuidado personal,cuidado familiar,12.1.3,Bienes y Servicios Diversos,subcategory
 204270,pack nova practica  x2,cuidado del hogar,limpieza de cocina,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+204278,pack excellence 8.11+ glyco 200 ml.,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 204279,chocolate para ti naranja 140 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 204282,pack color int + gorro 50 castano claro,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 204283,pack color int + gorro 60 rubio oscuro,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -18204,9 +18205,9 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 609242,pimienta negra savoryn molida 45 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 609277,elfo navideño piernas roja y blanca,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 609278,vincha de elfo navideño,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-609279,vestido de elfo navideño,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-609280,campera de elfo navideño grinch,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-609281,chompa de elfo navideño,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+609279,vestido de elfo navideño,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+609280,campera de elfo navideño grinch,bazar importación,otros,03.1.2,Prendas de Vestir y Calzado,review_queue
+609281,chompa de elfo navideño,bazar importación,otros,03.1.2,Prendas de Vestir y Calzado,review_queue
 609317,elfo navideño,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 609318,elfo navideño rojo,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 609319,elfo navideño grinch,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -18256,12 +18257,12 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 611751,pan molde leo nothmann molde,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 611794,pan vollkornbrot leono thmann,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 611808,pan doble fibra leo nothmann,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
-612118,elfo navideño con gorro,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-612120,elfo navideño medias a cuadro 40 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-612121,hk mu¤eco elfo de 40 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-612122,elfo navideño medias a rayas,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-612123,hk mu¤eco elfa de h40 cm con hojas de tr‚bol,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-612425,vincha navideña elfo verde,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+612118,elfo navideño con gorro,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+612120,elfo navideño medias a cuadro 40 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+612121,hk mu¤eco elfo de 40 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+612122,elfo navideño medias a rayas,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+612123,hk mu¤eco elfa de h40 cm con hojas de tr‚bol,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+612425,vincha navideña elfo verde,bazar importación,otros,03.1.3,Prendas de Vestir y Calzado,review_queue
 613320,crema nivea visage dia intensa 50 ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 613410,gel nivea suave al agua 150 ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 613436,leche nivea visage normal 200 ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -18686,8 +18687,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 620156,ch taza ceramica,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 620163,ch taza ceramica,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 620225,ch taza ceramica,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-620344,cinta navideña verde 52x9 m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-620345,cinta navideña azul 52x9 m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+620344,cinta navideña verde 52x9 m,bazar importación,otros,05.2.0,"Muebles, Bienes y Servicios Domésticos",review_queue
+620345,cinta navideña azul 52x9 m,bazar importación,otros,05.2.0,"Muebles, Bienes y Servicios Domésticos",review_queue
 620610,refresco sprim melon 25 gr,bebidas,refrescos en polvo,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 621425,cereal oreo 311 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 62151,marshmallows promos bco fat free 454 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -20984,6 +20985,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 660540,jabon arthe coco argan 85 gr,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 660541,teatrical coreano 100 gr.,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 660546,vaselina + vitamina e - cocoa 185 g,cuidado del bebé,cuidado del bebé,12.1.3,Bienes y Servicios Diversos,subcategory
+660547,shaving foam - sensitive 200 ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 660548,cafe copacabana exportado tostado 250 gr,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 660549,shaving foam - cool 200 ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 660550,shaving foam - olive oil 200 ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -27562,27 +27564,27 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 809729,tr salero set x2 rita 67cc,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809730,tr aceitero tapa verde natural 750cc,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809732,tomatodo renga de vidrio 500 cc,bazar importación,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-809748,adorno navideño papá noel y muñeco de nieve 13x22 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809750,"adorno navideño papá noel, reno y muñeco de nieve",bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809751,muñeco navideño elfo piernas largas 60 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809752,muñeco elfo 23 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809756,muñeco navideño sin piernas papá noel y muñeco de nieve 30 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+809748,adorno navideño papá noel y muñeco de nieve 13x22 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+809750,"adorno navideño papá noel, reno y muñeco de nieve",bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+809751,muñeco navideño elfo piernas largas 60 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+809752,muñeco elfo 23 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+809756,muñeco navideño sin piernas papá noel y muñeco de nieve 30 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 809759,muñeco navideño jengibre sentado 28x35 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809760,adorno navideño muñeco jengibre para puerta 14x27 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809767,muñeco navideño retractil reno 45x75 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809786,adorno navideño papá noel y muñeco de nieve 9x2.6x2x15 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+809760,adorno navideño muñeco jengibre para puerta 14x27 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+809767,muñeco navideño retractil reno 45x75 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+809786,adorno navideño papá noel y muñeco de nieve 9x2.6x2x15 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 809787,adorno navideño papá noel y muñeco de nieve 16x7x12 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809788,"adorno navideño arbol con casa, papá noel y muñeco de nieve",bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809790,adorno vela navideña con papá noel y muñeco de nieve,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809791,adorno chimenea navideña con papá noel y muñeco de nieve,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809794,adorno bota navideña con papá noel y muñeco de nieve 9 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+809788,"adorno navideño arbol con casa, papá noel y muñeco de nieve",bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+809790,adorno vela navideña con papá noel y muñeco de nieve,bazar importación,otros,05.6.1,"Muebles, Bienes y Servicios Domésticos",review_queue
+809791,adorno chimenea navideña con papá noel y muñeco de nieve,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+809794,adorno bota navideña con papá noel y muñeco de nieve 9 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 809796,adorno arbolito navideño con papá noel y muñeco de nieve,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809797,ch 5028 adorno casa navidena roja con papa noel 6x5x9cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809799,adorno navideño papá noel y muñeco de nieve,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+809797,ch 5028 adorno casa navidena roja con papa noel 6x5x9cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+809799,adorno navideño papá noel y muñeco de nieve,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 809800,adorno navideño papá noel y muñeco de nieve en moto,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809801,adorno navideño muñeco de nieve y papá noel con sombrero,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809803,adorno navideño 18x6x17 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-809804,adorno navideño muñeco de nieve y papá noel 11x11x16 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+809801,adorno navideño muñeco de nieve y papá noel con sombrero,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+809803,adorno navideño 18x6x17 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+809804,adorno navideño muñeco de nieve y papá noel 11x11x16 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 809808,ch 22 39 peluche leon 25cm,juguetería importación,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 809814,sarten antiadherente azul 28 cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 809815,sarten antiadherente gris 28 cm,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -27680,27 +27682,27 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 810255,hermetico plastico sanremo 1.5 l,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 810258,botella gole gut de plastico sanremo 500 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 810262,ch 219 8 salero y pimentero muneco de nieve,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810265,lechera papá noel 450 ml,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+810265,lechera papá noel 450 ml,bazar importación,otros,05.4.0,"Muebles, Bienes y Servicios Domésticos",review_queue
 810266,ch 216 1 bandeja navidena muneco de nieve 24x17cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810270,ch j4 9 luces navidenas para exterior blnco rosado calido 5m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810271,ch j4 20 luces navidenas x 240 focos blanco rosado con panel,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810272,ch j4 24 luces navidenas x100 focos blanco rosado 12m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810284,muñeco de nieve 48 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810285,muñeco navideño papá noel 48 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+810270,ch j4 9 luces navidenas para exterior blnco rosado calido 5m,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+810271,ch j4 20 luces navidenas x 240 focos blanco rosado con panel,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+810272,ch j4 24 luces navidenas x100 focos blanco rosado 12m,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+810284,muñeco de nieve 48 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+810285,muñeco navideño papá noel 48 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 810289,ch 209a muneco navideno papa noel retractil 100cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 810290,muñeco navideño reno sentado 45 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 810291,muñeco navideño reno retractil 70 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810292,muñeco navideño reno 70 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810294,muñeco navideño reno en cuatro patas 60 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810296,muñeco navideño duende piernas largas 70 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810297,muñeco navideño duende sentado 48 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810299,bota navideña reno papá noel y muñeco de nieve 65 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810307,ch s2 24 bolas navidenas rojo y blanco set x20pzas,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810311,ch s2 29 bolas navide¥as y pi¥as plateadas set x12pzas 6cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810312,ch s2 32 cinta navidena con borde dorado diseno surtido 2 7m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810313,bolas navideñas y piñas color rojo rosado set por 15 un,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810319,bolas navideñas transparentes con muñeco de nieve set por 6 un,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-810335,adorno navideño reno 18 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+810292,muñeco navideño reno 70 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+810294,muñeco navideño reno en cuatro patas 60 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+810296,muñeco navideño duende piernas largas 70 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+810297,muñeco navideño duende sentado 48 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+810299,bota navideña reno papá noel y muñeco de nieve 65 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+810307,ch s2 24 bolas navidenas rojo y blanco set x20pzas,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+810311,ch s2 29 bolas navide¥as y pi¥as plateadas set x12pzas 6cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+810312,ch s2 32 cinta navidena con borde dorado diseno surtido 2 7m,bazar importación,otros,05.2.0,"Muebles, Bienes y Servicios Domésticos",review_queue
+810313,bolas navideñas y piñas color rojo rosado set por 15 un,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+810319,bolas navideñas transparentes con muñeco de nieve set por 6 un,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+810335,adorno navideño reno 18 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 810336,ch 29 2 tabla de cortar set x4 pzas 23x34x0 7cm,bazar importación,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 810338,ch 29 4 tabla de cortar set x4 pzas 38x30cm,bazar importación,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 810339,ch 29 5 tabla de cortar set x6 pzas 28x19cm,bazar importación,churrasquería,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -28269,7 +28271,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 821472,copa de champagne aragon liso,bazar,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 821474,vasoo liso po popular 6recuentre 2860 p,bazar,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 821504,ch t050 juego de taza y tazon con diseno de animales naviden,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-821515,ch s65 taza con diseno navideno de puntos y rayas 650ml,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+821515,ch s65 taza con diseno navideno de puntos y rayas 650ml,bazar importación,otros,05.4.0,"Muebles, Bienes y Servicios Domésticos",review_queue
 821530,quitamanchas vanish poder oxi action 450 gr,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 821536,ch s01 taza con diseno de rayas en tonos pastel 350ml,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 821565,jabon barra cavallaro coco 500 gr,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -28420,7 +28422,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 831255,archer limpia parabrisas 1lt,bazar,automotriz,07.2.1,Transporte,subcategory
 831256,archer abrillantador de llantas 550ml,bazar,automotriz,07.2.1,Transporte,subcategory
 831285,refresco nectar kris damasco 120 gr,bebidas,refrescos en polvo,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
-831345,adorno para aarbol estrella navideña 11 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+831345,adorno para aarbol estrella navideña 11 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 831346,adorno para aarbol estrella navideña 17 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 831347,bolas navideñas set de 6 piezas 4 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 831480,shampoo central sur 500 ml,bazar,automotriz,07.2.1,Transporte,subcategory
@@ -28560,7 +28562,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 835758,tomahawk steak 1kg a v,carnes,carne de res,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 835759,picaña al vacio kg,carnes,carne de res,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 835763,bolas navideñas set 6 un 6 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-835764,bolas navideñas set por 6 un,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+835764,bolas navideñas set por 6 un,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 835765,ch n20 3 centro de mesa porta vela x4 21x21cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 835766,ch n20 19 bolas navidenas set x12 5cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 835767,carne para sopa kg,carnes,carne de res,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -28704,7 +28706,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 839646,ch 14 13 prensa francesa tapa y asa plateado 600ml,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 839737,porta vela de vidrio,bazar,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 839744,ch 19 2 bowl color entero surtido capacidad 500ml,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-839746,ch l1 7 taza arbol navideno color surtido 500ml,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+839746,ch l1 7 taza arbol navideno color surtido 500ml,bazar importación,otros,05.4.0,"Muebles, Bienes y Servicios Domésticos",review_queue
 839752,juguete pistola con accesorios,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 839756,juguete set bomberos,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 839758,juguete set de cocina,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
@@ -28717,21 +28719,21 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 839819,ch 29 6 taza grande jaspeada 700ml color surtido,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 839824,vaso termico desecahble dart 300ml,bazar,cotillón,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 839859,ch 29 18 taza con rayas verticales 500ml,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-839867,ch n8 3 vela navidena flores c tapa 4x6cm disenos variados,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-839869,ch n8 5 vela navidena envase de vidrio disenos variados 5x3,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-839882,ch 8 13 vela navidena envase de vidrio 5x6cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+839867,ch n8 3 vela navidena flores c tapa 4x6cm disenos variados,bazar importación,otros,05.6.1,"Muebles, Bienes y Servicios Domésticos",review_queue
+839869,ch n8 5 vela navidena envase de vidrio disenos variados 5x3,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+839882,ch 8 13 vela navidena envase de vidrio 5x6cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 839893,ch 77r set x4 velas largas c rojo 26x9x2cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 839895,palitos sticks hueso de carne 70 gr,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 839896,alimento sticks palitos hueso natural 70 gr,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
-839897,ch 77g set x4 velas largas color verde 26x9x2cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+839897,ch 77g set x4 velas largas color verde 26x9x2cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 839902,palitos sticks hueso de pollo 70 gr,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
-839909,ch 8 78 vela arbol navideno verde y rojo 10x5x5cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-839914,ch 8 79 vela arbol navideno c verde y rojo 9x5x5cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+839909,ch 8 78 vela arbol navideno verde y rojo 10x5x5cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+839914,ch 8 79 vela arbol navideno c verde y rojo 9x5x5cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 83992,licor campari milano 750 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
-839942,ch 8 83 vela arboles navidenosrojo y verde 10 5x7 5x7cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-839943,ch 8 80 vela arbol navideno color verde y rojo 15x7x7cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-839944,ch 8 81 vela pina navidena bicolor 10x8x8cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-839951,ch 8 84 vela esfera navidena verde y rojo 8x6 5x6 5cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+839942,ch 8 83 vela arboles navidenosrojo y verde 10 5x7 5x7cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+839943,ch 8 80 vela arbol navideno color verde y rojo 15x7x7cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+839944,ch 8 81 vela pina navidena bicolor 10x8x8cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+839951,ch 8 84 vela esfera navidena verde y rojo 8x6 5x6 5cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 839958,arena para gato super mix 3 kg,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 84000,licor martini rosso 750 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
 840006,mermelada gigante fresa 1 kg,abarrotes,"mermel, mieles",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -28745,14 +28747,14 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 840100,atun real grated en agua 185 gr,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 840115,atun real grated en aceite 185 gr,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 840126,ch n20 21 bolas navidenas en tubo set x 8 7cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-840127,bolas navideñas set por 6 un,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+840127,bolas navideñas set por 6 un,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 840146,ch j22 9 muneco de nieve piernas largas 43x16cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 840147,ch j22 10 papa noel piernas largas 43x16cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 840148,ch j22 21 munecos navidenos 30x10cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 840150,ch j22 6 papa noel sentado 40x24 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 840151,ch j22 5 muneco de nieve sentado 40x29cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 840153,ch j22 17 gnomo piernas sueltas 40x17cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-840165,adorno gnomo con gorro largo 30x10 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+840165,adorno gnomo con gorro largo 30x10 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 840167,ch j22 16 gnomo navideno sentado 27x16cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 840172,gnomo navideño parado 43x20 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 84018,licor martini bianco 750 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
@@ -28767,7 +28769,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 840232,ch n22 23 bolas navidenas set x6 lila,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 840233,bolas navideñas lila set 6 un,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 840234,ch n22 25 bolas navidenas setx6 lila,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-840235,ch n22 27 bolas navidenas set x12,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+840235,ch n22 27 bolas navidenas set x12,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 840236,ch n22 30 adorno navideno set x6,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 84025,energizante rush zero 269 ml,bebidas,energizantes,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 84026,licor martini extra dry 750 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
@@ -28830,7 +28832,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 841252,gomita mogul fruti moras 150 gr,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 841267,gomita mogul dientes 150 gr,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 841289,sombrero halloween espantos,bazar importación,temporada halloween,—,Excluido (temporada),subcategory
-841305,ch j42 20 adorno navideno faro c luz,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+841305,ch j42 20 adorno navideno faro c luz,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 841314,ch j80 3 bolsa para vino color negro con dorado cheers,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 841318,ch j80 6 bolsa de navidad diseno surtido 26x32x10cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 841319,ch j80 7 bolsa de navidad diseno surtido   rojo 30x39x12,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -29037,7 +29039,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 846219,ch y64 3 adorno navideno racimo de uvas color dorado 3 6cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846220,ch y64 4 adorno navideno racimo de uvas color morado 3 6cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846223,bolas navideñas bronce set 12 un,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-846224,adorno bolas de navidad con estrellas set por 18 un,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+846224,adorno bolas de navidad con estrellas set por 18 un,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 846225,ch y64 8 adorno bolas de navidad setx18 pzas bronce,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846226,ch y64 9 adorno bolas de navidad set x6 bronce puntos 6cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846227,ch y64 10 adorno bolas de navidad set x 6 bronce rayas 6cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -29075,7 +29077,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 846270,ch y47 12 adorno navideno para puerta feliz navidad 30cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846271,ch y47 13 adorno navideno para puerta feliz navidad muneco,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846272,ch y47 14 adorno navideno para puerta feliz navidad 30cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-846273,adorno navideño papá noel sentado 24x47 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+846273,adorno navideño papá noel sentado 24x47 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 846274,ch y47 16 adorno navideno muneco de nieve sentado 24x47cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846275,ch y47 17 adorno navideno reno sentado 24x47cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846276,ch y47 18 canasta navidena papa noel muneco de nieve reno 20,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -29090,7 +29092,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 846289,ch y65 5 adorno navideno base madera y mono 23x12cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846290,ch y65 6 cinta navidena color surtido 2 7mts,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846291,ch y65 7 gorro navideno rojo 29x36cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-846293,ch y58 3 adorno navideno papa noel y muneco de nieve c luz,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+846293,ch y58 3 adorno navideno papa noel y muneco de nieve c luz,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 846294,ch y58 5 adorno navideno con farol y luz a pilas 13x9x17cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846295,ch y58 6 adorno papa noel gorro con campanilla a pilas 17x9x,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846296,ch y58 7 adorno papa noel muneco de nieve en bola de nieve,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -29140,7 +29142,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 846411,adorno navideño bota muneco de nieve c bufanda 12x2,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846412,pie de aarbol navideño con figuras blancas 60cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846413,adorno navideño bolsa de navidad merry christmas 28,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-846414,adorno navideño bolsa de navidad con figuras blanca,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+846414,adorno navideño bolsa de navidad con figuras blanca,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 846416,adorno navideño botas de navidad muneco de nieve,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846417,ch y58 4 adorno navideno papa noel muneco de nieve c luz,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846418,ch y58 13 lechera navidena papa noel 800ml,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -29197,7 +29199,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 846610,ch y63 43 muneco navideno gnomo con luz a pilas negro 36cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846611,ch sh010 muneco navideno gnomo plomo y rojo 30cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 846612,ch sh037 adorno navideno bota con gnomo 50cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-846614,adorno navideño bota con papá noel y muñeco de nieve 50 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+846614,adorno navideño bota con papá noel y muñeco de nieve 50 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 846620,ch g15 1 planta artificial hojas acuaticas decorativas en  m,bazar importación,regalos/adornos,09.3.3,Recreación y Cultura,rule
 846623,ch g 15 4 planta artificial hoja decorativa en maceta 45x9,bazar importación,regalos/adornos,09.3.3,Recreación y Cultura,rule
 846626,ch 6295 portaretrato biselado color crema 10x15cm,bazar importación,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -29393,7 +29395,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 848237,juego lanzador de carros hot wheels,juguetería,juguetería marcas,09.3.1,Recreación y Cultura,subcategory
 848252,ch 7 92 varilla unicornio luminoso surtido 6x22cm,bazar importación,cotillón,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 848316,ch 7 93 varilla halloween luminoso 7x19cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
-848353,vincha verde navideña 14 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+848353,vincha verde navideña 14 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 848354,barra luminosa glow stick surtido 35 x 2 cm,bazar importación,cotillón,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 848355,adorno con luz halloween calavera 12 x 5 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 848356,ch 7 97 adorno con luz halloween telarana 8 5x8 5cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
@@ -29483,7 +29485,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 849347,vaso halloween surtido 9 x 13 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 849364,ch 7 145 arana peluda a pilas halloween 70x23cm,bazar importación,temporada halloween,—,Excluido (temporada),subcategory
 849390,jabon liquido ballerina crema humectacion 350 ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
-849397,juguete hueso navideño para mascota 16x9 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+849397,juguete hueso navideño para mascota 16x9 cm,bazar importación,otros,09.3.4,Recreación y Cultura,review_queue
 849404,mascara de terror halloween 25 x 21 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 849414,jabon liquido ballerina hipoalergenico 350 ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 849417,ch 7 178 mascara de terror halloween 25x21cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
@@ -29658,7 +29660,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 852724,luces de navidad x 200 focos blanco 5 m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 852725,luces de navidad x 100 focos multicolor 10 m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 852726,luces de navidad x 200 focos amarillo 20 m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-852727,luces de navidad x 200 foco multicolor 5 m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+852727,luces de navidad x 200 foco multicolor 5 m,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 852728,luces de navidad x 200 focos blanco 5 m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 852729,luces de navidad x 100 focos multicolor 12 m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 852731,luces de navidad x 100 focos multicolor 12 m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -29674,7 +29676,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 852770,ch j15 1b adorno navideno muneco de nieve con gorro y bufand,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 852771,ch j15 1c adorno navideno reno con gorro y bufanda,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 852772,ch j15 1a adorno navideno papa noel parado 48cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-852773,adorno navideño papá noel con canasta 20x35 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+852773,adorno navideño papá noel con canasta 20x35 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 852774,ch j15 2b adorno navideno muneco de nieve con canasta,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 852775,ch j15 2c adorno navideno reno con canasta 20x35cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 852776,adorno navideño reno sentado 24 x 47 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -30202,7 +30204,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 857164,bolas navideñas rojas 6 un,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857165,adorno navideños surtido 20 un,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857166,ch s2 26 bolas navidenas y pinas dorado set x20pzas,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-857167,ch s2 28 adorno surtido para arbol navideno c rojo set x20pz,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+857167,ch s2 28 adorno surtido para arbol navideno c rojo set x20pz,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 857168,bolas navideñas piñas plateada 12 un,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857169,cinta navideñas bonde doraco 7 mts,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857170,bolas navideñas piñas rojo 15 un,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -30244,7 +30246,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 857210,ch j5 20 adorno gnomo navideno color rojo 11x11x17cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857211,ch j5 28 arorno muneco de nieve sombrero a cuadros 19x7x25cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857213,ch j5 29 adorno papa noel gorro a cuadros 16x5x26cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-857214,adorno navideño patines color rojo 12x17x17 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+857214,adorno navideño patines color rojo 12x17x17 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 857215,muñeca de nieve verde 46 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857216,muñeco de nieve verde 46 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857217,muñeco de reno verde 20 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -30335,8 +30337,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 857469,ch j4 3 luces de navidad x192 focos cable verde blanco rosa,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857471,luces navideñas x300 focos cable blanco multicolor,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857472,luces navideñas x100 cable verde blanco,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-857473,ch j4 6 luces de navidad x100 focos blanco rosado calido,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-857474,ch j4 7 luces de navidad x200 focos cable verde blanco rosad,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+857473,ch j4 6 luces de navidad x100 focos blanco rosado calido,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+857474,ch j4 7 luces de navidad x200 focos cable verde blanco rosad,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 857475,ch j4 8 luces de navidad x 200 focos en forma de esferas #10,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857476,ch j4 9 luces de navidad led para exterior 5m,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857477,luces navideñas x192 focos cable blanco,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -30344,14 +30346,14 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 857479,adorno muñeco de nieve con luces,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857480,adorno arbol navideño con luces,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857481,ch j4 14 luces de navidad x100 focos luz multicolor y blanco,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-857482,ch j4 15 luces de navidad x300 focos blanco multicolor y cal,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+857482,ch j4 15 luces de navidad x300 focos blanco multicolor y cal,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 857484,luces navideñas carga solar blanco calido,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857486,adorno papa noel cartel luces 24 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857487,ch j4 19 luces de navidad x200 focos blanco rosado calido,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857488,ch j4 20 luces de navidad x240 focos blanco multicolor calid,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857489,luces navideñas x100 focos,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-857491,ch j4 22 luces de navidad x100 focos blanco multicolor calid,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-857492,ch j4 23 luces de navidad x100 focos blanco multicoloe calid,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+857491,ch j4 22 luces de navidad x100 focos blanco multicolor calid,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+857492,ch j4 23 luces de navidad x100 focos blanco multicoloe calid,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 857493,luces navideñas x100 focos blanco multicolor,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857494,ch j4 25 luces de navidad cascada x210 focos  blanco rosado,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857496,ch j8 1 arbol de navidad color verde 180cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -30362,11 +30364,11 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 857501,ch s1 3 muneco reno con chalina roja saco plomo 48cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857502,ch s1 4 muneco de nieve c chalina a rayas rojo y blanco 40cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857503,ch s1 5 muneco papa noel blanco con rojo 40cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-857504,muñeco reno con chalina roja y saco plomo 40 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+857504,muñeco reno con chalina roja y saco plomo 40 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 857505,ch s1 11 adorno papa noel bienvenido 56x28cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857506,ch s1 21 adorno bota navidena muneco de nieve 35x22cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-857507,adorno bota navideña papá noel 35x22 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-857508,adorno bota navideña reno 35x22 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+857507,adorno bota navideña papá noel 35x22 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+857508,adorno bota navideña reno 35x22 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 857510,adorno bota navideña muñeco de nieve 35x22 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857511,ch s1 25 adorno bota navidena papa noel c rojo con copos 35x,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857512,ch s1 26 adorno bota navidena reno ojo c copos 35x22cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -30451,8 +30453,8 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 857670,ch s5 10 muneco de nieve papa noel reno c zapatos,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857671,corona navideña con moño gnomo,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857672,corona navideña con moño gnomo a rayas,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-857673,adorno navideño con moño rojo y papá noel 42x5x36 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-857674,ch s5 14 adorno navideno con mono rojo y muneco de nieve,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+857673,adorno navideño con moño rojo y papá noel 42x5x36 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+857674,ch s5 14 adorno navideno con mono rojo y muneco de nieve,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 857682,ch s5 24 muneco de nieve papa noel reno c zapatos negros,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857684,ch s5 25 papa noel chompa roja 70x9x24,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857685,"reno, muñeco de nieve y papá noel con zapatos negros",bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -30475,7 +30477,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 857961,manzana rosada 1 kg,frutas y verduras,frutas,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
 857976,palta un,frutas y verduras,verduras,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
 857979,cp mani salado 1 kg,granos y hortalizas,a granel e insuflados,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
-857980,porta tarjetas navideño papá noel y muñeco de nieve,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+857980,porta tarjetas navideño papá noel y muñeco de nieve,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 857985,te windsor canela clavo olor 100sob,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 857987,ch s5 54 dulcero navideno rojo papa noel muneco de nieve,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857989,ch s5 56 adorno navideno escalera roja con papa noel y munec,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -30486,7 +30488,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 857997,ch s8 3 mueeco jengibre con pantalon verde 38cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857998,ch s8 4 adorno navideno familia munecos jengibre,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 857999,ch s8 5 adorno navideno familia munecos jengibre 28cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-858001,muñeco jengibre con chaleco y muñeca con vestido pierna larga,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+858001,muñeco jengibre con chaleco y muñeca con vestido pierna larga,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 858003,ch s9 2 gnomo blanco y plateado con zapatos plateados,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 858005,ch s9 4 gnomo color blanco con brazos a rayas gris 52cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 858006,ch s9 5 gnomo con gorro diseno de copos de nieve dorado 36cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
@@ -30774,7 +30776,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 861737,taza con asa y diseño rojo fondo blanco surtido 480 ml,bazar importación,menaje porcelana/cerámica,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 861740,taza navideña surtida 550 ml,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 861744,lapices ecolapices faber castell madera negra soft 100 colores,bazar,librería,09.5.4,Recreación y Cultura,subcategory
-861748,ch l1 12 taza navidena asa arbol 450ml surtido,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+861748,ch l1 12 taza navidena asa arbol 450ml surtido,bazar importación,otros,05.4.0,"Muebles, Bienes y Servicios Domésticos",review_queue
 861799,jan adorno globo hallowen  14,bazar,otros,09.3.1,Recreación y Cultura,review_queue
 861800,jan globo numero 8,bazar,temporada halloween,—,Excluido (temporada),subcategory
 861801,jan vinchas sombrero hallowen 14,bazar,otros,09.3.1,Recreación y Cultura,review_queue
@@ -30799,7 +30801,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 861935,esponjero de plastico,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 861954,caramelo gumball dispensador hot 40 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 861957,taza navideña con asa de arbol surtida 450 ml,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-861977,taza reno color surtido 480 ml,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+861977,taza reno color surtido 480 ml,bazar importación,otros,05.4.0,"Muebles, Bienes y Servicios Domésticos",review_queue
 861993,tapete higuienico procao 80x60,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 862026,mostaza french sweet honey 12 oz,abarrotes,aderezos,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 862221,papel aluminio mello 7.5mt x45cmm,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -30827,7 +30829,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 862880,extensiones carnaval,bazar,temporada carnaval,—,Excluido (temporada),subcategory
 862881,mechas carnavaleras surtidas,bazar,temporada carnaval,—,Excluido (temporada),subcategory
 862883,antifas gamusado,bazar,temporada carnaval,—,Excluido (temporada),subcategory
-862923,adorno navideño casa jengibre recargable usb 10x10x1 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+862923,adorno navideño casa jengibre recargable usb 10x10x1 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 862937,vino trapiche roble malbec 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
 862946,regleta huavi 5 r-37 power socket,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 862957,vino don nicanor cabernet sauvignon 750 ml,bebidas,vinos y champagne,02.1.2,Bebidas Alcohólicas y Tabaco,subcategory
@@ -30858,13 +30860,13 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 863430,te frutte tranquilito 20 sobres,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 863445,te frutte duermete 20 sobres,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 863450,te frutte no stress 20 sobres,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
-863464,adorno cascanueces con luces recargable usb 14x10x4 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+863464,adorno cascanueces con luces recargable usb 14x10x4 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 863474,caja plastico diseno ninos,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 863492,pilas alcalinas eveready aaax6,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 863502,fri toma todo plastico 80,bazar,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 863541,paninera taurus crispy co electro,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 863542,hervidor practika napoles black 2.5lt,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
-863545,adorno cascanueces con luces recargables usb 14x10 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+863545,adorno cascanueces con luces recargables usb 14x10 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 863585,yol peluches jugador 80,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
 863613,cortador de cabello mallory smart power,bazar,electrodoméstico cuidado personal,12.1.2,Bienes y Servicios Diversos,subcategory
 863638,chicle fini huevos de dinosaurio 80 gr,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -31075,12 +31077,12 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 867324,jan vaso de whisquero liso  26,bazar,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 867358,insecticida sapolio cucaracha  hormiga 360 ml,cuidado del hogar,insecticidas,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 867363,insecticida sapolio mosca mosquito 360 ml,cuidado del hogar,insecticidas,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
-867373,ch n1 2 luces de colores x100 focos 9m cable negro,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+867373,ch n1 2 luces de colores x100 focos 9m cable negro,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 867378,insecticida sapolio mata pulgas 360 ml,cuidado del hogar,insecticidas,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 867381,bandeja foam c/3divici.c/tapa x6und,bazar,cotillón,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
-867385,ch n1 3 luces de colores x 300 focos 10m cable negro,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-867386,ch n1 4 luces de colores x100 focos 5m cable negro,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-867389,ch n1 7 luces de colores x100 focos 9m cable negro,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+867385,ch n1 3 luces de colores x 300 focos 10m cable negro,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+867386,ch n1 4 luces de colores x100 focos 5m cable negro,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+867389,ch n1 7 luces de colores x100 focos 9m cable negro,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 867400,blister ecolapices amarillo fluor x2 faber castell,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 867405,lapiz color kids bic x12pz 8535,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 867408,lapiz color kids bic x18pz 8536,bazar,librería,09.5.4,Recreación y Cultura,subcategory
@@ -31262,7 +31264,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 869237,ambientador todo brillo manzana canela 50 ml,bazar,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 869239,ambientador todo brillo lavanda 50 ml,bazar,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 869241,ambientador todo brillo vainilla 50 ml,bazar,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
-869304,jan  porta botella navidad  23,bazar,temporada navidad,—,Excluido (temporada),subcategory
+869304,jan  porta botella navidad  23,bazar,otros,12.3.2,Bienes y Servicios Diversos,review_queue
 869305,bolsa de vino navidad,bazar,temporada navidad,—,Excluido (temporada),subcategory
 869306,jan bolsa de vino navidad 12,bazar,temporada navidad,—,Excluido (temporada),subcategory
 869307,jan bolsa  regalo navidad 8,bazar,temporada navidad,—,Excluido (temporada),subcategory
@@ -31331,101 +31333,101 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 871249,conservadora 32lt termolar azul suv,bazar,camping general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 871251,conservadora 32lt termolar roja suv,bazar,camping general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 871439,letrero cumpleañero,bazar,cotillón,09.3.1,Recreación y Cultura,rule
-871443,ch l5 24 frasco muneco jengibre 24cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+871443,ch l5 24 frasco muneco jengibre 24cm,bazar importación,otros,05.4.0,"Muebles, Bienes y Servicios Domésticos",review_queue
 871445,banderines de papel,bazar,cotillón,09.3.1,Recreación y Cultura,rule
 871446,inflador de globos plastico,bazar,cotillón,09.3.1,Recreación y Cultura,rule
 871447,letrero cumpleañero infantil,bazar,cotillón,09.3.1,Recreación y Cultura,rule
 871448,globos con plumas surtidas,bazar,cotillón,09.3.1,Recreación y Cultura,rule
 871449,lampara de papel grande,bazar,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
-871454,ch l5 28 duendecilla navidena piernas largas 52cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871462,duendecilla navideña piernas largas firmes 54 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871466,muñeco de nieve sentado beige dorado 30 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871467,bota navideña muñeco de nieve 35x22 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871472,bota navideña reno 35x22 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871482,bota navideña reno con bufanda verde 42x20 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+871454,ch l5 28 duendecilla navidena piernas largas 52cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871462,duendecilla navideña piernas largas firmes 54 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871466,muñeco de nieve sentado beige dorado 30 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871467,bota navideña muñeco de nieve 35x22 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871472,bota navideña reno 35x22 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871482,bota navideña reno con bufanda verde 42x20 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 871483,ch l5 15 muneco de nieve 39cm con guantes gorro y bufanda,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871484,ch l5 16 muneco de nieve 27cm con guantes gorro y bufanda,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871486,ch l5 30 reno navideno retractil pantalon con tirantes 60cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871487,ch l5 31 muneco de nueve retractil c sombrero y bufanda,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871488,ch l5 32 muneco papa noel 50cm con gorro alargado,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871511,ch l5 33 muneco reno navideno sentado 31cm con gorro alargad,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871512,ch l5 35 muneco papa noel 31cm sentado con gooro alargado,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871513,ch l3 1 campana dorada con adorno de arbol navideno 15x21cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+871484,ch l5 16 muneco de nieve 27cm con guantes gorro y bufanda,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871486,ch l5 30 reno navideno retractil pantalon con tirantes 60cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871487,ch l5 31 muneco de nueve retractil c sombrero y bufanda,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871488,ch l5 32 muneco papa noel 50cm con gorro alargado,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871511,ch l5 33 muneco reno navideno sentado 31cm con gorro alargad,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871512,ch l5 35 muneco papa noel 31cm sentado con gooro alargado,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871513,ch l3 1 campana dorada con adorno de arbol navideno 15x21cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 871514,ch l3 2 campana dorada con adorno de copo de nieve,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871526,ch l3 3 campana dorada con adorno de estrellas pequenas,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+871526,ch l3 3 campana dorada con adorno de estrellas pequenas,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 871527,ch l3 14 bolas navidenas 10cm set x4pzas rojo y blanco,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 871578,ch l3 15 bolas navidenas 10cm set x4pzas rojo y blanco,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871631,ch l3 16 adorno navideno mono 17x26cm rojo verde c copos,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871633,ch l3 18 adorno navideno mono 17x26cm blanco con diseno,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871651,ch l3 24 estrella navidena con mono 17cm blanco dorado,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871652,esfera navideña blanco con dorado 8 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871653,adorno navideño colgante en forma de sol blanco 10 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871657,adorno navideño colgante carruaje 12 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871667,ch l3 29 adorno navideno colgante 14cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871673,adorno navideño reno colgante dorado con blanco 13 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+871631,ch l3 16 adorno navideno mono 17x26cm rojo verde c copos,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871633,ch l3 18 adorno navideno mono 17x26cm blanco con diseno,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871651,ch l3 24 estrella navidena con mono 17cm blanco dorado,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871652,esfera navideña blanco con dorado 8 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871653,adorno navideño colgante en forma de sol blanco 10 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871657,adorno navideño colgante carruaje 12 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871667,ch l3 29 adorno navideno colgante 14cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871673,adorno navideño reno colgante dorado con blanco 13 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 871676,lapices color animales x24 carton,bazar,librería,09.5.4,Recreación y Cultura,subcategory
-871687,ch l3 32 adorno navideno colgante 12cm copo de nieve blanco,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871688,ch l3 33 estrella navidena colgante 11cm  blanco con dorado,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871689,ch l3 39 corona navidena 18cm con adornos dorados,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871727,ch l3 40 corona navidena 18cm con pequenos adornos rojo dora,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871729,letrero navideño colgante merry christmas 14 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871747,ch l3 43 adorno colgante papa noel 8x22cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871750,adorno navideño blanco estrella con muñeco de nieve,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+871687,ch l3 32 adorno navideno colgante 12cm copo de nieve blanco,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871688,ch l3 33 estrella navidena colgante 11cm  blanco con dorado,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871689,ch l3 39 corona navidena 18cm con adornos dorados,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871727,ch l3 40 corona navidena 18cm con pequenos adornos rojo dora,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871729,letrero navideño colgante merry christmas 14 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871747,ch l3 43 adorno colgante papa noel 8x22cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871750,adorno navideño blanco estrella con muñeco de nieve,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 87177,azucar blanca aguai 1.1 kg,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 87180,azucar blanca aguai 5.5 kg,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 871804,ch l3 47 estrella navidena mediana 18x24cm dorado p arbol,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871817,ch l3 48 adorno navideno 18cm colgante circular,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871825,ch l3 52 adorno navideno cascabel 8cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+871817,ch l3 48 adorno navideno 18cm colgante circular,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871825,ch l3 52 adorno navideno cascabel 8cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 871832,cuchillo universal para cocina n7,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-871838,adorno navideño papá noel colgante 26x33 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871841,adorno navideño papá noel y muñeco de nieve 25x11 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+871838,adorno navideño papá noel colgante 26x33 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871841,adorno navideño papá noel y muñeco de nieve 25x11 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 871847,cuchillo universal para cocina n8,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-871854,adorno navideño joy con papá noel en escalera,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871874,adorno navideño bastón dulce rojo y blanco 30 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+871854,adorno navideño joy con papá noel en escalera,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871874,adorno navideño bastón dulce rojo y blanco 30 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 871878,juguete set aeropuerto,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 871880,pelota plastica hipermaxi,juguetería importación,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 871885,juego bloques didacticos,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
-871917,ch l3 59 adorno bota navidena 9 5x10cm a rayas rojo blanco,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871918,ch l3 60 adono pinas navidenas 4cm set x20pzas c escarcha,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871919,ch l3 61 adorno pinas navidenas 6cm set x4 pzas c escarcha r,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871934,ch l3 62 adorno copo de nieve doraro verde 36cm colgante,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+871917,ch l3 59 adorno bota navidena 9 5x10cm a rayas rojo blanco,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871918,ch l3 60 adono pinas navidenas 4cm set x20pzas c escarcha,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871919,ch l3 61 adorno pinas navidenas 6cm set x4 pzas c escarcha r,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871934,ch l3 62 adorno copo de nieve doraro verde 36cm colgante,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 871948,fri carteras de nina bs 18,bazar,bolsos/carteras/maletas,12.3.2,Bienes y Servicios Diversos,subcategory
-871958,adorno navideño papá noel rojo con cascabeles colgante 18 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-871959,ch l3 67 colgante navideno 25cm muneco de nieve blanco con c,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+871958,adorno navideño papá noel rojo con cascabeles colgante 18 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+871959,ch l3 67 colgante navideno 25cm muneco de nieve blanco con c,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 871963,jan linterna  de camping 130,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 871982,regla twist flex maped 30 cm,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 871983,globo inflable numeros,bazar,cotillón,09.3.1,Recreación y Cultura,rule
 871992,shampoo mascota vera srecuentre 1 v,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 871993,shampoo auto su super 2recuentre  p/s,bazar,automotriz,07.2.1,Transporte,subcategory
-872021,adorno navideño colgante con moño y campana roja 13 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+872021,adorno navideño colgante con moño y campana roja 13 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 872022,ch l3 69 adorno campana navidena roja 8cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 872026,papel aluminio alpfilm 45x7.5cm,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-872032,ch l3 70 adorno campana navidena blanca 8cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872041,ch l3 73 portavasos navidenos x12 pzas circulares 9 5cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872049,ch l3 74 portavasos navidenos set x12 pzas cuadrado 9 5x9 5,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872051,ch l3 75 adornos navidenos set x15pzas surtido,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872052,ch l3 76 bolas navidenas set x20pzas rosado 3cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872054,ch l3 77 bolas navidenas set x20pzas rosado 4cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872055,ch l3 78 adornos naviedenos set x16pzas dorado surtido,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872077,ch l3 79 bolas navidenas set x20pzas rosado 5cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872117,ch l3 80 adornos navidenos set x20pzas corado champana 5cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872152,ch l3 81 adornos navidenos set x16pzas naranja dorado 6cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+872032,ch l3 70 adorno campana navidena blanca 8cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872041,ch l3 73 portavasos navidenos x12 pzas circulares 9 5cm,bazar importación,otros,05.4.0,"Muebles, Bienes y Servicios Domésticos",review_queue
+872049,ch l3 74 portavasos navidenos set x12 pzas cuadrado 9 5x9 5,bazar importación,otros,05.4.0,"Muebles, Bienes y Servicios Domésticos",review_queue
+872051,ch l3 75 adornos navidenos set x15pzas surtido,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872052,ch l3 76 bolas navidenas set x20pzas rosado 3cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872054,ch l3 77 bolas navidenas set x20pzas rosado 4cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872055,ch l3 78 adornos naviedenos set x16pzas dorado surtido,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872077,ch l3 79 bolas navidenas set x20pzas rosado 5cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872117,ch l3 80 adornos navidenos set x20pzas corado champana 5cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872152,ch l3 81 adornos navidenos set x16pzas naranja dorado 6cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 872172,tostadora philips,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
-872205,ch l3 83 bolas navidenas set x12pzas surtido dorado champagn,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+872205,ch l3 83 bolas navidenas set x12pzas surtido dorado champagn,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 872209,copa vino brunello 1x12 20713100,bazar,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 872210,copa de champagne barone,bazar,menaje vidrio/cristal,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-872221,ch l3 85 adornos navidenos set x12pzas surtido rojo 5cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+872221,ch l3 85 adornos navidenos set x12pzas surtido rojo 5cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 872259,sombrero año nuevo,bazar,temporadas restantes,—,Excluido (temporada),subcategory
-872277,ch l3 87 bolas navidenas set x20pzas rojo 3cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872297,ch l3 88 adornos navidenos set x15pzas surtido rojo,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872311,ch l3 89 bolas navide¥as set x3 verdes en caja,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872327,ch l3 91 bolas navidenas set x3 plateadas en caja,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872349,ch l3 92 bolas navidenas set x3 rojas en caja,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872364,ch l3 96 bolas navidenas set x12 pzas verdes y rojos,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872367,ch l3 98 bolas navidenas set x16pzas 6cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872377,ch l3 107 esfera colgante 8cm con casa nieve en el interior,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872378,ch l3 108 esfera navidena colgante 8cm pino con bayas nieve,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872379,ch l3 109 esfera navidena colgante 8cm muneco de nieve con a,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+872277,ch l3 87 bolas navidenas set x20pzas rojo 3cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872297,ch l3 88 adornos navidenos set x15pzas surtido rojo,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872311,ch l3 89 bolas navide¥as set x3 verdes en caja,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872327,ch l3 91 bolas navidenas set x3 plateadas en caja,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872349,ch l3 92 bolas navidenas set x3 rojas en caja,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872364,ch l3 96 bolas navidenas set x12 pzas verdes y rojos,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872367,ch l3 98 bolas navidenas set x16pzas 6cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872377,ch l3 107 esfera colgante 8cm con casa nieve en el interior,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872378,ch l3 108 esfera navidena colgante 8cm pino con bayas nieve,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872379,ch l3 109 esfera navidena colgante 8cm muneco de nieve con a,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 872390,lapices color artesco 16und 16316607,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 872441,lapices de colores faber castell 48 colores,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 872443,lapices de colores faber castell 60 colores,bazar,librería,09.5.4,Recreación y Cultura,subcategory
@@ -31444,24 +31446,24 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 872522,da poro madera c/bombilla 58,bazar,menaje mimbre/madera/bambhu,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 872525,ch 1 16 taza navidena alargada 420ml color surtido,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 872529,toallas humedas huggies limpieza efectiva 48 un,cuidado del bebé,cuidado del bebé,12.1.3,Bienes y Servicios Diversos,subcategory
-872534,papel regalo navideño con diseños surtidos 70x100 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872564,calendario navideño de adviento 6x10x3 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+872534,papel regalo navideño con diseños surtidos 70x100 cm,bazar importación,otros,09.5.4,Recreación y Cultura,review_queue
+872564,calendario navideño de adviento 6x10x3 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 872621,ch l7 173 adornos navidenos set x12 disenos surtidos 14x14x1,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 872623,ch l7 174 adornos navidenos set x12 disenos surtidos gris,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872624,letrero navideño welcome con oso 9.5x20x2.8 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872628,ch l7 207 bolsas de regalo pequeno 14 5x15 6cm disenos navid,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872631,ch l7 207 bolsas de regalo mediano 23x18x10cm disenos navide,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+872624,letrero navideño welcome con oso 9.5x20x2.8 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+872628,ch l7 207 bolsas de regalo pequeno 14 5x15 6cm disenos navid,bazar importación,otros,09.5.4,Recreación y Cultura,review_queue
+872631,ch l7 207 bolsas de regalo mediano 23x18x10cm disenos navide,bazar importación,otros,09.5.4,Recreación y Cultura,review_queue
 872637,ch l7 207 bolsas de regalo grande 26x32x12cm disenos naviden,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
 872650,ca juego de dardo 85,juguetería,juguetería didáctica/temporada,—,Excluido (temporada),subcategory
-872651,ch l7 208 bolsas de regalo 36x12x10cm p botella navideno,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+872651,ch l7 208 bolsas de regalo 36x12x10cm p botella navideno,bazar importación,otros,09.5.4,Recreación y Cultura,review_queue
 872655,ambientador dual refresh breeze meadow,bazar,automotriz,07.2.1,Transporte,subcategory
 872662,lustramueble archer gatillo 860 ml,cuidado del hogar,limpieza de living y ropero,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 872675,fri conservadora mor 34lt,bazar,camping general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 872693,jan fundas cojin navidad 20,bazar,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 872701,tapetes absorvente didi para mascotas 10 un,bazar,mascotas general,09.3.4,Recreación y Cultura,subcategory
 872740,bolsa de regalo,bazar,regalos/adornos,09.5.4,Recreación y Cultura,rule
-872848,8728482 cintas navidenas 2 7mx5 8cm patrones cuadrados rojo,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-872849,ch l4 3 cintas navidenas 2 7mx5 8cm disenos surtidos,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+872848,8728482 cintas navidenas 2 7mx5 8cm patrones cuadrados rojo,bazar importación,otros,05.6.1,"Muebles, Bienes y Servicios Domésticos",review_queue
+872849,ch l4 3 cintas navidenas 2 7mx5 8cm disenos surtidos,bazar importación,otros,05.6.1,"Muebles, Bienes y Servicios Domésticos",review_queue
 872882,jan antifas craquelado caranaval 8,bazar,temporada carnaval,—,Excluido (temporada),subcategory
 872889,globos carnavaleros con cargador,bazar,temporada carnaval,—,Excluido (temporada),subcategory
 872908,ch n63 7 lampara de mesa cafe pantalla conica estructura arq,bazar importación,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -31570,39 +31572,39 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 876296,juguete camion 2,juguetería,juguetería niño/bebé,09.3.1,Recreación y Cultura,subcategory
 876357,jamon sandwichero hipermaxi kg,fiambres,fiambres hipermaxi,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 876369,tijeras vinifan vaquita,bazar,librería,09.5.4,Recreación y Cultura,subcategory
-876558,ch l5 7 reno navideno 42cm cafe con beige con bufanda sombre,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876559,ch l5 9 reno navideno 63cm traje cafe sombrero alargado y bu,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876561,ch l5 10 reno navideno 63cm con traje  beige y sombrero alar,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876562,ch l5 11 oso 50cm chompa buso botas sombrero,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876563,ch l5 12 osa 48cm chompa chaleco falda a cuadros botas,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876564,ch l5 17 papa noel retractil 110cm azul y blanco,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+876558,ch l5 7 reno navideno 42cm cafe con beige con bufanda sombre,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876559,ch l5 9 reno navideno 63cm traje cafe sombrero alargado y bu,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876561,ch l5 10 reno navideno 63cm con traje  beige y sombrero alar,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876562,ch l5 11 oso 50cm chompa buso botas sombrero,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876563,ch l5 12 osa 48cm chompa chaleco falda a cuadros botas,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876564,ch l5 17 papa noel retractil 110cm azul y blanco,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 876565,ch l5 18 muneco de nieve 88cm con bufanda gorro y zapatos,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876566,ch l5 19 muneco de nieve  87cm gorro en punta blanco y azul,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+876566,ch l5 19 muneco de nieve  87cm gorro en punta blanco y azul,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 876567,ch l5 20 muneco de nieve 70cm con bufanda gorro y zapatos,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876568,ch l5 26 adorno navideno papa noel y muneco de nieve c canas,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876569,ch l5 27 adorno navideno papa noel c canasta 32x20cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+876568,ch l5 26 adorno navideno papa noel y muneco de nieve c canas,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876569,ch l5 27 adorno navideno papa noel c canasta 32x20cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 876606,jan flor de navidad  15,bazar,temporada navidad,—,Excluido (temporada),subcategory
-876607,jan adorno papa noel cara 14,bazar,temporada navidad,—,Excluido (temporada),subcategory
+876607,jan adorno papa noel cara 14,bazar,otros,09.3.1,Recreación y Cultura,review_queue
 876625,jan cinta navidad 12,bazar,temporada navidad,—,Excluido (temporada),subcategory
 876627,ch n3 5 bolas navidenas set x30pzas diseno surtido color roj,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876628,ch n3 5 bolas navidenas set x30pzas diseno surtido verde,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876629,ch n3 7 adorno navideno bellotas set x4pzas rosado 8cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876630,ch n3 7 adorno navideno bellotas set x4pzas verde 8cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876652,adorno navideño caramelo rojo y blanco 8x2 cm,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+876628,ch n3 5 bolas navidenas set x30pzas diseno surtido verde,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876629,ch n3 7 adorno navideno bellotas set x4pzas rosado 8cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876630,ch n3 7 adorno navideno bellotas set x4pzas verde 8cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876652,adorno navideño caramelo rojo y blanco 8x2 cm,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 876654,caracol didactico arti goma eva,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 876670,eels porta retrato de bs 33,bazar,living y dormitorio,05.1.1,"Muebles, Bienes y Servicios Domésticos",subcategory
-876694,ch x2 3 bolas navidenas set x9pzas color negro diseno surtid,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876695,8766954 bolas navidenas set x9pzas color blanco diseno surti,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876701,ch x2 7 bolas navidenas set x42 pzas surtido rojo dorado,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+876694,ch x2 3 bolas navidenas set x9pzas color negro diseno surtid,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876695,8766954 bolas navidenas set x9pzas color blanco diseno surti,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876701,ch x2 7 bolas navidenas set x42 pzas surtido rojo dorado,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 876702,cuaderno lider espiral carta 100 hojas,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 876703,cuaderno espiral lider 1/2 oficio araña 100 hojas,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 876704,cuaderno espeiral lider araña 100 hojas,bazar,librería,09.5.4,Recreación y Cultura,subcategory
-876707,ch x2 8 adornos navidenos set x46 pzas colores y disenos sur,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876729,ch x2 11 bolas navidenas set x16pzas rojo blanco surtido,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876732,ch x2 12 bolas navidenas set x16pzas blanco dorado transpare,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876734,ch x2 13 bolas navidenas set x16pzas verde rojo blanco dise,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876735,ch x2 14 bolas navidenas set x16pzas dorado y blanco disenos,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
-876736,ch x2 15 bolas navidenas set x24 pzas colores y disenos surt,bazar importación,temporada navidad,—,Excluido (temporada),subcategory
+876707,ch x2 8 adornos navidenos set x46 pzas colores y disenos sur,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876729,ch x2 11 bolas navidenas set x16pzas rojo blanco surtido,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876732,ch x2 12 bolas navidenas set x16pzas blanco dorado transpare,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876734,ch x2 13 bolas navidenas set x16pzas verde rojo blanco dise,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876735,ch x2 14 bolas navidenas set x16pzas dorado y blanco disenos,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
+876736,ch x2 15 bolas navidenas set x24 pzas colores y disenos surt,bazar importación,otros,09.3.1,Recreación y Cultura,review_queue
 876903,muñecas baby cry,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
 876918,lentes año nuevo sombrero,bazar,temporadas restantes,—,Excluido (temporada),subcategory
 876919,jan vinchas metalico 12,bazar,bijouteria/cuidado personal,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -31728,7 +31730,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 879560,trapo de cocina,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 879561,jan nacimiento con luces  85,bazar,temporada navidad,—,Excluido (temporada),subcategory
 879573,jan pic decorativo navidad 14,bazar,temporada navidad,—,Excluido (temporada),subcategory
-879576,jan cherrys decorativas navidad 12,bazar,temporada navidad,—,Excluido (temporada),subcategory
+879576,jan cherrys decorativas navidad 12,bazar,otros,09.3.1,Recreación y Cultura,review_queue
 879577,jan bolsa regalo navidad  18,bazar,temporada navidad,—,Excluido (temporada),subcategory
 879583,jan adorno navidad p/r puerta 10,bazar,temporada navidad,—,Excluido (temporada),subcategory
 879586,jan flor de navidad 10,bazar,temporada navidad,—,Excluido (temporada),subcategory
@@ -32041,9 +32043,9 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 892088,jan adorno candel.c/luz hallowen 20,bazar,otros,09.3.1,Recreación y Cultura,review_queue
 892092,jan adorno cara papa noel 9,bazar,temporada navidad,—,Excluido (temporada),subcategory
 892093,jan adorno metalico navidad 16,bazar,temporada navidad,—,Excluido (temporada),subcategory
-892094,jan guantes cocina navidad 18,bazar,temporada navidad,—,Excluido (temporada),subcategory
+892094,jan guantes cocina navidad 18,bazar,otros,05.4.0,"Muebles, Bienes y Servicios Domésticos",review_queue
 892096,jan vinchas navidad 15,bazar,temporada navidad,—,Excluido (temporada),subcategory
-892099,jan individual .20,bazar,temporada navidad,—,Excluido (temporada),subcategory
+892099,jan individual .20,bazar,otros,05.2.0,"Muebles, Bienes y Servicios Domésticos",review_queue
 892168,gorro navidad,bazar,temporada navidad,—,Excluido (temporada),subcategory
 892240,caramelo ice breakers fruit sours 42 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 892260,chicle trident splash frut limon 17.1 gr,abarrotes,golosinas - varias,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -32506,7 +32508,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 927587,licuadora arno opimix + vaso,bazar,electrodoméstico/línea blanca-hogar,05.3.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 927609,frasco hermetico redondo de plastico sanremo br 480 ml,bazar importación,menaje plástico,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 928001,juego de cubiertos tramontina new,bazar,articulos de cocina,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
-928029,jan manteles tela navidad  68,bazar,temporada navidad,—,Excluido (temporada),subcategory
+928029,jan manteles tela navidad  68,bazar,otros,05.2.0,"Muebles, Bienes y Servicios Domésticos",review_queue
 928346,fri estuches escolar 39,bazar,librería,09.5.4,Recreación y Cultura,subcategory
 928584,pilas duracell alcalina aaa 6 un,bazar,ferretería,05.5.2,"Muebles, Bienes y Servicios Domésticos",subcategory
 928711,muñeca modelo surtido,juguetería,juguetería niña/bebé,09.3.1,Recreación y Cultura,subcategory
