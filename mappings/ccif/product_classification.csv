@@ -45,7 +45,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 100098,detergente polvo bolivar suavizante 2 kg,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 100099,detergente polvo bolivar floral 700 gr,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 100109,bebida energetica gatorade frutas tropicales 500 ml cbn,bebidas,isotónicos,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
-100124,macarroni c queso kraft dinner 156 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
+100124,macaroni con queso kraft dinner 156 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 100145,galleta milano double chocolate 213 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 100148,detergente polvo bolivar limon 700 gr,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 100149,detergente polvo bolivar floral 2 kg,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -4439,7 +4439,10 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 204220,pack 3x2 nova rosa 100 gr,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 204221,pack moskitoff spray 100ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 204222,pack moskitoff locion 200ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
+204224,pack especial sunless fps50 kids,cuidado del bebé,kids,12.1.3,Bienes y Servicios Diversos,subcategory
 204225,pack especial sunless fps 60,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
+204226,pack espacial sunless 120gr,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
+204228,pack especial sunless fps50,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 204229,algabo colonia 400 ml blush petals,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 204230,algabo colonia 400 ml lily garden,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 204231,body go to be glow  progres 250ml,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -6750,6 +6753,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 231880,tralala kids crema dental uva 50g,cuidado del bebé,kids,12.1.3,Bienes y Servicios Diversos,subcategory
 231881,tralala baby talco suave 160 gr.,cuidado del bebé,cuidado del bebé,12.1.3,Bienes y Servicios Diversos,subcategory
 231882,tralala baby talco hidrata 160 gr.,cuidado del bebé,cuidado del bebé,12.1.3,Bienes y Servicios Diversos,subcategory
+231883,tralala kids crema dental fresa 50g,cuidado del bebé,kids,12.1.3,Bienes y Servicios Diversos,subcategory
 231884,shampoo tralala kids 2en1 480 ml,cuidado del bebé,kids,12.1.3,Bienes y Servicios Diversos,subcategory
 231885,gel dental tralala  baby tuttifruti 70 g,cuidado del bebé,cuidado del bebé,12.1.3,Bienes y Servicios Diversos,subcategory
 231887,shampoo tralala kids rizos 480 ml,cuidado del bebé,kids,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -8238,6 +8242,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 26220,caramelo toffe butter arcor menta intenso 500 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 26232,jugo aloe vera coco piña 1.5 l,bebidas,bebidas varias,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 26233,vape umo mint 18000 puffs,bebidas,cigarrillos,02.2.0,Bebidas Alcohólicas y Tabaco,subcategory
+262420,cocoa hershey s 100p cacao 8 oz,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 262512,pañales pompiglos premium p 56 un,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
 262513,pañales pompiglos premium m 56 un,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
 262514,pañales pompiglos premium g 42 un,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -8502,6 +8507,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 280214,papel higienol dh 12 unds,cuidado personal,cuidado familiar,12.1.3,Bienes y Servicios Diversos,subcategory
 280215,pape hig  noble dh  plus 12 und,cuidado personal,cuidado familiar,12.1.3,Bienes y Servicios Diversos,subcategory
 280218,lavandina ultra power 5lt,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+280219,pack excellence 7.11 + glyco 200 ml.,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 280224,pack excellence 8+ glyco 200 ml.,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 280233,pasta dental dexe total 12 120 gr,cuidado personal,cuidado bucal,12.1.3,Bienes y Servicios Diversos,subcategory
 280234,pasta dental dexe 7 efectos 120gr,cuidado personal,cuidado bucal,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -12098,7 +12104,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 380108,pañuelo facial kleenex pocket 4 un,cuidado personal,cuidado familiar,12.1.3,Bienes y Servicios Diversos,subcategory
 380110,pañales huggies natural care m 60 un,cuidado del bebé,pañales,12.1.3,Bienes y Servicios Diversos,subcategory
 380122,pasta dental foramen kids fresa 75 ml,cuidado personal,cuidado bucal,12.1.3,Bienes y Servicios Diversos,subcategory
-380123,hilo dental foramen con arco 30 un,cuidado personal,cuidado bucal,12.1.3,Bienes y Servicios Diversos,subcategory
+380123,hilo dental foramen con arco 30 un,farmacia otc,higiene/salud,12.1.3,Bienes y Servicios Diversos,review_queue
 380180,cepillo sanitario condor blanco,cuidado del hogar,accesorios del hogar,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 380187,alimento whiskas adulto pescado 3 kg,abarrotes,mascotas,09.3.4,Recreación y Cultura,subcategory
 380221,toallas humedas huggies limpieza total 80 un,cuidado del bebé,cuidado del bebé,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -17221,7 +17227,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554021,mix de frutas liofilizadas eba 50 gr,abarrotes,frutas en conserva,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
 554026,cereal eba capibaritos cja 300 gr,abarrotes,nutrición infantil,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554027,cereal chocositos eba caja 300 gr,abarrotes,nutrición infantil,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
-554028,pack 4 salsas molitalia pomarola 145 gr,abarrotes,salsas y extracto de tomate,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+554028,pack 4x3 salsa pomarola carozzi 145g,abarrotes,salsas y extracto de tomate,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554029,gaseosa rex cola 3 l,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554030,gaseosa harry limon pet 500 cc,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 554031,gaseosa harry naranja pet 500 cc,bebidas,gaseosas,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -17389,6 +17395,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554233,wafles la francesa  moka 230 gr,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554234,wafles la francesa vainilla 230 gr,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554235,cafe altomayo inst aromonico dp 140 gr,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
+554236,cafe altomayo inst premium fco 45 gr,abarrotes,café y sucedáneos,01.2.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554237,atun san lucas grated en aceite 165 gr,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554238,atun san lucas grated en agua y sal 165 gr,abarrotes,comidas en conserva,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 554239,mix frutos secos waras 250 gr,abarrotes,frutas en conserva,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -26725,6 +26732,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 786495,mantequilla de ajo riquisima 100 gr,lácteos y derivados,mantequillas y margarinas,01.1.5,Alimentos y Bebidas No Alcohólicas,subcategory
 786524,pierna de pavo sofia congelado kg,congelados,carnes congeladas,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 786549,queso guapurutu de mesa probiotico 500 gr,lácteos y derivados,quesos,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
+786583,pizza conik congelada 4 quesos 725 gr,congelados,masas y comidas congeladas,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 786592,pizza conik congelada criolla 725 gr,congelados,masas y comidas congeladas,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 786639,chorizo ahumado a granel sofia kg,fiambres,fiambres externos,01.1.2,Alimentos y Bebidas No Alcohólicas,subcategory
 786715,pan integral bread king multigrano 580 gr,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
