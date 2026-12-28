@@ -4469,6 +4469,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 204266,limpiador multiuso tuff stuff espuma 623,cuidado del hogar,limpieza de living y ropero,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 204268,pack ladysoft 2 delg + 1 normal,cuidado personal,cuidado familiar,12.1.3,Bienes y Servicios Diversos,subcategory
 204270,pack nova practica  x2,cuidado del hogar,limpieza de cocina,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+204276,pack elvive crema 500ml 3 en 1 + sh 370m,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 204278,pack excellence 8.11+ glyco 200 ml.,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 204279,chocolate para ti naranja 140 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 204282,pack color int + gorro 50 castano claro,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -14397,6 +14398,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 517184,ron tepuy destino bot 700 ml,bebidas,licores,02.1.1,Bebidas Alcohólicas y Tabaco,subcategory
 517191,esparrago verde campo verde fco 330g,abarrotes,verduras en conserva,01.1.7,Alimentos y Bebidas No Alcohólicas,subcategory
 517192,papa guadalajara picante bsa 100g,abarrotes,snack,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+517193,datiles deshid crown c carozo dp 250g,abarrotes,frutas en conserva,01.1.6,Alimentos y Bebidas No Alcohólicas,subcategory
 517196,sazonador salerito p cerdo molin 220g,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 517197,sazonador salerito p pescado molin 220g,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 517198,sazonador salerito p pollo molin 210g,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -24797,6 +24799,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 675066,paneton chocomendra condor 800gr,panadería,panadería externa,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 675067,dulce de leche chane clasico 300grs frasco,lácteos y derivados,dulces de leche y manjares,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 675068,dulce de leche chane deslactosado 300grs frasco,lácteos y derivados,dulces de leche y manjares,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
+675069,dulce de leche chane cero azucar 300grs frasco,lácteos y derivados,dulces de leche y manjares,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 675070,dulce de leche chane con chocolate 300grs frasco,lácteos y derivados,dulces de leche y manjares,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 675072,leche fresca uht delizia 800ml,lácteos y derivados,leches,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 675073,torta helada delizia sinfonia maracuya y leche condensada,congelados,"helados, cassattas y picoleses",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -25448,6 +25451,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 69134,gomita mogul mini gusanito halloween 80 gr,abarrotes,temporada,—,Excluido (temporada),subcategory
 69135,bombon de coco bon o bon arcor caja 150 gr,abarrotes,chocolates y caramelos,01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
 69136,ketchup en linea sin azucar y bajo sodio 700 gr,abarrotes,dietéticos y saludables,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+69138,galleta carsa ma maizena dulce 120g,abarrotes,galletas,01.1.1,Alimentos y Bebidas No Alcohólicas,subcategory
 69139,pasta de mani clasica dulcor 350 gr,abarrotes,repostería,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 69140,fideo tratoria spaguetti 400 gr,abarrotes,básicos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 69141,jugo aloe vera salute original 300 ml,bebidas,bebidas varias,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
