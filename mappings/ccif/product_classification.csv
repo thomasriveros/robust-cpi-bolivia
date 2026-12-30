@@ -8510,6 +8510,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 280218,lavandina ultra power 5lt,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 280219,pack excellence 7.11 + glyco 200 ml.,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 280224,pack excellence 8+ glyco 200 ml.,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
+280225,pack excellence 6.30+ glyco 200 ml.,cuidado personal,cuidado del cabello,12.1.3,Bienes y Servicios Diversos,subcategory
 280233,pasta dental dexe total 12 120 gr,cuidado personal,cuidado bucal,12.1.3,Bienes y Servicios Diversos,subcategory
 280234,pasta dental dexe 7 efectos 120gr,cuidado personal,cuidado bucal,12.1.3,Bienes y Servicios Diversos,subcategory
 280235,pasta dental dexe anticaries 120gr,cuidado personal,cuidado bucal,12.1.3,Bienes y Servicios Diversos,subcategory
@@ -17489,6 +17490,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 554380,sriracha hot chili sauce 255 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554381,nutella biscuits 276 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554386,hielo blue ice 2 kg,bebidas,hielos,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
+554390,nesquik chocolate 570 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 554466,detergente liquido ola futuro limpieza completa 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 554468,suavizante ropa ola suavecito original 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 554469,suavizante ropa ola futuro sueños de bebe 5 l,cuidado del hogar,limpieza de la ropa,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
@@ -19004,6 +19006,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 629946,cereal general mills cookie crisp 300gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 629948,salsa ketchup heinz 1.25kg,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 629973,badi ajo y cebollla deshidratada 120.5gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
+629974,badia aji en polvo con limon 184.3gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
 630010,alimento pedigree cachorro 1.5 kg,abarrotes,mascotas,09.3.4,Recreación y Cultura,subcategory
 630011,gaseosa crush piña 355 ml,bebidas,bebidas usa,01.2.2,Alimentos y Bebidas No Alcohólicas,subcategory
 630012,cereal kelloggs cocoa krispies 439 gr,abarrotes,productos americanos,01.1,Alimentos y Bebidas No Alcohólicas,subcategory
@@ -21040,6 +21043,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 660689,pastilla p/inodoro frecura marina tripac,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660690,pastilla p/inodoro labanda tripack 40 g,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660691,papel toalla nobby natureza x2r,cuidado del hogar,limpieza de cocina,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
+660692,pastilla p/inodoro floral tirpack 40 g,cuidado del hogar,limpieza de baños,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660693,papel toalla nobby natureza x6r,cuidado del hogar,limpieza de cocina,05.6.1,"Muebles, Bienes y Servicios Domésticos",subcategory
 660694,pack antimanchas niacinamida+tacto sedos,cuidado personal,cuidado de la piel,12.1.3,Bienes y Servicios Diversos,subcategory
 660711,galleta noel octagonal surtida 260 gr,abarrotes,temporada,—,Excluido (temporada),subcategory
@@ -28312,6 +28316,7 @@ id,producto,categoria,subcategoria,ccif_class,ine_division,source
 824326,sazonador mccormick italian 177 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 824331,sazonador mccormick oregano 141 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
 824351,sazonador mccormick steak montreal 822 gr,abarrotes,condimentos y legumbres,01.1.9,Alimentos y Bebidas No Alcohólicas,subcategory
+824455,cafe starbucks frappuccino mocha 281 ml,lácteos y derivados,leches,01.1.4,Alimentos y Bebidas No Alcohólicas,subcategory
 824581,ch zr02 individual redondo 38cm color gris claro,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 824582,ch zr03 individual redondo 38cm color beige,bazar importación,cocina general,05.4.0,"Muebles, Bienes y Servicios Domésticos",subcategory
 824688,mermelada smucker's fresa 340 gr,abarrotes,"mermel, mieles",01.1.8,Alimentos y Bebidas No Alcohólicas,subcategory
