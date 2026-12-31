@@ -6368,5 +6368,2495 @@
         "Bienes y Servicios Diversos":133.1254093337,
         "Muebles, Bienes y Servicios Dom\u00e9sticos":123.2172568611,
         "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-04-27",
+        "data_source":"Forward Fill",
+        "cpi":128.7172703285,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.8956636644,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.7133890239,
+        "Bienes y Servicios Diversos":133.1254093337,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.2172568611,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-04-28",
+        "data_source":"Forward Fill",
+        "cpi":128.7172703285,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.8956636644,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.7133890239,
+        "Bienes y Servicios Diversos":133.1254093337,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.2172568611,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-04-29",
+        "data_source":"Forward Fill",
+        "cpi":128.7172703285,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.8956636644,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.7133890239,
+        "Bienes y Servicios Diversos":133.1254093337,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.2172568611,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-04-30",
+        "data_source":"Forward Fill",
+        "cpi":128.7172703285,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.8956636644,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.7133890239,
+        "Bienes y Servicios Diversos":133.1254093337,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.2172568611,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-01",
+        "data_source":"2026_05.csv",
+        "cpi":128.6981990606,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.7471169943,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1249045015,
+        "Bienes y Servicios Diversos":133.3889290432,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.3374861491,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-02",
+        "data_source":"2026_05.csv",
+        "cpi":128.6834793807,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.7203920175,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1249045015,
+        "Bienes y Servicios Diversos":133.3889290432,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.3374861491,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-03",
+        "data_source":"2026_05.csv",
+        "cpi":128.6665951087,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.7102053842,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1249045015,
+        "Bienes y Servicios Diversos":133.3199529705,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.3320413074,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-04",
+        "data_source":"2026_05.csv",
+        "cpi":128.6665951087,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.7102053842,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1249045015,
+        "Bienes y Servicios Diversos":133.3199529705,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.3320413074,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-05",
+        "data_source":"2026_05.csv",
+        "cpi":128.6665951087,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.7102053842,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1249045015,
+        "Bienes y Servicios Diversos":133.3199529705,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.3320413074,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-06",
+        "data_source":"2026_05.csv",
+        "cpi":128.5697516905,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.6306469458,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.0858859561,
+        "Bienes y Servicios Diversos":132.992129091,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.3163078897,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-07",
+        "data_source":"2026_05.csv",
+        "cpi":128.4994233313,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.5908461558,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.0246689692,
+        "Bienes y Servicios Diversos":132.9547156121,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.9804723311,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-08",
+        "data_source":"2026_05.csv",
+        "cpi":128.5056440295,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.5945186359,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.0246689692,
+        "Bienes y Servicios Diversos":132.9994191243,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.9588825401,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-09",
+        "data_source":"2026_05.csv",
+        "cpi":128.4397098357,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.5226711167,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.0246689692,
+        "Bienes y Servicios Diversos":132.9388026753,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.8211360136,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-10",
+        "data_source":"2026_05.csv",
+        "cpi":128.2045240437,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.3143801482,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.4850351315,
+        "Bienes y Servicios Diversos":132.2190026534,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.81966292,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-11",
+        "data_source":"2026_05.csv",
+        "cpi":128.2012389619,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.3084157701,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.4850351315,
+        "Bienes y Servicios Diversos":132.2190026534,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.81966292,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-12",
+        "data_source":"2026_05.csv",
+        "cpi":128.1853933918,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.301596214,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.4355044962,
+        "Bienes y Servicios Diversos":132.1897007254,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.7655281907,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-13",
+        "data_source":"2026_05.csv",
+        "cpi":128.1769112252,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.2326229373,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.4077227489,
+        "Bienes y Servicios Diversos":132.3849505217,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.7655281907,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-14",
+        "data_source":"2026_05.csv",
+        "cpi":128.1282708219,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1600562509,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.4077227489,
+        "Bienes y Servicios Diversos":132.3285202594,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.7655281907,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-15",
+        "data_source":"2026_05.csv",
+        "cpi":128.1076368106,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1256663826,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.3011053256,
+        "Bienes y Servicios Diversos":132.3226249356,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.7746028426,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-16",
+        "data_source":"2026_05.csv",
+        "cpi":128.0694678096,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1531653758,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.1238447568,
+        "Bienes y Servicios Diversos":131.9991392353,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.7711391197,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-17",
+        "data_source":"2026_05.csv",
+        "cpi":128.0916392254,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1934196869,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.1238447568,
+        "Bienes y Servicios Diversos":131.9991392353,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.7711391197,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-18",
+        "data_source":"2026_05.csv",
+        "cpi":128.0848730599,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1886910158,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.1238447568,
+        "Bienes y Servicios Diversos":131.9991392353,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.7375101936,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-19",
+        "data_source":"2026_05.csv",
+        "cpi":128.0797170656,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.178784842,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.1406027838,
+        "Bienes y Servicios Diversos":131.9991392353,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.7375101936,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-20",
+        "data_source":"2026_05.csv",
+        "cpi":128.0828288356,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1830866116,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.1820520716,
+        "Bienes y Servicios Diversos":131.9991392353,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.7375101936,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-21",
+        "data_source":"2026_05.csv",
+        "cpi":128.0870014411,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1774227281,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.1820520716,
+        "Bienes y Servicios Diversos":131.9778261933,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.8229013551,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-22",
+        "data_source":"2026_05.csv",
+        "cpi":128.0566277798,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1260925544,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.063083587,
+        "Bienes y Servicios Diversos":131.9597501718,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.8455827289,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-23",
+        "data_source":"2026_05.csv",
+        "cpi":128.0372365654,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.0919056902,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.063083587,
+        "Bienes y Servicios Diversos":131.9597501718,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.8410442715,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-24",
+        "data_source":"2026_05.csv",
+        "cpi":128.0421232857,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1067099206,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.063083587,
+        "Bienes y Servicios Diversos":131.9384895218,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.8410442715,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-25",
+        "data_source":"2026_05.csv",
+        "cpi":128.0443875012,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1067099206,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.1894937079,
+        "Bienes y Servicios Diversos":131.9384895218,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.8410442715,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-26",
+        "data_source":"2026_05.csv",
+        "cpi":128.0121728842,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.029630307,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.1317974622,
+        "Bienes y Servicios Diversos":131.890487121,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.9917450999,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-27",
+        "data_source":"2026_05.csv",
+        "cpi":128.0087549431,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.036288247,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.0471720292,
+        "Bienes y Servicios Diversos":131.8576298891,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.9875436489,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-28",
+        "data_source":"2026_05.csv",
+        "cpi":127.9364623198,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.9018704848,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.0471720292,
+        "Bienes y Servicios Diversos":131.8576298891,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0016239218,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-29",
+        "data_source":"2026_05.csv",
+        "cpi":127.9753647661,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.9799427623,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.0471720292,
+        "Bienes y Servicios Diversos":131.8309598707,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0016239218,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-30",
+        "data_source":"2026_05.csv",
+        "cpi":127.9621769886,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.9466725764,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.0508153383,
+        "Bienes y Servicios Diversos":131.7616046742,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.1287294061,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-05-31",
+        "data_source":"2026_05.csv",
+        "cpi":128.0396009394,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.08506223,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.0839604807,
+        "Bienes y Servicios Diversos":131.7591230146,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.1367201101,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-01",
+        "data_source":"2026_06.csv",
+        "cpi":128.0396009394,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.08506223,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.0839604807,
+        "Bienes y Servicios Diversos":131.7591230146,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.1367201101,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-02",
+        "data_source":"2026_06.csv",
+        "cpi":128.0902221121,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1403901886,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.0734897602,
+        "Bienes y Servicios Diversos":131.8691455569,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.164415455,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-03",
+        "data_source":"2026_06.csv",
+        "cpi":128.098400853,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1710186287,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.0301419245,
+        "Bienes y Servicios Diversos":131.7819826827,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.2086986366,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-04",
+        "data_source":"2026_06.csv",
+        "cpi":128.0455864175,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1394011698,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.0383124788,
+        "Bienes y Servicios Diversos":131.5506721047,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.2086986366,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-05",
+        "data_source":"2026_06.csv",
+        "cpi":128.0535888587,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1473801101,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.0383124788,
+        "Bienes y Servicios Diversos":131.5832282699,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.1974240911,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-06",
+        "data_source":"2026_06.csv",
+        "cpi":128.0535888587,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1473801101,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.0383124788,
+        "Bienes y Servicios Diversos":131.5832282699,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.1974240911,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-07",
+        "data_source":"2026_06.csv",
+        "cpi":128.0475171219,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1464425522,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.0433777892,
+        "Bienes y Servicios Diversos":131.5744843177,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.1626585079,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-08",
+        "data_source":"2026_06.csv",
+        "cpi":128.0479484596,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1472256867,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.0433777892,
+        "Bienes y Servicios Diversos":131.5744843177,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.1626585079,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-09",
+        "data_source":"2026_06.csv",
+        "cpi":128.0473976612,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1647840929,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.04912737,
+        "Bienes y Servicios Diversos":131.4816207221,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.1945449088,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-10",
+        "data_source":"2026_06.csv",
+        "cpi":127.9914781529,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1192911769,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.0438084322,
+        "Bienes y Servicios Diversos":131.459883188,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.9729185787,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-11",
+        "data_source":"2026_06.csv",
+        "cpi":127.940857005,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.0519941488,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.4971354679,
+        "Bienes y Servicios Diversos":131.459883188,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.9425094988,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-12",
+        "data_source":"2026_06.csv",
+        "cpi":127.7872907729,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.8012855091,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.5015537338,
+        "Bienes y Servicios Diversos":131.599623162,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.6432565265,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-13",
+        "data_source":"2026_06.csv",
+        "cpi":127.7872907729,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.8012855091,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.5015537338,
+        "Bienes y Servicios Diversos":131.599623162,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.6432565265,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-14",
+        "data_source":"2026_06.csv",
+        "cpi":127.7872907729,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.8012855091,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.5015537338,
+        "Bienes y Servicios Diversos":131.599623162,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.6432565265,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-15",
+        "data_source":"2026_06.csv",
+        "cpi":127.7872907729,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.8012855091,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.5015537338,
+        "Bienes y Servicios Diversos":131.599623162,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.6432565265,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-16",
+        "data_source":"2026_06.csv",
+        "cpi":127.6961806795,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.6576411098,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.5400802617,
+        "Bienes y Servicios Diversos":131.4369481163,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.7427749161,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-17",
+        "data_source":"2026_06.csv",
+        "cpi":127.6463040522,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.570013051,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.4500536355,
+        "Bienes y Servicios Diversos":131.4369481163,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.7427749161,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-18",
+        "data_source":"2026_06.csv",
+        "cpi":127.5955340244,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.4874258809,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.3707640216,
+        "Bienes y Servicios Diversos":131.4118159598,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.7427749161,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-19",
+        "data_source":"2026_06.csv",
+        "cpi":127.5124730041,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.3512042566,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.3112143409,
+        "Bienes y Servicios Diversos":131.3881931687,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.7158217939,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-20",
+        "data_source":"2026_06.csv",
+        "cpi":127.522083431,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.3666966617,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.3112143409,
+        "Bienes y Servicios Diversos":131.3952045323,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.7158217939,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-21",
+        "data_source":"2026_06.csv",
+        "cpi":127.5074590387,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.3606112225,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.3112143409,
+        "Bienes y Servicios Diversos":131.3694588649,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.6567026121,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-22",
+        "data_source":"2026_06.csv",
+        "cpi":127.4857900578,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.4261833344,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.2591730301,
+        "Bienes y Servicios Diversos":131.3777151274,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.1870452429,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-23",
+        "data_source":"2026_06.csv",
+        "cpi":127.4857900578,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.4261833344,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.2591730301,
+        "Bienes y Servicios Diversos":131.3777151274,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.1870452429,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-24",
+        "data_source":"2026_06.csv",
+        "cpi":127.5125048746,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.4861884387,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.2591730301,
+        "Bienes y Servicios Diversos":131.3777151274,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.1358545895,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-25",
+        "data_source":"2026_06.csv",
+        "cpi":127.5486621,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.553860433,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.1969006627,
+        "Bienes y Servicios Diversos":131.3777151274,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.1358545895,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-26",
+        "data_source":"2026_06.csv",
+        "cpi":127.5260102793,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.5168042512,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.1969006627,
+        "Bienes y Servicios Diversos":131.3777151274,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.117738854,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-27",
+        "data_source":"2026_06.csv",
+        "cpi":127.5633396741,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.5829781027,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.2461378719,
+        "Bienes y Servicios Diversos":131.3777151274,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.117738854,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-28",
+        "data_source":"2026_06.csv",
+        "cpi":127.5473739672,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.5539908456,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.2461378719,
+        "Bienes y Servicios Diversos":131.3777151274,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.117738854,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-29",
+        "data_source":"2026_06.csv",
+        "cpi":127.5291930198,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.5224894411,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.1997720316,
+        "Bienes y Servicios Diversos":131.3777151274,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.117738854,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-06-30",
+        "data_source":"2026_06.csv",
+        "cpi":127.5291930198,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.5224894411,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.1997720316,
+        "Bienes y Servicios Diversos":131.3777151274,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.117738854,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-01",
+        "data_source":"2026_07.csv",
+        "cpi":127.5611998051,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.5059556352,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.2781703622,
+        "Bienes y Servicios Diversos":131.4436275998,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.3567632696,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-02",
+        "data_source":"2026_07.csv",
+        "cpi":127.9289246827,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.5268101708,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.2882824765,
+        "Bienes y Servicios Diversos":133.079366413,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.2026962968,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-03",
+        "data_source":"2026_07.csv",
+        "cpi":127.8614223138,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.5336820317,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.2882824765,
+        "Bienes y Servicios Diversos":132.6154797984,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.2026962968,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-04",
+        "data_source":"2026_07.csv",
+        "cpi":127.7172660661,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.492881551,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.2468631013,
+        "Bienes y Servicios Diversos":131.8847557861,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.132808123,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-05",
+        "data_source":"2026_07.csv",
+        "cpi":127.7172660661,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.492881551,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.2468631013,
+        "Bienes y Servicios Diversos":131.8847557861,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.132808123,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-06",
+        "data_source":"2026_07.csv",
+        "cpi":127.7037681557,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.4931424901,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.220508712,
+        "Bienes y Servicios Diversos":131.8056349724,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.1246404679,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-07",
+        "data_source":"2026_07.csv",
+        "cpi":127.7150524426,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.5131967114,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.220508712,
+        "Bienes y Servicios Diversos":131.807188586,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.1246404679,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-08",
+        "data_source":"2026_07.csv",
+        "cpi":127.7133323412,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.548733905,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0813218953,
+        "Bienes y Servicios Diversos":131.7835956265,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0020197782,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-09",
+        "data_source":"2026_07.csv",
+        "cpi":127.6862348216,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.4933453138,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.1685537066,
+        "Bienes y Servicios Diversos":131.7894517445,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0096738,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-10",
+        "data_source":"2026_07.csv",
+        "cpi":127.5950281385,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.3294314883,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0105924753,
+        "Bienes y Servicios Diversos":131.7978006857,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0146894503,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-11",
+        "data_source":"2026_07.csv",
+        "cpi":127.5826704943,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.3654180181,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0105924753,
+        "Bienes y Servicios Diversos":131.6075981102,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.9908576886,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-12",
+        "data_source":"2026_07.csv",
+        "cpi":127.5826704943,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.3654180181,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0105924753,
+        "Bienes y Servicios Diversos":131.6075981102,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.9908576886,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-13",
+        "data_source":"2026_07.csv",
+        "cpi":127.5337767109,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.2649211635,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0105924753,
+        "Bienes y Servicios Diversos":131.6496237139,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.9908576886,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-14",
+        "data_source":"2026_07.csv",
+        "cpi":127.5337767109,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.2649211635,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0105924753,
+        "Bienes y Servicios Diversos":131.6496237139,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":122.9908576886,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-15",
+        "data_source":"2026_07.csv",
+        "cpi":127.4845929388,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.167835971,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0105924753,
+        "Bienes y Servicios Diversos":131.6496237139,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0255166667,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-16",
+        "data_source":"2026_07.csv",
+        "cpi":127.4859454214,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.1978022081,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0105924753,
+        "Bienes y Servicios Diversos":131.5510225342,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0255166667,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-17",
+        "data_source":"2026_07.csv",
+        "cpi":127.4845630694,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.2134867972,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0160291348,
+        "Bienes y Servicios Diversos":131.4801265091,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0317898237,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-18",
+        "data_source":"2026_07.csv",
+        "cpi":127.4909458683,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.194277392,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0160291348,
+        "Bienes y Servicios Diversos":131.5567089157,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0737628903,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-19",
+        "data_source":"2026_07.csv",
+        "cpi":127.4571838149,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.1408272745,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.774700156,
+        "Bienes y Servicios Diversos":131.5567089157,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0737628903,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-20",
+        "data_source":"2026_07.csv",
+        "cpi":127.4702514803,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.1645528621,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.774700156,
+        "Bienes y Servicios Diversos":131.5567089157,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0737628903,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-21",
+        "data_source":"2026_07.csv",
+        "cpi":127.4702514803,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.1645528621,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.774700156,
+        "Bienes y Servicios Diversos":131.5567089157,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0737628903,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-22",
+        "data_source":"2026_07.csv",
+        "cpi":127.4895643553,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.2135651017,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.7762391697,
+        "Bienes y Servicios Diversos":131.5086924372,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0710886181,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-23",
+        "data_source":"2026_07.csv",
+        "cpi":127.503737574,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.2380507449,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.7603734192,
+        "Bienes y Servicios Diversos":131.5113391393,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0756491424,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-24",
+        "data_source":"2026_07.csv",
+        "cpi":127.5031364464,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.2387189003,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.7603734192,
+        "Bienes y Servicios Diversos":131.5050326912,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0756491424,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-25",
+        "data_source":"2026_07.csv",
+        "cpi":127.5060134228,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.2506173211,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.5551172661,
+        "Bienes y Servicios Diversos":131.5050326912,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0756491424,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-26",
+        "data_source":"2026_07.csv",
+        "cpi":127.5125368814,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.2653450181,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.6236184083,
+        "Bienes y Servicios Diversos":131.4867128284,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0756491424,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-27",
+        "data_source":"2026_07.csv",
+        "cpi":127.5159541764,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.2653450181,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.6758475611,
+        "Bienes y Servicios Diversos":131.4867128284,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0957034266,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-28",
+        "data_source":"2026_07.csv",
+        "cpi":127.5159541764,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.2653450181,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.6758475611,
+        "Bienes y Servicios Diversos":131.4867128284,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.0957034266,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-29",
+        "data_source":"2026_07.csv",
+        "cpi":127.5557842187,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.3254845963,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.6758475611,
+        "Bienes y Servicios Diversos":131.4966010531,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.1376140997,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-30",
+        "data_source":"2026_07.csv",
+        "cpi":127.5915288604,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.3777637892,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.6758475611,
+        "Bienes y Servicios Diversos":131.4980403851,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.191987839,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-07-31",
+        "data_source":"2026_07.csv",
+        "cpi":127.7981718078,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.5482202441,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.6758475611,
+        "Bienes y Servicios Diversos":132.0637588728,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.4006460221,
+        "Prendas de Vestir y Calzado":120.9414402059
+    },
+    {
+        "date":"2026-08-01",
+        "data_source":"2026_08.csv",
+        "cpi":128.2579365817,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.9173993878,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.8508519751,
+        "Bienes y Servicios Diversos":132.7669226377,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2073930703,
+        "Prendas de Vestir y Calzado":121.2364591673
+    },
+    {
+        "date":"2026-08-02",
+        "data_source":"2026_08.csv",
+        "cpi":128.6523421793,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.9899011475,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.049962441,
+        "Bienes y Servicios Diversos":135.0574874322,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.1985555676,
+        "Prendas de Vestir y Calzado":121.2364591673
+    },
+    {
+        "date":"2026-08-03",
+        "data_source":"2026_08.csv",
+        "cpi":128.6462972387,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.9805653579,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0623736983,
+        "Bienes y Servicios Diversos":135.0415146352,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2092975489,
+        "Prendas de Vestir y Calzado":121.2364591673
+    },
+    {
+        "date":"2026-08-04",
+        "data_source":"2026_08.csv",
+        "cpi":128.6462972387,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.9805653579,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0623736983,
+        "Bienes y Servicios Diversos":135.0415146352,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2092975489,
+        "Prendas de Vestir y Calzado":121.2364591673
+    },
+    {
+        "date":"2026-08-05",
+        "data_source":"2026_08.csv",
+        "cpi":128.6774321994,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.9674178001,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0623736983,
+        "Bienes y Servicios Diversos":133.8445399418,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.6574869652,
+        "Prendas de Vestir y Calzado":123.1250307041
+    },
+    {
+        "date":"2026-08-06",
+        "data_source":"2026_08.csv",
+        "cpi":128.7054360322,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":129.9809831269,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0623736983,
+        "Bienes y Servicios Diversos":133.9901622008,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.6425696141,
+        "Prendas de Vestir y Calzado":123.1250307041
+    },
+    {
+        "date":"2026-08-07",
+        "data_source":"2026_08.csv",
+        "cpi":128.8045483805,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1099849697,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0586454392,
+        "Bienes y Servicios Diversos":134.0388700604,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.8093683531,
+        "Prendas de Vestir y Calzado":123.1250307041
+    },
+    {
+        "date":"2026-08-08",
+        "data_source":"2026_08.csv",
+        "cpi":128.8031725283,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1099849697,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0586454392,
+        "Bienes y Servicios Diversos":134.0299169985,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.8093683531,
+        "Prendas de Vestir y Calzado":123.1250307041
+    },
+    {
+        "date":"2026-08-09",
+        "data_source":"2026_08.csv",
+        "cpi":128.8031725283,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1099849697,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0586454392,
+        "Bienes y Servicios Diversos":134.0299169985,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.8093683531,
+        "Prendas de Vestir y Calzado":123.1250307041
+    },
+    {
+        "date":"2026-08-10",
+        "data_source":"2026_08.csv",
+        "cpi":128.8019846355,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1078282376,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0586454392,
+        "Bienes y Servicios Diversos":134.0299169985,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.8093683531,
+        "Prendas de Vestir y Calzado":123.1250307041
+    },
+    {
+        "date":"2026-08-11",
+        "data_source":"2026_08.csv",
+        "cpi":128.8019846355,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1078282376,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0586454392,
+        "Bienes y Servicios Diversos":134.0299169985,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.8093683531,
+        "Prendas de Vestir y Calzado":123.1250307041
+    },
+    {
+        "date":"2026-08-12",
+        "data_source":"2026_08.csv",
+        "cpi":128.9724560718,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.1810044492,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0228947612,
+        "Bienes y Servicios Diversos":133.9888910405,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.8817167887,
+        "Prendas de Vestir y Calzado":123.9578933325
+    },
+    {
+        "date":"2026-08-13",
+        "data_source":"2026_08.csv",
+        "cpi":129.1554571408,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.5329468629,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.0326710164,
+        "Bienes y Servicios Diversos":133.9544946802,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.8353961012,
+        "Prendas de Vestir y Calzado":123.9578933325
+    },
+    {
+        "date":"2026-08-14",
+        "data_source":"2026_08.csv",
+        "cpi":129.1260060723,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.5461467393,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.9583074545,
+        "Bienes y Servicios Diversos":133.7010477699,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.8641534125,
+        "Prendas de Vestir y Calzado":123.9578933325
+    },
+    {
+        "date":"2026-08-15",
+        "data_source":"2026_08.csv",
+        "cpi":129.1404008627,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.5141506436,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.9545296463,
+        "Bienes y Servicios Diversos":133.9175597706,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.8545628316,
+        "Prendas de Vestir y Calzado":123.9578933325
+    },
+    {
+        "date":"2026-08-16",
+        "data_source":"2026_08.csv",
+        "cpi":129.1754373845,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.5638980163,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.7928792203,
+        "Bienes y Servicios Diversos":133.9396780196,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.9122009907,
+        "Prendas de Vestir y Calzado":123.9578933325
+    },
+    {
+        "date":"2026-08-17",
+        "data_source":"2026_08.csv",
+        "cpi":129.1587683956,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.5382881082,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.7928792203,
+        "Bienes y Servicios Diversos":133.9405083668,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.8904555252,
+        "Prendas de Vestir y Calzado":123.9578933325
+    },
+    {
+        "date":"2026-08-18",
+        "data_source":"2026_08.csv",
+        "cpi":129.1587683956,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.5382881082,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.7928792203,
+        "Bienes y Servicios Diversos":133.9405083668,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.8904555252,
+        "Prendas de Vestir y Calzado":123.9578933325
+    },
+    {
+        "date":"2026-08-19",
+        "data_source":"2026_08.csv",
+        "cpi":129.2929513859,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.7497989369,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.7304603547,
+        "Bienes y Servicios Diversos":133.9976058376,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.9715032198,
+        "Prendas de Vestir y Calzado":123.9578933325
+    },
+    {
+        "date":"2026-08-20",
+        "data_source":"2026_08.csv",
+        "cpi":129.3020268931,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.8321615869,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.5697415831,
+        "Bienes y Servicios Diversos":133.7833070508,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":123.9676437985,
+        "Prendas de Vestir y Calzado":123.9578933325
+    },
+    {
+        "date":"2026-08-21",
+        "data_source":"2026_08.csv",
+        "cpi":129.3430717022,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.8928334458,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.5697415831,
+        "Bienes y Servicios Diversos":133.7961613781,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.0133182723,
+        "Prendas de Vestir y Calzado":123.9578933325
+    },
+    {
+        "date":"2026-08-22",
+        "data_source":"2026_08.csv",
+        "cpi":129.3849851729,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.9698286632,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.5421486627,
+        "Bienes y Servicios Diversos":133.7961613781,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.0133182723,
+        "Prendas de Vestir y Calzado":123.9578933325
+    },
+    {
+        "date":"2026-08-23",
+        "data_source":"2026_08.csv",
+        "cpi":129.4072747726,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.0308677317,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.3430962497,
+        "Bienes y Servicios Diversos":133.7478672612,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.0105481321,
+        "Prendas de Vestir y Calzado":123.9578933325
+    },
+    {
+        "date":"2026-08-24",
+        "data_source":"2026_08.csv",
+        "cpi":129.4147628254,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.0315534414,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.3430962497,
+        "Bienes y Servicios Diversos":133.7519303786,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.06295869,
+        "Prendas de Vestir y Calzado":123.9578933325
+    },
+    {
+        "date":"2026-08-25",
+        "data_source":"2026_08.csv",
+        "cpi":129.4147628254,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.0315534414,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.3430962497,
+        "Bienes y Servicios Diversos":133.7519303786,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.06295869,
+        "Prendas de Vestir y Calzado":123.9578933325
+    },
+    {
+        "date":"2026-08-26",
+        "data_source":"2026_08.csv",
+        "cpi":129.5447010134,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.0028402299,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.2627770397,
+        "Bienes y Servicios Diversos":133.7519303786,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.06295869,
+        "Prendas de Vestir y Calzado":124.9144440715
+    },
+    {
+        "date":"2026-08-27",
+        "data_source":"2026_08.csv",
+        "cpi":129.5141548841,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.9540624721,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.3037042802,
+        "Bienes y Servicios Diversos":133.7582644648,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.0194317937,
+        "Prendas de Vestir y Calzado":124.9144440715
+    },
+    {
+        "date":"2026-08-28",
+        "data_source":"2026_08.csv",
+        "cpi":129.5088618329,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.9431439768,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.3439393679,
+        "Bienes y Servicios Diversos":133.7582644648,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.0194317937,
+        "Prendas de Vestir y Calzado":124.9144440715
+    },
+    {
+        "date":"2026-08-29",
+        "data_source":"2026_08.csv",
+        "cpi":129.5088618329,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.9431439768,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.3439393679,
+        "Bienes y Servicios Diversos":133.7582644648,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.0194317937,
+        "Prendas de Vestir y Calzado":124.9144440715
+    },
+    {
+        "date":"2026-08-30",
+        "data_source":"2026_08.csv",
+        "cpi":129.4733149545,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.833974554,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.3439393679,
+        "Bienes y Servicios Diversos":133.905528767,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.0351983994,
+        "Prendas de Vestir y Calzado":124.9144440715
+    },
+    {
+        "date":"2026-08-31",
+        "data_source":"2026_08.csv",
+        "cpi":129.4995491267,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.8415387221,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.3439393679,
+        "Bienes y Servicios Diversos":134.0130510498,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.0800018953,
+        "Prendas de Vestir y Calzado":124.9144440715
+    },
+    {
+        "date":"2026-09-01",
+        "data_source":"2026_09.csv",
+        "cpi":129.4970615643,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":130.8415387221,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.3171795485,
+        "Bienes y Servicios Diversos":134.0130510498,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.0637740502,
+        "Prendas de Vestir y Calzado":124.9144440715
+    },
+    {
+        "date":"2026-09-02",
+        "data_source":"2026_09.csv",
+        "cpi":130.1009538957,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.047126213,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.2669783564,
+        "Bienes y Servicios Diversos":135.2761733376,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8544366801,
+        "Prendas de Vestir y Calzado":126.2115879502
+    },
+    {
+        "date":"2026-09-03",
+        "data_source":"2026_09.csv",
+        "cpi":130.0080887592,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.0755055998,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.2669783564,
+        "Bienes y Servicios Diversos":134.5865223452,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.834116718,
+        "Prendas de Vestir y Calzado":126.2115879502
+    },
+    {
+        "date":"2026-09-04",
+        "data_source":"2026_09.csv",
+        "cpi":130.0553335355,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.1619731652,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.2669783564,
+        "Bienes y Servicios Diversos":134.5914680262,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8249035029,
+        "Prendas de Vestir y Calzado":126.2115879502
+    },
+    {
+        "date":"2026-09-05",
+        "data_source":"2026_09.csv",
+        "cpi":130.0684416239,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.179857162,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.2669783564,
+        "Bienes y Servicios Diversos":134.5935523717,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8486407756,
+        "Prendas de Vestir y Calzado":126.2115879502
+    },
+    {
+        "date":"2026-09-06",
+        "data_source":"2026_09.csv",
+        "cpi":130.1820972145,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.345638867,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.3259452415,
+        "Bienes y Servicios Diversos":134.6889785431,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.9021749495,
+        "Prendas de Vestir y Calzado":126.2115879502
+    },
+    {
+        "date":"2026-09-07",
+        "data_source":"2026_09.csv",
+        "cpi":130.1910579946,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.3561792798,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.3459079199,
+        "Bienes y Servicios Diversos":134.693901005,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.9186696551,
+        "Prendas de Vestir y Calzado":126.2115879502
+    },
+    {
+        "date":"2026-09-08",
+        "data_source":"2026_09.csv",
+        "cpi":130.1910579946,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.3561792798,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.3459079199,
+        "Bienes y Servicios Diversos":134.693901005,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.9186696551,
+        "Prendas de Vestir y Calzado":126.2115879502
+    },
+    {
+        "date":"2026-09-09",
+        "data_source":"2026_09.csv",
+        "cpi":130.5724277311,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.374850485,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.3725320714,
+        "Bienes y Servicios Diversos":134.6609450185,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.829917497,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-10",
+        "data_source":"2026_09.csv",
+        "cpi":130.5596445773,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.386689091,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.2030040941,
+        "Bienes y Servicios Diversos":134.605105094,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.7678101005,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-11",
+        "data_source":"2026_09.csv",
+        "cpi":130.516976738,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.3160203907,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.2998735352,
+        "Bienes y Servicios Diversos":134.6073129865,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.7207886179,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-12",
+        "data_source":"2026_09.csv",
+        "cpi":130.468308349,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.2890742804,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.4251330617,
+        "Bienes y Servicios Diversos":134.6195878713,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.4140748073,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-13",
+        "data_source":"2026_09.csv",
+        "cpi":130.5393516293,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.4223928374,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.4705775725,
+        "Bienes y Servicios Diversos":134.6195878713,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.3882137942,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-14",
+        "data_source":"2026_09.csv",
+        "cpi":130.6569856065,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.5957609933,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.4780071288,
+        "Bienes y Servicios Diversos":134.6897610222,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.4789489421,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-15",
+        "data_source":"2026_09.csv",
+        "cpi":130.6569856065,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.5957609933,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.4780071288,
+        "Bienes y Servicios Diversos":134.6897610222,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.4789489421,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-16",
+        "data_source":"2026_09.csv",
+        "cpi":130.6443916156,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.6065616656,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.4260659895,
+        "Bienes y Servicios Diversos":134.622966787,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.419573237,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-17",
+        "data_source":"2026_09.csv",
+        "cpi":130.6665350829,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.6482332217,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.4439955464,
+        "Bienes y Servicios Diversos":134.622966787,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.4104446568,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-18",
+        "data_source":"2026_09.csv",
+        "cpi":130.5936248465,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.6399528675,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.4904035485,
+        "Bienes y Servicios Diversos":134.218626096,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.3535235456,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-19",
+        "data_source":"2026_09.csv",
+        "cpi":130.5932669164,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.6384449534,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.4904035485,
+        "Bienes y Servicios Diversos":134.1919133362,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.3905137407,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-20",
+        "data_source":"2026_09.csv",
+        "cpi":130.6439887806,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.7213371377,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.4957817796,
+        "Bienes y Servicios Diversos":134.2197775961,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.3960720753,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-21",
+        "data_source":"2026_09.csv",
+        "cpi":130.6439887806,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.7213371377,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.4957817796,
+        "Bienes y Servicios Diversos":134.2197775961,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.3960720753,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-22",
+        "data_source":"2026_09.csv",
+        "cpi":130.6439887806,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.7213371377,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.4957817796,
+        "Bienes y Servicios Diversos":134.2197775961,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.3960720753,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-23",
+        "data_source":"2026_09.csv",
+        "cpi":130.6904746638,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.7907338083,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.8613576539,
+        "Bienes y Servicios Diversos":134.2309392868,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.3960720753,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-24",
+        "data_source":"2026_09.csv",
+        "cpi":130.6852551117,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.7887384139,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.8613576539,
+        "Bienes y Servicios Diversos":134.2309392868,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.362775822,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-25",
+        "data_source":"2026_09.csv",
+        "cpi":130.6939208295,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.8124620385,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.8613576539,
+        "Bienes y Servicios Diversos":134.2246483489,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.3350261534,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-26",
+        "data_source":"2026_09.csv",
+        "cpi":130.6939208295,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.8124620385,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.8613576539,
+        "Bienes y Servicios Diversos":134.2246483489,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.3350261534,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-27",
+        "data_source":"2026_09.csv",
+        "cpi":130.6938412677,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.8119180326,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.8736439349,
+        "Bienes y Servicios Diversos":134.2246483489,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.3350261534,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-28",
+        "data_source":"2026_09.csv",
+        "cpi":130.7068218717,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.8117420677,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.9157438288,
+        "Bienes y Servicios Diversos":134.3028412367,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.337508798,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-29",
+        "data_source":"2026_09.csv",
+        "cpi":130.7001185107,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.7995714791,
+        "Bebidas Alcoh\u00f3licas y Tabaco":126.9157438288,
+        "Bienes y Servicios Diversos":134.3028412367,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.337508798,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-09-30",
+        "data_source":"2026_09.csv",
+        "cpi":130.7701179872,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":131.9938813223,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.32946189,
+        "Bienes y Servicios Diversos":134.0013636983,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.3528267985,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-01",
+        "data_source":"2026_10.csv",
+        "cpi":131.211459396,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.2052289343,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.4507884642,
+        "Bienes y Servicios Diversos":135.8329626049,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6864942167,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-02",
+        "data_source":"2026_10.csv",
+        "cpi":131.3049372402,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.1958778225,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.4507884642,
+        "Bienes y Servicios Diversos":136.3266702453,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8703946919,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-03",
+        "data_source":"2026_10.csv",
+        "cpi":131.2589978787,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.1958778225,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.4507884642,
+        "Bienes y Servicios Diversos":136.036300359,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8597518975,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-04",
+        "data_source":"2026_10.csv",
+        "cpi":131.1859372004,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.2276709716,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.4507884642,
+        "Bienes y Servicios Diversos":135.4699980238,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8310987543,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-05",
+        "data_source":"2026_10.csv",
+        "cpi":131.1859372004,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.2276709716,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.4507884642,
+        "Bienes y Servicios Diversos":135.4699980238,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8310987543,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-06",
+        "data_source":"2026_10.csv",
+        "cpi":131.3573375738,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.555119176,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.6238988996,
+        "Bienes y Servicios Diversos":135.3722673455,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8550595067,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-07",
+        "data_source":"2026_10.csv",
+        "cpi":131.3573375738,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.555119176,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.6238988996,
+        "Bienes y Servicios Diversos":135.3722673455,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8550595067,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-08",
+        "data_source":"2026_10.csv",
+        "cpi":131.3205352016,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.6170286699,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.8508576521,
+        "Bienes y Servicios Diversos":134.9294828725,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.7991265494,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-09",
+        "data_source":"2026_10.csv",
+        "cpi":131.3151554834,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.6165651378,
+        "Bebidas Alcoh\u00f3licas y Tabaco":127.9163620929,
+        "Bienes y Servicios Diversos":134.8745633949,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.816435064,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-10",
+        "data_source":"2026_10.csv",
+        "cpi":131.259466681,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.5368485137,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.379432371,
+        "Bienes y Servicios Diversos":134.8929096014,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6314227746,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-11",
+        "data_source":"2026_10.csv",
+        "cpi":131.3156450919,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.6287369373,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.379432371,
+        "Bienes y Servicios Diversos":134.919155257,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6438224269,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-12",
+        "data_source":"2026_10.csv",
+        "cpi":131.3080369912,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.628369341,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.379432371,
+        "Bienes y Servicios Diversos":134.919155257,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.5839805142,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-13",
+        "data_source":"2026_10.csv",
+        "cpi":131.4183806459,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.8528706086,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.5947463103,
+        "Bienes y Servicios Diversos":134.8154716209,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.5740322643,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-14",
+        "data_source":"2026_10.csv",
+        "cpi":131.4357948565,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.911491632,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.6333824665,
+        "Bienes y Servicios Diversos":134.7345195839,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.5487795233,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-15",
+        "data_source":"2026_10.csv",
+        "cpi":131.4516759278,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.9622736553,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.6225302917,
+        "Bienes y Servicios Diversos":134.7174718125,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.4738347976,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-16",
+        "data_source":"2026_10.csv",
+        "cpi":131.4600194549,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.9851143287,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.6225302917,
+        "Bienes y Servicios Diversos":134.6985972542,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.4630373933,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-17",
+        "data_source":"2026_10.csv",
+        "cpi":131.468041941,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.0004899719,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.6364538955,
+        "Bienes y Servicios Diversos":134.6940710377,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.4630373933,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-18",
+        "data_source":"2026_10.csv",
+        "cpi":131.4785978288,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.0175912651,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.6827480653,
+        "Bienes y Servicios Diversos":134.6921522661,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.467905424,
+        "Prendas de Vestir y Calzado":128.7243464032
+    },
+    {
+        "date":"2026-10-19",
+        "data_source":"2026_10.csv",
+        "cpi":131.4993641598,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.9555667773,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.6827480653,
+        "Bienes y Servicios Diversos":134.6539914024,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2171004006,
+        "Prendas de Vestir y Calzado":129.3211243857
+    },
+    {
+        "date":"2026-10-20",
+        "data_source":"2026_10.csv",
+        "cpi":131.5074138585,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.9858032031,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.6866063496,
+        "Bienes y Servicios Diversos":134.5975528229,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2171004006,
+        "Prendas de Vestir y Calzado":129.3211243857
+    },
+    {
+        "date":"2026-10-21",
+        "data_source":"2026_10.csv",
+        "cpi":131.4047078039,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":132.9936393956,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.6806137558,
+        "Bienes y Servicios Diversos":134.6036642728,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.0711355707,
+        "Prendas de Vestir y Calzado":128.7376061808
+    },
+    {
+        "date":"2026-10-22",
+        "data_source":"2026_10.csv",
+        "cpi":131.4221740562,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.0330717006,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.7748006488,
+        "Bienes y Servicios Diversos":134.5832423077,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.0485007307,
+        "Prendas de Vestir y Calzado":128.7376061808
+    },
+    {
+        "date":"2026-10-23",
+        "data_source":"2026_10.csv",
+        "cpi":131.5335336689,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.0355599094,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.8031006381,
+        "Bienes y Servicios Diversos":134.6059878091,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.1548486376,
+        "Prendas de Vestir y Calzado":129.3408520859
+    },
+    {
+        "date":"2026-10-24",
+        "data_source":"2026_10.csv",
+        "cpi":131.540559167,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.0472054153,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.8372316953,
+        "Bienes y Servicios Diversos":134.6059878091,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.1548486376,
+        "Prendas de Vestir y Calzado":129.3408520859
+    },
+    {
+        "date":"2026-10-25",
+        "data_source":"2026_10.csv",
+        "cpi":131.5216588991,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.012890184,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.8372316953,
+        "Bienes y Servicios Diversos":134.6059878091,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.1548486376,
+        "Prendas de Vestir y Calzado":129.3408520859
+    },
+    {
+        "date":"2026-10-26",
+        "data_source":"2026_10.csv",
+        "cpi":131.5216588991,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.012890184,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.8372316953,
+        "Bienes y Servicios Diversos":134.6059878091,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.1548486376,
+        "Prendas de Vestir y Calzado":129.3408520859
+    },
+    {
+        "date":"2026-10-27",
+        "data_source":"2026_10.csv",
+        "cpi":131.5216588991,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.012890184,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.8372316953,
+        "Bienes y Servicios Diversos":134.6059878091,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.1548486376,
+        "Prendas de Vestir y Calzado":129.3408520859
+    },
+    {
+        "date":"2026-10-28",
+        "data_source":"2026_10.csv",
+        "cpi":131.537926182,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.0602784077,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.8476303388,
+        "Bienes y Servicios Diversos":134.5361827497,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.1605663455,
+        "Prendas de Vestir y Calzado":129.3408520859
+    },
+    {
+        "date":"2026-10-29",
+        "data_source":"2026_10.csv",
+        "cpi":131.5644507308,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.1057248188,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.8476303388,
+        "Bienes y Servicios Diversos":134.5361827497,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.1726339773,
+        "Prendas de Vestir y Calzado":129.3408520859
+    },
+    {
+        "date":"2026-10-30",
+        "data_source":"2026_10.csv",
+        "cpi":131.6100940525,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.1717331524,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.8476303388,
+        "Bienes y Servicios Diversos":134.5966159796,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.1726339773,
+        "Prendas de Vestir y Calzado":129.3408520859
+    },
+    {
+        "date":"2026-10-31",
+        "data_source":"2026_10.csv",
+        "cpi":131.64361262,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.2277711461,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.8476303388,
+        "Bienes y Servicios Diversos":134.8271682915,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.1641569269,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-01",
+        "data_source":"2026_11.csv",
+        "cpi":131.8199302715,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.3645935826,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.8752841785,
+        "Bienes y Servicios Diversos":135.1375172766,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.5905715436,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-02",
+        "data_source":"2026_11.csv",
+        "cpi":131.9513625032,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.3289811869,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.8752841785,
+        "Bienes y Servicios Diversos":135.8795509117,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.889680594,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-03",
+        "data_source":"2026_11.csv",
+        "cpi":131.9513625032,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.3289811869,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.8752841785,
+        "Bienes y Servicios Diversos":135.8795509117,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.889680594,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-04",
+        "data_source":"2026_11.csv",
+        "cpi":131.9903800026,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.4216468761,
+        "Bebidas Alcoh\u00f3licas y Tabaco":128.8606963677,
+        "Bienes y Servicios Diversos":135.9893540091,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6583023182,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-05",
+        "data_source":"2026_11.csv",
+        "cpi":132.0343627575,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.5821566965,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.0463358924,
+        "Bienes y Servicios Diversos":135.7229283977,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6033068567,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-06",
+        "data_source":"2026_11.csv",
+        "cpi":132.0258804583,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.5821566965,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.0463358924,
+        "Bienes y Servicios Diversos":135.6671708314,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6040032823,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-07",
+        "data_source":"2026_11.csv",
+        "cpi":132.0416190956,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6100088957,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.0544555736,
+        "Bienes y Servicios Diversos":135.633602764,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6477289942,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-08",
+        "data_source":"2026_11.csv",
+        "cpi":132.0409842486,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6100088957,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.0544555736,
+        "Bienes y Servicios Diversos":135.633602764,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6425990543,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-09",
+        "data_source":"2026_11.csv",
+        "cpi":132.0409842486,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6100088957,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.0544555736,
+        "Bienes y Servicios Diversos":135.633602764,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6425990543,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-10",
+        "data_source":"2026_11.csv",
+        "cpi":132.0420681215,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.5601836407,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.0723613292,
+        "Bienes y Servicios Diversos":135.4408798786,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":125.1098396456,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-11",
+        "data_source":"2026_11.csv",
+        "cpi":132.0420681215,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.5601836407,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.0723613292,
+        "Bienes y Servicios Diversos":135.4408798786,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":125.1098396456,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-12",
+        "data_source":"2026_11.csv",
+        "cpi":132.1132867092,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.4441398634,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1108389028,
+        "Bienes y Servicios Diversos":136.713452804,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6159791157,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-13",
+        "data_source":"2026_11.csv",
+        "cpi":132.1633210654,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.4703598561,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1108389028,
+        "Bienes y Servicios Diversos":136.9521438416,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6071892445,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-14",
+        "data_source":"2026_11.csv",
+        "cpi":132.132406171,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.4124768244,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1214349419,
+        "Bienes y Servicios Diversos":136.9001658254,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6780075973,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-15",
+        "data_source":"2026_11.csv",
+        "cpi":132.1141441998,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.4227581452,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.2371631513,
+        "Bienes y Servicios Diversos":136.7412240048,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6653014681,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-16",
+        "data_source":"2026_11.csv",
+        "cpi":132.1141441998,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.4227581452,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.2371631513,
+        "Bienes y Servicios Diversos":136.7412240048,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6653014681,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-17",
+        "data_source":"2026_11.csv",
+        "cpi":132.1795315111,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.447606763,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1280182808,
+        "Bienes y Servicios Diversos":136.9654763488,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8204029969,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-18",
+        "data_source":"2026_11.csv",
+        "cpi":132.1849755814,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.4557177476,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1280182808,
+        "Bienes y Servicios Diversos":136.9654763488,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.828295091,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-19",
+        "data_source":"2026_11.csv",
+        "cpi":132.1999531155,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.4868191554,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1368324605,
+        "Bienes y Servicios Diversos":136.9504413393,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.828295091,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-20",
+        "data_source":"2026_11.csv",
+        "cpi":132.2081813452,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.459437276,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1368324605,
+        "Bienes y Servicios Diversos":137.0985280627,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8327608502,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-21",
+        "data_source":"2026_11.csv",
+        "cpi":132.1847553444,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.4217945539,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1368324605,
+        "Bienes y Servicios Diversos":137.0418050703,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8814370402,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-22",
+        "data_source":"2026_11.csv",
+        "cpi":132.1837301491,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.4211222458,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1368324605,
+        "Bienes y Servicios Diversos":137.0331821465,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.886852811,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-23",
+        "data_source":"2026_11.csv",
+        "cpi":132.187238796,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.4324572429,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1368324605,
+        "Bienes y Servicios Diversos":137.0331821465,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8647565615,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-24",
+        "data_source":"2026_11.csv",
+        "cpi":132.0933007092,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.2925070737,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1368324605,
+        "Bienes y Servicios Diversos":136.9175300453,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8721655643,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-25",
+        "data_source":"2026_11.csv",
+        "cpi":132.0956445444,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.3023756634,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1263717122,
+        "Bienes y Servicios Diversos":136.8986312434,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8721655643,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-26",
+        "data_source":"2026_11.csv",
+        "cpi":132.1042776127,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.3148639795,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1263717122,
+        "Bienes y Servicios Diversos":136.9100496286,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.8721655643,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-27",
+        "data_source":"2026_11.csv",
+        "cpi":132.0241659393,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.3224429629,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.1263717122,
+        "Bienes y Servicios Diversos":136.9100496286,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.1910843466,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-28",
+        "data_source":"2026_11.csv",
+        "cpi":132.0594547134,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.3907407432,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.2455417018,
+        "Bienes y Servicios Diversos":136.8630071039,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2134364857,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-29",
+        "data_source":"2026_11.csv",
+        "cpi":132.0897818019,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.4460625618,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.2455417018,
+        "Bienes y Servicios Diversos":136.8620748454,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2134364857,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-11-30",
+        "data_source":"2026_11.csv",
+        "cpi":132.0902893694,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.4469840989,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.2455417018,
+        "Bienes y Servicios Diversos":136.8620748454,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2134364857,
+        "Prendas de Vestir y Calzado":129.1346681735
+    },
+    {
+        "date":"2026-12-01",
+        "data_source":"2026_12.csv",
+        "cpi":132.3485911244,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6595046938,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.268641797,
+        "Bienes y Servicios Diversos":138.0680957227,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.413915608,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-02",
+        "data_source":"2026_12.csv",
+        "cpi":132.4053096164,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.703074413,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.2869768568,
+        "Bienes y Servicios Diversos":138.0134694771,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.7435005111,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-03",
+        "data_source":"2026_12.csv",
+        "cpi":132.3917721785,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6960859095,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.2869768568,
+        "Bienes y Servicios Diversos":137.9517554636,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.7418484364,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-04",
+        "data_source":"2026_12.csv",
+        "cpi":132.4165026842,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.7013107283,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.2869768568,
+        "Bienes y Servicios Diversos":138.0962441219,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.7390090903,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-05",
+        "data_source":"2026_12.csv",
+        "cpi":132.3997366542,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.690896191,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.53239826,
+        "Bienes y Servicios Diversos":138.0028808712,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.7302959386,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-06",
+        "data_source":"2026_12.csv",
+        "cpi":132.4092394932,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.7113788215,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.53239826,
+        "Bienes y Servicios Diversos":137.991306632,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.7302959386,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-07",
+        "data_source":"2026_12.csv",
+        "cpi":132.3992228984,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.711596927,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.53239826,
+        "Bienes y Servicios Diversos":138.0029110137,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.6339751626,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-08",
+        "data_source":"2026_12.csv",
+        "cpi":132.3369426463,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6980430227,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.5581317218,
+        "Bienes y Servicios Diversos":137.8356414754,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.3950244117,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-09",
+        "data_source":"2026_12.csv",
+        "cpi":132.3075119042,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6220221339,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.4658980778,
+        "Bienes y Servicios Diversos":137.9255509809,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.3972516698,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-10",
+        "data_source":"2026_12.csv",
+        "cpi":132.316418693,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6775991956,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.5759310105,
+        "Bienes y Servicios Diversos":137.7587837264,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.4130311166,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-11",
+        "data_source":"2026_12.csv",
+        "cpi":132.1927806999,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.5144268778,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.6032982493,
+        "Bienes y Servicios Diversos":137.6929170618,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2180177067,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-12",
+        "data_source":"2026_12.csv",
+        "cpi":132.1971712412,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.5511586645,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.6000100001,
+        "Bienes y Servicios Diversos":137.6833736436,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.1023419849,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-13",
+        "data_source":"2026_12.csv",
+        "cpi":132.202667449,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.5761548613,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.5720502105,
+        "Bienes y Servicios Diversos":137.6240284576,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.1132453357,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-14",
+        "data_source":"2026_12.csv",
+        "cpi":132.2158034137,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.5808966982,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.5720502105,
+        "Bienes y Servicios Diversos":137.6240284576,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.1982874146,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-15",
+        "data_source":"2026_12.csv",
+        "cpi":132.2275261113,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.5973020414,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.5924945798,
+        "Bienes y Servicios Diversos":137.6090380312,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2356548853,
+        "Prendas de Vestir y Calzado":128.6842527172
+    },
+    {
+        "date":"2026-12-16",
+        "data_source":"2026_12.csv",
+        "cpi":131.3990492022,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6620695012,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.4219910566,
+        "Bienes y Servicios Diversos":137.6090380312,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2356548853,
+        "Prendas de Vestir y Calzado":123.088269264
+    },
+    {
+        "date":"2026-12-17",
+        "data_source":"2026_12.csv",
+        "cpi":131.3617936261,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6310197227,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.3755845124,
+        "Bienes y Servicios Diversos":137.483300059,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2356548853,
+        "Prendas de Vestir y Calzado":123.088269264
+    },
+    {
+        "date":"2026-12-18",
+        "data_source":"2026_12.csv",
+        "cpi":131.3725927065,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6504135056,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.3755845124,
+        "Bienes y Servicios Diversos":137.488391991,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2302797157,
+        "Prendas de Vestir y Calzado":123.088269264
+    },
+    {
+        "date":"2026-12-19",
+        "data_source":"2026_12.csv",
+        "cpi":131.0758382577,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6609179372,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.3755845124,
+        "Bienes y Servicios Diversos":137.4142205141,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2135349096,
+        "Prendas de Vestir y Calzado":121.2096987726
+    },
+    {
+        "date":"2026-12-20",
+        "data_source":"2026_12.csv",
+        "cpi":131.0789725841,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6647237479,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.3755845124,
+        "Bienes y Servicios Diversos":137.4119388806,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2247570393,
+        "Prendas de Vestir y Calzado":121.2096987726
+    },
+    {
+        "date":"2026-12-21",
+        "data_source":"2026_12.csv",
+        "cpi":131.0789725841,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6647237479,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.3755845124,
+        "Bienes y Servicios Diversos":137.4119388806,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2247570393,
+        "Prendas de Vestir y Calzado":121.2096987726
+    },
+    {
+        "date":"2026-12-22",
+        "data_source":"2026_12.csv",
+        "cpi":131.0828625213,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.673373549,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.3978219532,
+        "Bienes y Servicios Diversos":137.4119388806,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2144741526,
+        "Prendas de Vestir y Calzado":121.2096987726
+    },
+    {
+        "date":"2026-12-23",
+        "data_source":"2026_12.csv",
+        "cpi":130.7869505734,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6960173837,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.3861865367,
+        "Bienes y Servicios Diversos":137.4328819732,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2247974814,
+        "Prendas de Vestir y Calzado":119.1777486154
+    },
+    {
+        "date":"2026-12-24",
+        "data_source":"2026_12.csv",
+        "cpi":130.7869993718,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6959498974,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.390986131,
+        "Bienes y Servicios Diversos":137.4328819732,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2247974814,
+        "Prendas de Vestir y Calzado":119.1777486154
+    },
+    {
+        "date":"2026-12-25",
+        "data_source":"2026_12.csv",
+        "cpi":130.7943970817,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6921134593,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.402224913,
+        "Bienes y Servicios Diversos":137.5014078885,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2149295066,
+        "Prendas de Vestir y Calzado":119.1777486154
+    },
+    {
+        "date":"2026-12-26",
+        "data_source":"2026_12.csv",
+        "cpi":130.7964290531,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6921134593,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.402224913,
+        "Bienes y Servicios Diversos":137.5014078885,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2313490387,
+        "Prendas de Vestir y Calzado":119.1777486154
+    },
+    {
+        "date":"2026-12-27",
+        "data_source":"2026_12.csv",
+        "cpi":130.825895428,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.7406708181,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.3414351808,
+        "Bienes y Servicios Diversos":137.5014078885,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2621411165,
+        "Prendas de Vestir y Calzado":119.1777486154
+    },
+    {
+        "date":"2026-12-28",
+        "data_source":"2026_12.csv",
+        "cpi":130.8230063075,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.7354253454,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.3414351808,
+        "Bienes y Servicios Diversos":137.5014078885,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.2621411165,
+        "Prendas de Vestir y Calzado":119.1777486154
+    },
+    {
+        "date":"2026-12-29",
+        "data_source":"2026_12.csv",
+        "cpi":130.8347181424,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.7260184399,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.3207210386,
+        "Bienes y Servicios Diversos":137.4839218499,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.4233584446,
+        "Prendas de Vestir y Calzado":119.1777486154
+    },
+    {
+        "date":"2026-12-30",
+        "data_source":"2026_12.csv",
+        "cpi":130.7700654264,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.6077666456,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.3474319627,
+        "Bienes y Servicios Diversos":137.4839218499,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.4233584446,
+        "Prendas de Vestir y Calzado":119.1777486154
+    },
+    {
+        "date":"2026-12-31",
+        "data_source":"2026_12.csv",
+        "cpi":130.8994968715,
+        "Alimentos y Bebidas No Alcoh\u00f3licas":133.7646733784,
+        "Bebidas Alcoh\u00f3licas y Tabaco":129.3474319627,
+        "Bienes y Servicios Diversos":137.7580884107,
+        "Muebles, Bienes y Servicios Dom\u00e9sticos":124.4304494269,
+        "Prendas de Vestir y Calzado":119.1777486154
     }
 ]
